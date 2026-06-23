@@ -1,0 +1,899 @@
+IMPLEMENTATION_CONFIG_VARIANT: VariantPostBuild
+
+DmaGeneral:
+  DmaDevErrorDetect: true
+  DmaSafetyErrorDetect: true
+  DmaDeInitApi: true
+  DmaSuspendResumeApi: true
+  DmaCancelApi: true
+  DmaRemainingTransferApi: true
+  DmaVersionInfoApi: true
+  DmaDoubleBufferSoftwareSwitchApi: false
+  DmaTransferUpdateApi: true
+  DmaShadowingUpdateApi: true
+  DmaTransferUpdateManualApi: true
+  DmaLinkedListEnable: true
+  DmaContinuousModeEnable: true
+  DmaShadowingOperationEnable: true
+  DmaDoubleBufferEnable: true
+  DmaCircularBufferEnable: true
+  DmaPatternEnable: true
+  DmaDaisyChainEnable: true
+
+DmaConfigSet:
+  DmaChannel:
+    - name: M2M
+      DmaChannelId: 0
+      DmaChannelHwUnitAllocation: DMA0
+      DmaPhyChannel: 0
+      DmaChannelLinkedListEnable: false
+      DmaChannelContinuousEnable: false
+      DmaChannelDoubleBufferEnable: false
+      DmaChannelShadowOperationEnable: false
+      DmaChannelCircularBufferEnable: false
+      DmaChannelPatternEnable: false
+      DmaChannelInterruptEnable: false
+      DmaChTransferConfigFlowControl: DMA_M2M
+      DmaChannelSourceRequestSelect: DMA_REQUEST0_GTM
+      DmaChannelSourceGlobalRequestMUX: DMA_REQUEST0_GTM
+      DmaChannelDestinationRequestSelect: DMA_REQUEST0_GTM
+      DmaChannelDestinationGlobalRequestMUX: DMA_REQUEST0_GTM
+      DmaChannelNotification: NULL_PTR
+      DmaChannelInterruptConfig:
+        DmaChannelRemainCountInterruptEnable: false
+        DmaChScbRollbackInterruptEnable: false
+        DmaChDcbRollbackInterruptEnable: false
+        DmaChPatternMatchedInterruptEnable: false
+        DmaChannelTerminalCountInterruptEnable: true
+        DmaChannelErrorInterruptEnable: false
+      DmaChTransferConfig:
+        - name: M2M_Transfer
+          DmaTransferId: 0
+          DmaTransferSourceAddress: '&Dma_SrcBuf0_8bits[0]'
+          DmaTransferDestinationAddress: '&Dma_DestBuf0_8bits[0]'
+          DmaTransferSourceAddressMovement: DMA_ADDRESS_INCREASE
+          DmaTransferDestinationAddressMovement: DMA_ADDRESS_INCREASE
+          DmaTransferSourceBurstNum: DMA_BURST_SIZE_1
+          DmaTransferDestinationBurstNum: DMA_BURST_SIZE_1
+          DmaTransferDataWidth: DMA_TRANSFER_DATA_8BIT
+          DmaTransferSize: 32
+          DmaTransferRemainingCountThr: 0
+          DmaTransferLinkedListEnable: false
+          DmaTransferDoubleBufferEnable: false
+          DmaTransferCircularBufferEnable: false
+          DmaTransferPatternEnable: false
+    - name: M2M_Continuous
+      DmaChannelId: 1
+      DmaChannelHwUnitAllocation: DMA0
+      DmaPhyChannel: 1
+      DmaChannelLinkedListEnable: false
+      DmaChannelContinuousEnable: true
+      DmaChannelDoubleBufferEnable: false
+      DmaChannelShadowOperationEnable: false
+      DmaChannelCircularBufferEnable: false
+      DmaChannelPatternEnable: false
+      DmaChannelInterruptEnable: true
+      DmaChTransferConfigFlowControl: DMA_M2M
+      DmaChannelSourceRequestSelect: DMA_REQUEST0_GTM
+      DmaChannelSourceGlobalRequestMUX: DMA_REQUEST0_GTM
+      DmaChannelDestinationRequestSelect: DMA_REQUEST0_GTM
+      DmaChannelDestinationGlobalRequestMUX: DMA_REQUEST0_GTM
+      DmaChannelNotification: DmaDemo_M2mContinuousNotif
+      DmaChannelInterruptConfig:
+        DmaChannelRemainCountInterruptEnable: false
+        DmaChScbRollbackInterruptEnable: false
+        DmaChDcbRollbackInterruptEnable: false
+        DmaChPatternMatchedInterruptEnable: false
+        DmaChannelTerminalCountInterruptEnable: true
+        DmaChannelErrorInterruptEnable: true
+      DmaChTransferConfig:
+        - name: M2M_Continuous_Transfer
+          DmaTransferId: 0
+          DmaTransferSourceAddress: Dma_SrcBuf0_16bits
+          DmaTransferDestinationAddress: Dma_DestBuf0_16bits
+          DmaTransferSourceAddressMovement: DMA_ADDRESS_INCREASE
+          DmaTransferDestinationAddressMovement: DMA_ADDRESS_INCREASE
+          DmaTransferSourceBurstNum: DMA_BURST_SIZE_1
+          DmaTransferDestinationBurstNum: DMA_BURST_SIZE_1
+          DmaTransferDataWidth: DMA_TRANSFER_DATA_16BIT
+          DmaTransferSize: 32
+          DmaTransferRemainingCountThr: 0
+          DmaTransferLinkedListEnable: false
+          DmaTransferDoubleBufferEnable: false
+          DmaTransferCircularBufferEnable: false
+          DmaTransferPatternEnable: false
+    - name: M2M_DoubleBuf
+      DmaChannelId: 2
+      DmaChannelHwUnitAllocation: DMA0
+      DmaPhyChannel: 2
+      DmaChannelLinkedListEnable: false
+      DmaChannelContinuousEnable: false
+      DmaChannelDoubleBufferEnable: true
+      DmaChannelShadowOperationEnable: false
+      DmaChannelCircularBufferEnable: false
+      DmaChannelPatternEnable: false
+      DmaChannelInterruptEnable: true
+      DmaChTransferConfigFlowControl: DMA_M2M
+      DmaChannelSourceRequestSelect: DMA_REQUEST0_GTM
+      DmaChannelSourceGlobalRequestMUX: DMA_REQUEST0_GTM
+      DmaChannelDestinationRequestSelect: DMA_REQUEST0_GTM
+      DmaChannelDestinationGlobalRequestMUX: DMA_REQUEST0_GTM
+      DmaChannelNotification: DmaDemo_M2mDoubleBufferNotif
+      DmaChannelInterruptConfig:
+        DmaChannelRemainCountInterruptEnable: false
+        DmaChScbRollbackInterruptEnable: false
+        DmaChDcbRollbackInterruptEnable: false
+        DmaChPatternMatchedInterruptEnable: false
+        DmaChannelTerminalCountInterruptEnable: true
+        DmaChannelErrorInterruptEnable: false
+      DmaChTransferConfig:
+        - name: M2M_DoubleBuf_Transfer
+          DmaTransferId: 0
+          DmaTransferSourceAddress: Dma_SrcBuf0_32bits
+          DmaTransferDestinationAddress: Dma_DestBuf0_32bits
+          DmaTransferSourceAddressMovement: DMA_ADDRESS_INCREASE
+          DmaTransferDestinationAddressMovement: DMA_ADDRESS_INCREASE
+          DmaTransferSourceBurstNum: DMA_BURST_SIZE_1
+          DmaTransferDestinationBurstNum: DMA_BURST_SIZE_1
+          DmaTransferDataWidth: DMA_TRANSFER_DATA_32BIT
+          DmaTransferSize: 32
+          DmaTransferRemainingCountThr: 0
+          DmaTransferLinkedListEnable: false
+          DmaTransferDoubleBufferEnable: true
+          DmaTransferDoubleBufferAssignment: ASPath:/Dma/Dma/DmaConfigSet/DmaDoubleBuffer_0
+          DmaTransferCircularBufferEnable: false
+          DmaTransferPatternEnable: false
+    - name: M2M_CircBuf
+      DmaChannelId: 3
+      DmaChannelHwUnitAllocation: DMA0
+      DmaPhyChannel: 3
+      DmaChannelLinkedListEnable: false
+      DmaChannelContinuousEnable: false
+      DmaChannelDoubleBufferEnable: false
+      DmaChannelShadowOperationEnable: false
+      DmaChannelCircularBufferEnable: true
+      DmaChannelPatternEnable: false
+      DmaChannelInterruptEnable: false
+      DmaChTransferConfigFlowControl: DMA_M2M
+      DmaChannelSourceRequestSelect: DMA_REQUEST0_GTM
+      DmaChannelSourceGlobalRequestMUX: DMA_REQUEST0_GTM
+      DmaChannelDestinationRequestSelect: DMA_REQUEST0_GTM
+      DmaChannelDestinationGlobalRequestMUX: DMA_REQUEST0_GTM
+      DmaChannelNotification: NULL_PTR
+      DmaChannelInterruptConfig:
+        DmaChannelRemainCountInterruptEnable: false
+        DmaChScbRollbackInterruptEnable: false
+        DmaChDcbRollbackInterruptEnable: false
+        DmaChPatternMatchedInterruptEnable: false
+        DmaChannelTerminalCountInterruptEnable: true
+        DmaChannelErrorInterruptEnable: false
+      DmaChTransferConfig:
+        - name: M2M_CircBuf_Transfer
+          DmaTransferId: 0
+          DmaTransferSourceAddress: Dma_SrcBuf0_8bits
+          DmaTransferDestinationAddress: Dma_DestBuf0_8bits
+          DmaTransferSourceAddressMovement: DMA_ADDRESS_INCREASE
+          DmaTransferDestinationAddressMovement: DMA_ADDRESS_INCREASE
+          DmaTransferSourceBurstNum: DMA_BURST_SIZE_1
+          DmaTransferDestinationBurstNum: DMA_BURST_SIZE_1
+          DmaTransferDataWidth: DMA_TRANSFER_DATA_8BIT
+          DmaTransferSize: 32
+          DmaTransferRemainingCountThr: 0
+          DmaTransferLinkedListEnable: false
+          DmaTransferDoubleBufferEnable: false
+          DmaTransferCircularBufferEnable: true
+          DmaTransferCircularBufferAssignment: ASPath:/Dma/Dma/DmaConfigSet/DmaCircularBuffer_0
+          DmaTransferPatternEnable: false
+    - name: M2M_LinkedList
+      DmaChannelId: 4
+      DmaChannelHwUnitAllocation: DMA0
+      DmaPhyChannel: 4
+      DmaChannelLinkedListEnable: true
+      DmaChannelContinuousEnable: false
+      DmaChannelDoubleBufferEnable: false
+      DmaChannelShadowOperationEnable: false
+      DmaChannelCircularBufferEnable: false
+      DmaChannelPatternEnable: false
+      DmaChannelInterruptEnable: true
+      DmaChTransferConfigFlowControl: DMA_M2M
+      DmaChannelSourceRequestSelect: DMA_REQUEST0_GTM
+      DmaChannelSourceGlobalRequestMUX: DMA_REQUEST0_GTM
+      DmaChannelDestinationRequestSelect: DMA_REQUEST0_GTM
+      DmaChannelDestinationGlobalRequestMUX: DMA_REQUEST0_GTM
+      DmaChannelNotification: DmaDemo_M2mLinkedListNotif
+      DmaChannelInterruptConfig:
+        DmaChannelRemainCountInterruptEnable: false
+        DmaChScbRollbackInterruptEnable: false
+        DmaChDcbRollbackInterruptEnable: false
+        DmaChPatternMatchedInterruptEnable: false
+        DmaChannelTerminalCountInterruptEnable: true
+        DmaChannelErrorInterruptEnable: false
+      DmaChTransferConfig:
+        - name: LinkedListTransfer0
+          DmaTransferId: 0
+          DmaTransferSourceAddress: Dma_SrcBuf0_8bits
+          DmaTransferDestinationAddress: Dma_DestBuf0_8bits
+          DmaTransferSourceAddressMovement: DMA_ADDRESS_INCREASE
+          DmaTransferDestinationAddressMovement: DMA_ADDRESS_INCREASE
+          DmaTransferSourceBurstNum: DMA_BURST_SIZE_1
+          DmaTransferDestinationBurstNum: DMA_BURST_SIZE_1
+          DmaTransferDataWidth: DMA_TRANSFER_DATA_8BIT
+          DmaTransferSize: 32
+          DmaTransferRemainingCountThr: 0
+          DmaTransferLinkedListEnable: false
+          DmaTransferLinkedListAssignment: ASPath:/Dma/Dma/DmaConfigSet/M2M_LinkedList/DmaChLinkedListItemConfig_0
+          DmaTransferDoubleBufferEnable: false
+          DmaTransferCircularBufferEnable: false
+          DmaTransferPatternEnable: false
+        - name: LinkedListTransfer1
+          DmaTransferId: 1
+          DmaTransferSourceAddress: Dma_SrcBuf0_16bits
+          DmaTransferDestinationAddress: Dma_DestBuf0_16bits
+          DmaTransferSourceAddressMovement: DMA_ADDRESS_INCREASE
+          DmaTransferDestinationAddressMovement: DMA_ADDRESS_INCREASE
+          DmaTransferSourceBurstNum: DMA_BURST_SIZE_1
+          DmaTransferDestinationBurstNum: DMA_BURST_SIZE_1
+          DmaTransferDataWidth: DMA_TRANSFER_DATA_16BIT
+          DmaTransferSize: 32
+          DmaTransferRemainingCountThr: 0
+          DmaTransferLinkedListEnable: false
+          DmaTransferDoubleBufferEnable: false
+          DmaTransferCircularBufferEnable: false
+          DmaTransferPatternEnable: false
+        - name: LinkedListTransfer2
+          DmaTransferId: 2
+          DmaTransferSourceAddress: Dma_SrcBuf0_32bits
+          DmaTransferDestinationAddress: Dma_DestBuf0_32bits
+          DmaTransferSourceAddressMovement: DMA_ADDRESS_INCREASE
+          DmaTransferDestinationAddressMovement: DMA_ADDRESS_INCREASE
+          DmaTransferSourceBurstNum: DMA_BURST_SIZE_1
+          DmaTransferDestinationBurstNum: DMA_BURST_SIZE_1
+          DmaTransferDataWidth: DMA_TRANSFER_DATA_32BIT
+          DmaTransferSize: 32
+          DmaTransferRemainingCountThr: 0
+          DmaTransferLinkedListEnable: true
+          DmaTransferLinkedListAssignment: ASPath:/Dma/Dma/DmaConfigSet/M2M_LinkedList/DmaChLinkedListItemConfig_0
+          DmaTransferDoubleBufferEnable: false
+          DmaTransferCircularBufferEnable: false
+          DmaTransferPatternEnable: false
+      DmaChLinkedListItemConfig:
+        - name: DmaChLinkedListItemConfig_0
+          DmaChLinkedListId: 0
+    - name: M2M_Shadow
+      DmaChannelId: 5
+      DmaChannelHwUnitAllocation: DMA1
+      DmaPhyChannel: 0
+      DmaChannelLinkedListEnable: false
+      DmaChannelContinuousEnable: false
+      DmaChannelDoubleBufferEnable: false
+      DmaChannelShadowOperationEnable: true
+      DmaChannelCircularBufferEnable: false
+      DmaChannelPatternEnable: false
+      DmaChannelInterruptEnable: true
+      DmaChTransferConfigFlowControl: DMA_M2M
+      DmaChannelSourceRequestSelect: DMA_REQUEST0_GTM
+      DmaChannelSourceGlobalRequestMUX: DMA_REQUEST0_GTM
+      DmaChannelDestinationRequestSelect: DMA_REQUEST0_GTM
+      DmaChannelDestinationGlobalRequestMUX: DMA_REQUEST0_GTM
+      DmaChannelNotification: DmaDemo_M2mShadowNotif
+      DmaChannelInterruptConfig:
+        DmaChannelRemainCountInterruptEnable: false
+        DmaChScbRollbackInterruptEnable: false
+        DmaChDcbRollbackInterruptEnable: false
+        DmaChPatternMatchedInterruptEnable: false
+        DmaChannelTerminalCountInterruptEnable: true
+        DmaChannelErrorInterruptEnable: false
+      DmaChTransferConfig:
+        - name: BasicTransfer
+          DmaTransferId: 0
+          DmaTransferSourceAddress: Dma_SrcBuf0_8bits
+          DmaTransferDestinationAddress: Dma_DestBuf0_8bits
+          DmaTransferSourceAddressMovement: DMA_ADDRESS_INCREASE
+          DmaTransferDestinationAddressMovement: DMA_ADDRESS_INCREASE
+          DmaTransferSourceBurstNum: DMA_BURST_SIZE_1
+          DmaTransferDestinationBurstNum: DMA_BURST_SIZE_1
+          DmaTransferDataWidth: DMA_TRANSFER_DATA_8BIT
+          DmaTransferSize: 32
+          DmaTransferRemainingCountThr: 0
+          DmaTransferLinkedListEnable: false
+          DmaTransferDoubleBufferEnable: false
+          DmaTransferCircularBufferEnable: false
+          DmaTransferPatternEnable: false
+        - name: ShadowTransfer0
+          DmaTransferId: 1
+          DmaTransferSourceAddress: Dma_SrcBuf0_16bits
+          DmaTransferDestinationAddress: Dma_DestBuf0_16bits
+          DmaTransferSourceAddressMovement: DMA_ADDRESS_INCREASE
+          DmaTransferDestinationAddressMovement: DMA_ADDRESS_INCREASE
+          DmaTransferSourceBurstNum: DMA_BURST_SIZE_1
+          DmaTransferDestinationBurstNum: DMA_BURST_SIZE_1
+          DmaTransferDataWidth: DMA_TRANSFER_DATA_16BIT
+          DmaTransferSize: 32
+          DmaTransferRemainingCountThr: 0
+          DmaTransferLinkedListEnable: false
+          DmaTransferDoubleBufferEnable: false
+          DmaTransferCircularBufferEnable: false
+          DmaTransferPatternEnable: false
+        - name: ShadowTransfer1
+          DmaTransferId: 2
+          DmaTransferSourceAddress: Dma_SrcBuf0_32bits
+          DmaTransferDestinationAddress: Dma_DestBuf0_32bits
+          DmaTransferSourceAddressMovement: DMA_ADDRESS_INCREASE
+          DmaTransferDestinationAddressMovement: DMA_ADDRESS_INCREASE
+          DmaTransferSourceBurstNum: DMA_BURST_SIZE_1
+          DmaTransferDestinationBurstNum: DMA_BURST_SIZE_1
+          DmaTransferDataWidth: DMA_TRANSFER_DATA_32BIT
+          DmaTransferSize: 32
+          DmaTransferRemainingCountThr: 0
+          DmaTransferLinkedListEnable: false
+          DmaTransferDoubleBufferEnable: false
+          DmaTransferCircularBufferEnable: false
+          DmaTransferPatternEnable: false
+      DmaChShadowConfig:
+        - name: DmaChShadowConfig_0
+          DmaChShadowId: 0
+          DmaChShadowLinkedListEnable: false
+          DmaChShadowLinkedListAssignment: ''
+          DmaChShadowTransferAssignment: ASPath:/Dma/Dma/DmaConfigSet/M2M_Shadow/ShadowTransfer0
+        - name: DmaChShadowConfig_1
+          DmaChShadowId: 1
+          DmaChShadowLinkedListEnable: false
+          DmaChShadowTransferAssignment: ASPath:/Dma/Dma/DmaConfigSet/M2M_Shadow/ShadowTransfer1
+    - name: M2M_Pattern
+      DmaChannelId: 6
+      DmaChannelHwUnitAllocation: DMA2
+      DmaPhyChannel: 0
+      DmaChannelLinkedListEnable: false
+      DmaChannelContinuousEnable: false
+      DmaChannelDoubleBufferEnable: false
+      DmaChannelShadowOperationEnable: false
+      DmaChannelCircularBufferEnable: false
+      DmaChannelPatternEnable: true
+      DmaChannelInterruptEnable: true
+      DmaChTransferConfigFlowControl: DMA_M2M
+      DmaChannelSourceRequestSelect: DMA_REQUEST0_GTM
+      DmaChannelSourceGlobalRequestMUX: DMA_REQUEST0_GTM
+      DmaChannelDestinationRequestSelect: DMA_REQUEST0_GTM
+      DmaChannelDestinationGlobalRequestMUX: DMA_REQUEST0_GTM
+      DmaChannelNotification: DmaDemo_M2mPatternNotif
+      DmaChannelInterruptConfig:
+        DmaChannelRemainCountInterruptEnable: false
+        DmaChScbRollbackInterruptEnable: false
+        DmaChDcbRollbackInterruptEnable: false
+        DmaChPatternMatchedInterruptEnable: true
+        DmaChannelTerminalCountInterruptEnable: true
+        DmaChannelErrorInterruptEnable: true
+      DmaChTransferConfig:
+        - name: M2M_Pattern_Transfer
+          DmaTransferId: 0
+          DmaTransferSourceAddress: Dma_SrcBuf0_8bits
+          DmaTransferDestinationAddress: Dma_DestBuf0_8bits
+          DmaTransferSourceAddressMovement: DMA_ADDRESS_INCREASE
+          DmaTransferDestinationAddressMovement: DMA_ADDRESS_INCREASE
+          DmaTransferSourceBurstNum: DMA_BURST_SIZE_1
+          DmaTransferDestinationBurstNum: DMA_BURST_SIZE_1
+          DmaTransferDataWidth: DMA_TRANSFER_DATA_8BIT
+          DmaTransferSize: 32
+          DmaTransferRemainingCountThr: 0
+          DmaTransferLinkedListEnable: false
+          DmaTransferDoubleBufferEnable: false
+          DmaTransferCircularBufferEnable: false
+          DmaTransferPatternEnable: true
+          DmaTransferPatternAssignment: ASPath:/Dma/Dma/DmaConfigSet/DmaPattern_0
+    - name: M2M_Daisy0
+      DmaChannelId: 7
+      DmaChannelHwUnitAllocation: DMA3
+      DmaPhyChannel: 0
+      DmaChannelLinkedListEnable: false
+      DmaChannelContinuousEnable: false
+      DmaChannelDoubleBufferEnable: false
+      DmaChannelShadowOperationEnable: false
+      DmaChannelCircularBufferEnable: false
+      DmaChannelPatternEnable: false
+      DmaChannelInterruptEnable: false
+      DmaChTransferConfigFlowControl: DMA_M2M
+      DmaChannelSourceRequestSelect: DMA_REQUEST0_GTM
+      DmaChannelSourceGlobalRequestMUX: DMA_REQUEST0_GTM
+      DmaChannelDestinationRequestSelect: DMA_REQUEST0_GTM
+      DmaChannelDestinationGlobalRequestMUX: DMA_REQUEST0_GTM
+      DmaChannelNotification: DmaDemo_M2mDaisyChain0Notif
+      DmaChannelInterruptConfig:
+        DmaChannelRemainCountInterruptEnable: false
+        DmaChScbRollbackInterruptEnable: false
+        DmaChDcbRollbackInterruptEnable: false
+        DmaChPatternMatchedInterruptEnable: false
+        DmaChannelTerminalCountInterruptEnable: false
+        DmaChannelErrorInterruptEnable: false
+      DmaChTransferConfig:
+        - name: M2M_Daisy0_Transfer
+          DmaTransferId: 0
+          DmaTransferSourceAddress: Dma_SrcBuf0_8bits
+          DmaTransferDestinationAddress: Dma_DestBuf0_8bits
+          DmaTransferSourceAddressMovement: DMA_ADDRESS_INCREASE
+          DmaTransferDestinationAddressMovement: DMA_ADDRESS_INCREASE
+          DmaTransferSourceBurstNum: DMA_BURST_SIZE_1
+          DmaTransferDestinationBurstNum: DMA_BURST_SIZE_1
+          DmaTransferDataWidth: DMA_TRANSFER_DATA_8BIT
+          DmaTransferSize: 32
+          DmaTransferRemainingCountThr: 0
+          DmaTransferLinkedListEnable: false
+          DmaTransferDoubleBufferEnable: false
+          DmaTransferCircularBufferEnable: false
+          DmaTransferPatternEnable: false
+    - name: M2M_Daisy1
+      DmaChannelId: 8
+      DmaChannelHwUnitAllocation: DMA3
+      DmaPhyChannel: 1
+      DmaChannelLinkedListEnable: false
+      DmaChannelContinuousEnable: false
+      DmaChannelDoubleBufferEnable: false
+      DmaChannelShadowOperationEnable: false
+      DmaChannelCircularBufferEnable: false
+      DmaChannelPatternEnable: false
+      DmaChannelInterruptEnable: true
+      DmaChTransferConfigFlowControl: DMA_M2M
+      DmaChannelSourceRequestSelect: DMA_REQUEST0_GTM
+      DmaChannelSourceGlobalRequestMUX: DMA_REQUEST0_GTM
+      DmaChannelDestinationRequestSelect: DMA_REQUEST0_GTM
+      DmaChannelDestinationGlobalRequestMUX: DMA_REQUEST0_GTM
+      DmaChannelNotification: DmaDemo_M2mDaisyChain1Notif
+      DmaChannelInterruptConfig:
+        DmaChannelRemainCountInterruptEnable: false
+        DmaChScbRollbackInterruptEnable: false
+        DmaChDcbRollbackInterruptEnable: false
+        DmaChPatternMatchedInterruptEnable: false
+        DmaChannelTerminalCountInterruptEnable: true
+        DmaChannelErrorInterruptEnable: false
+      DmaChTransferConfig:
+        - name: M2M_Daisy1_Transfer
+          DmaTransferId: 0
+          DmaTransferSourceAddress: Dma_SrcBuf0_16bits
+          DmaTransferDestinationAddress: Dma_DestBuf0_16bits
+          DmaTransferSourceAddressMovement: DMA_ADDRESS_INCREASE
+          DmaTransferDestinationAddressMovement: DMA_ADDRESS_INCREASE
+          DmaTransferSourceBurstNum: DMA_BURST_SIZE_1
+          DmaTransferDestinationBurstNum: DMA_BURST_SIZE_1
+          DmaTransferDataWidth: DMA_TRANSFER_DATA_16BIT
+          DmaTransferSize: 32
+          DmaTransferRemainingCountThr: 0
+          DmaTransferLinkedListEnable: false
+          DmaTransferDoubleBufferEnable: false
+          DmaTransferCircularBufferEnable: false
+          DmaTransferPatternEnable: false
+    - name: ADC1_Channel0
+      DmaChannelId: 9
+      DmaChannelHwUnitAllocation: DMA1
+      DmaPhyChannel: 2
+      DmaChannelLinkedListEnable: false
+      DmaChannelContinuousEnable: false
+      DmaChannelDoubleBufferEnable: false
+      DmaChannelShadowOperationEnable: false
+      DmaChannelCircularBufferEnable: false
+      DmaChannelPatternEnable: false
+      DmaChannelInterruptEnable: false
+      DmaChTransferConfigFlowControl: DMA_P2M
+      DmaChannelSourceRequestSelect: DMA_REQUEST23_SARADC1_RESULT0
+      DmaChannelSourceGlobalRequestMUX: DMA_REQUEST0_GTM
+      DmaChannelDestinationRequestSelect: DMA_REQUEST0_GTM
+      DmaChannelDestinationGlobalRequestMUX: DMA_REQUEST0_GTM
+      DmaChannelNotification: NULL_PTR
+      DmaChannelInterruptConfig:
+        DmaChannelTerminalCountInterruptEnable: false
+        DmaChannelErrorInterruptEnable: false
+        DmaChannelRemainCountInterruptEnable: false
+        DmaChScbRollbackInterruptEnable: false
+        DmaChDcbRollbackInterruptEnable: false
+        DmaChPatternMatchedInterruptEnable: false
+      DmaChTransferConfig:
+        - name: DmaChTransferConfig_0
+          DmaTransferId: 0
+          DmaTransferSourceAddress: 0xB00004C8U
+          DmaTransferDestinationAddress: '&Adc_DmaTransferSwTrigResult[0]'
+          DmaTransferSourceAddressMovement: DMA_ADDRESS_NO_INCREASE
+          DmaTransferDestinationAddressMovement: DMA_ADDRESS_INCREASE
+          DmaTransferSourceBurstNum: DMA_BURST_SIZE_1
+          DmaTransferDestinationBurstNum: DMA_BURST_SIZE_1
+          DmaTransferDataWidth: DMA_TRANSFER_DATA_16BIT
+          DmaTransferSize: 5
+          DmaTransferRemainingCountThr: 0
+          DmaTransferLinkedListEnable: false
+          DmaTransferDoubleBufferEnable: false
+          DmaTransferCircularBufferEnable: false
+          DmaTransferPatternEnable: false
+    - name: ADC1_Channel1
+      DmaChannelId: 10
+      DmaChannelHwUnitAllocation: DMA1
+      DmaPhyChannel: 3
+      DmaChannelLinkedListEnable: false
+      DmaChannelContinuousEnable: false
+      DmaChannelDoubleBufferEnable: false
+      DmaChannelShadowOperationEnable: false
+      DmaChannelCircularBufferEnable: false
+      DmaChannelPatternEnable: false
+      DmaChannelInterruptEnable: false
+      DmaChTransferConfigFlowControl: DMA_P2M
+      DmaChannelSourceRequestSelect: DMA_REQUEST24_SARADC1_RESULT1
+      DmaChannelSourceGlobalRequestMUX: DMA_REQUEST0_GTM
+      DmaChannelDestinationRequestSelect: DMA_REQUEST0_GTM
+      DmaChannelDestinationGlobalRequestMUX: DMA_REQUEST0_GTM
+      DmaChannelNotification: NULL_PTR
+      DmaChannelInterruptConfig:
+        DmaChannelTerminalCountInterruptEnable: false
+        DmaChannelErrorInterruptEnable: false
+        DmaChannelRemainCountInterruptEnable: false
+        DmaChScbRollbackInterruptEnable: false
+        DmaChDcbRollbackInterruptEnable: false
+        DmaChPatternMatchedInterruptEnable: false
+      DmaChTransferConfig:
+        - name: ADC1_Channel1_Transfer
+          DmaTransferId: 0
+          DmaTransferSourceAddress: 0xB00004CCU
+          DmaTransferDestinationAddress: '&Adc_DmaTransferSwTrigResult[5]'
+          DmaTransferSourceAddressMovement: DMA_ADDRESS_NO_INCREASE
+          DmaTransferDestinationAddressMovement: DMA_ADDRESS_INCREASE
+          DmaTransferSourceBurstNum: DMA_BURST_SIZE_1
+          DmaTransferDestinationBurstNum: DMA_BURST_SIZE_1
+          DmaTransferDataWidth: DMA_TRANSFER_DATA_16BIT
+          DmaTransferSize: 5
+          DmaTransferRemainingCountThr: 0
+          DmaTransferLinkedListEnable: false
+          DmaTransferDoubleBufferEnable: false
+          DmaTransferCircularBufferEnable: false
+          DmaTransferPatternEnable: false
+    - name: ADC1_Channel2
+      DmaChannelId: 11
+      DmaChannelHwUnitAllocation: DMA1
+      DmaPhyChannel: 4
+      DmaChannelLinkedListEnable: false
+      DmaChannelContinuousEnable: false
+      DmaChannelDoubleBufferEnable: false
+      DmaChannelShadowOperationEnable: false
+      DmaChannelCircularBufferEnable: false
+      DmaChannelPatternEnable: false
+      DmaChannelInterruptEnable: false
+      DmaChTransferConfigFlowControl: DMA_P2M
+      DmaChannelSourceRequestSelect: DMA_REQUEST25_SARADC1_RESULT2
+      DmaChannelSourceGlobalRequestMUX: DMA_REQUEST0_GTM
+      DmaChannelDestinationRequestSelect: DMA_REQUEST0_GTM
+      DmaChannelDestinationGlobalRequestMUX: DMA_REQUEST0_GTM
+      DmaChannelNotification: NULL_PTR
+      DmaChannelInterruptConfig:
+        DmaChannelTerminalCountInterruptEnable: false
+        DmaChannelErrorInterruptEnable: false
+        DmaChannelRemainCountInterruptEnable: false
+        DmaChScbRollbackInterruptEnable: false
+        DmaChDcbRollbackInterruptEnable: false
+        DmaChPatternMatchedInterruptEnable: false
+      DmaChTransferConfig:
+        - name: ADC1_Channel2_Transfer
+          DmaTransferId: 0
+          DmaTransferSourceAddress: 0xB00004D0U
+          DmaTransferDestinationAddress: '&Adc_DmaTransferSwTrigResult[10]'
+          DmaTransferSourceAddressMovement: DMA_ADDRESS_NO_INCREASE
+          DmaTransferDestinationAddressMovement: DMA_ADDRESS_INCREASE
+          DmaTransferSourceBurstNum: DMA_BURST_SIZE_1
+          DmaTransferDestinationBurstNum: DMA_BURST_SIZE_1
+          DmaTransferDataWidth: DMA_TRANSFER_DATA_16BIT
+          DmaTransferSize: 5
+          DmaTransferRemainingCountThr: 0
+          DmaTransferLinkedListEnable: false
+          DmaTransferDoubleBufferEnable: false
+          DmaTransferCircularBufferEnable: false
+          DmaTransferPatternEnable: false
+    - name: ADC1_Channel3
+      DmaChannelId: 12
+      DmaChannelHwUnitAllocation: DMA1
+      DmaPhyChannel: 5
+      DmaChannelLinkedListEnable: false
+      DmaChannelContinuousEnable: false
+      DmaChannelDoubleBufferEnable: false
+      DmaChannelShadowOperationEnable: false
+      DmaChannelCircularBufferEnable: false
+      DmaChannelPatternEnable: false
+      DmaChannelInterruptEnable: false
+      DmaChTransferConfigFlowControl: DMA_P2M
+      DmaChannelSourceRequestSelect: DMA_REQUEST26_SARADC1_RESULT3
+      DmaChannelSourceGlobalRequestMUX: DMA_REQUEST0_GTM
+      DmaChannelDestinationRequestSelect: DMA_REQUEST0_GTM
+      DmaChannelDestinationGlobalRequestMUX: DMA_REQUEST0_GTM
+      DmaChannelNotification: NULL_PTR
+      DmaChannelInterruptConfig:
+        DmaChannelTerminalCountInterruptEnable: false
+        DmaChannelErrorInterruptEnable: false
+        DmaChannelRemainCountInterruptEnable: false
+        DmaChScbRollbackInterruptEnable: false
+        DmaChDcbRollbackInterruptEnable: false
+        DmaChPatternMatchedInterruptEnable: false
+      DmaChTransferConfig:
+        - name: ADC1_Channel3_Transfer
+          DmaTransferId: 0
+          DmaTransferSourceAddress: 0xB00004D4U
+          DmaTransferDestinationAddress: '&Adc_DmaTransferSwTrigResult[15]'
+          DmaTransferSourceAddressMovement: DMA_ADDRESS_NO_INCREASE
+          DmaTransferDestinationAddressMovement: DMA_ADDRESS_INCREASE
+          DmaTransferSourceBurstNum: DMA_BURST_SIZE_1
+          DmaTransferDestinationBurstNum: DMA_BURST_SIZE_1
+          DmaTransferDataWidth: DMA_TRANSFER_DATA_16BIT
+          DmaTransferSize: 5
+          DmaTransferRemainingCountThr: 0
+          DmaTransferLinkedListEnable: false
+          DmaTransferDoubleBufferEnable: false
+          DmaTransferCircularBufferEnable: false
+          DmaTransferPatternEnable: false
+    - name: ADC1_Channel7
+      DmaChannelId: 13
+      DmaChannelHwUnitAllocation: DMA1
+      DmaPhyChannel: 6
+      DmaChannelLinkedListEnable: false
+      DmaChannelContinuousEnable: true
+      DmaChannelDoubleBufferEnable: false
+      DmaChannelShadowOperationEnable: false
+      DmaChannelCircularBufferEnable: false
+      DmaChannelPatternEnable: false
+      DmaChannelInterruptEnable: false
+      DmaChTransferConfigFlowControl: DMA_P2M
+      DmaChannelSourceRequestSelect: DMA_REQUEST30_SARADC1_RESULT7
+      DmaChannelSourceGlobalRequestMUX: DMA_REQUEST0_GTM
+      DmaChannelDestinationRequestSelect: DMA_REQUEST0_GTM
+      DmaChannelDestinationGlobalRequestMUX: DMA_REQUEST0_GTM
+      DmaChannelNotification: NULL_PTR
+      DmaChannelInterruptConfig:
+        DmaChannelTerminalCountInterruptEnable: false
+        DmaChannelErrorInterruptEnable: false
+        DmaChannelRemainCountInterruptEnable: false
+        DmaChScbRollbackInterruptEnable: false
+        DmaChDcbRollbackInterruptEnable: false
+        DmaChPatternMatchedInterruptEnable: false
+      DmaChTransferConfig:
+        - name: ADC1_Channel7_Transfer
+          DmaTransferId: 0
+          DmaTransferSourceAddress: 0xB00004E4U
+          DmaTransferDestinationAddress: '&Adc_DmaTransferSwTrigResult[3]'
+          DmaTransferSourceAddressMovement: DMA_ADDRESS_NO_INCREASE
+          DmaTransferDestinationAddressMovement: DMA_ADDRESS_NO_INCREASE
+          DmaTransferSourceBurstNum: DMA_BURST_SIZE_1
+          DmaTransferDestinationBurstNum: DMA_BURST_SIZE_1
+          DmaTransferDataWidth: DMA_TRANSFER_DATA_16BIT
+          DmaTransferSize: 1
+          DmaTransferRemainingCountThr: 0
+          DmaTransferLinkedListEnable: false
+          DmaTransferDoubleBufferEnable: false
+          DmaTransferCircularBufferEnable: false
+          DmaTransferPatternEnable: false
+    - name: ADC1_GroupSwTrig2
+      DmaChannelId: 14
+      DmaChannelHwUnitAllocation: DMA1
+      DmaPhyChannel: 7
+      DmaChannelLinkedListEnable: true
+      DmaChannelContinuousEnable: true
+      DmaChannelDoubleBufferEnable: false
+      DmaChannelShadowOperationEnable: false
+      DmaChannelCircularBufferEnable: false
+      DmaChannelPatternEnable: false
+      DmaChannelInterruptEnable: false
+      DmaChTransferConfigFlowControl: DMA_M2M
+      DmaChannelSourceRequestSelect: DMA_REQUEST0_GTM
+      DmaChannelSourceGlobalRequestMUX: DMA_REQUEST0_GTM
+      DmaChannelDestinationRequestSelect: DMA_REQUEST0_GTM
+      DmaChannelDestinationGlobalRequestMUX: DMA_REQUEST0_GTM
+      DmaChannelNotification: NULL_PTR
+      DmaChannelInterruptConfig:
+        DmaChannelTerminalCountInterruptEnable: false
+        DmaChannelErrorInterruptEnable: false
+        DmaChannelRemainCountInterruptEnable: false
+        DmaChScbRollbackInterruptEnable: false
+        DmaChDcbRollbackInterruptEnable: false
+        DmaChPatternMatchedInterruptEnable: false
+      DmaChTransferConfig:
+        - name: DmaChTransfer_ADC1_Channel4
+          DmaTransferId: 0
+          DmaTransferSourceAddress: 0xB00004D8U
+          DmaTransferDestinationAddress: '&Adc_DmaTransferSwTrigResult[0]'
+          DmaTransferSourceAddressMovement: DMA_ADDRESS_NO_INCREASE
+          DmaTransferDestinationAddressMovement: DMA_ADDRESS_NO_INCREASE
+          DmaTransferSourceBurstNum: DMA_BURST_SIZE_1
+          DmaTransferDestinationBurstNum: DMA_BURST_SIZE_1
+          DmaTransferDataWidth: DMA_TRANSFER_DATA_16BIT
+          DmaTransferSize: 1
+          DmaTransferRemainingCountThr: 0
+          DmaTransferLinkedListEnable: true
+          DmaTransferLinkedListAssignment: ASPath:/Dma/Dma/DmaConfigSet/ADC1_GroupSwTrig2/DmaChLinkedListItemConfig_0
+          DmaTransferDoubleBufferEnable: false
+          DmaTransferCircularBufferEnable: false
+          DmaTransferPatternEnable: false
+        - name: DmaChTransfer_ADC1_Channel5
+          DmaTransferId: 1
+          DmaTransferSourceAddress: 0xB00004DCU
+          DmaTransferDestinationAddress: '&Adc_DmaTransferSwTrigResult[1]'
+          DmaTransferSourceAddressMovement: DMA_ADDRESS_NO_INCREASE
+          DmaTransferDestinationAddressMovement: DMA_ADDRESS_NO_INCREASE
+          DmaTransferSourceBurstNum: DMA_BURST_SIZE_1
+          DmaTransferDestinationBurstNum: DMA_BURST_SIZE_1
+          DmaTransferDataWidth: DMA_TRANSFER_DATA_16BIT
+          DmaTransferSize: 1
+          DmaTransferRemainingCountThr: 0
+          DmaTransferLinkedListEnable: false
+          DmaTransferDoubleBufferEnable: false
+          DmaTransferCircularBufferEnable: false
+          DmaTransferPatternEnable: false
+        - name: DmaChTransfer_ADC1_Channel6
+          DmaTransferId: 2
+          DmaTransferSourceAddress: 0xB00004E0U
+          DmaTransferDestinationAddress: '&Adc_DmaTransferSwTrigResult[2]'
+          DmaTransferSourceAddressMovement: DMA_ADDRESS_NO_INCREASE
+          DmaTransferDestinationAddressMovement: DMA_ADDRESS_NO_INCREASE
+          DmaTransferSourceBurstNum: DMA_BURST_SIZE_1
+          DmaTransferDestinationBurstNum: DMA_BURST_SIZE_1
+          DmaTransferDataWidth: DMA_TRANSFER_DATA_16BIT
+          DmaTransferSize: 1
+          DmaTransferRemainingCountThr: 0
+          DmaTransferLinkedListEnable: false
+          DmaTransferDoubleBufferEnable: false
+          DmaTransferCircularBufferEnable: false
+          DmaTransferPatternEnable: false
+      DmaChLinkedListItemConfig:
+        - name: DmaChLinkedListItemConfig_0
+          DmaChLinkedListId: 0
+    - name: SPITx
+      DmaChannelId: 15
+      DmaChannelHwUnitAllocation: DMA2
+      DmaPhyChannel: 2
+      DmaChannelLinkedListEnable: false
+      DmaChannelContinuousEnable: true
+      DmaChannelDoubleBufferEnable: false
+      DmaChannelShadowOperationEnable: false
+      DmaChannelCircularBufferEnable: false
+      DmaChannelPatternEnable: false
+      DmaChannelInterruptEnable: false
+      DmaChTransferConfigFlowControl: DMA_M2P
+      DmaChannelSourceRequestSelect: DMA_REQUEST0_GTM
+      DmaChannelSourceGlobalRequestMUX: DMA_REQUEST0_GTM
+      DmaChannelDestinationRequestSelect: DMA_REQUEST0_ESPI0_TX
+      DmaChannelDestinationGlobalRequestMUX: DMA_REQUEST0_GTM
+      DmaChannelNotification: NULL_PTR
+      DmaChannelInterruptConfig:
+        DmaChannelTerminalCountInterruptEnable: false
+        DmaChannelErrorInterruptEnable: false
+        DmaChannelRemainCountInterruptEnable: false
+        DmaChScbRollbackInterruptEnable: false
+        DmaChDcbRollbackInterruptEnable: false
+        DmaChPatternMatchedInterruptEnable: false
+    - name: SPIRx
+      DmaChannelId: 16
+      DmaChannelHwUnitAllocation: DMA2
+      DmaPhyChannel: 3
+      DmaChannelLinkedListEnable: false
+      DmaChannelContinuousEnable: true
+      DmaChannelDoubleBufferEnable: false
+      DmaChannelShadowOperationEnable: false
+      DmaChannelCircularBufferEnable: false
+      DmaChannelPatternEnable: false
+      DmaChannelInterruptEnable: false
+      DmaChTransferConfigFlowControl: DMA_P2M
+      DmaChannelSourceRequestSelect: DMA_REQUEST1_ESPI0_RX
+      DmaChannelSourceGlobalRequestMUX: DMA_REQUEST0_GTM
+      DmaChannelDestinationRequestSelect: DMA_REQUEST0_GTM
+      DmaChannelDestinationGlobalRequestMUX: DMA_REQUEST0_GTM
+      DmaChannelNotification: Spi_DmaNotification
+      DmaChannelInterruptConfig:
+        DmaChannelTerminalCountInterruptEnable: false
+        DmaChannelErrorInterruptEnable: false
+        DmaChannelRemainCountInterruptEnable: false
+        DmaChScbRollbackInterruptEnable: false
+        DmaChDcbRollbackInterruptEnable: false
+        DmaChPatternMatchedInterruptEnable: false
+    - name: Dsadc3
+      DmaChannelId: 17
+      DmaChannelHwUnitAllocation: DMA1
+      DmaPhyChannel: 8
+      DmaChannelLinkedListEnable: false
+      DmaChannelContinuousEnable: true
+      DmaChannelDoubleBufferEnable: false
+      DmaChannelShadowOperationEnable: false
+      DmaChannelCircularBufferEnable: false
+      DmaChannelPatternEnable: false
+      DmaChannelInterruptEnable: false
+      DmaChTransferConfigFlowControl: DMA_P2M
+      DmaChannelSourceRequestSelect: DMA_REQUEST3_DSADC3
+      DmaChannelSourceGlobalRequestMUX: DMA_REQUEST0_GTM
+      DmaChannelDestinationRequestSelect: DMA_REQUEST0_GTM
+      DmaChannelDestinationGlobalRequestMUX: DMA_REQUEST0_GTM
+      DmaChannelNotification: NULL_PTR
+      DmaChannelInterruptConfig:
+        DmaChannelTerminalCountInterruptEnable: false
+        DmaChannelErrorInterruptEnable: false
+        DmaChannelRemainCountInterruptEnable: false
+        DmaChScbRollbackInterruptEnable: false
+        DmaChDcbRollbackInterruptEnable: false
+        DmaChPatternMatchedInterruptEnable: false
+      DmaChTransferConfig:
+        - name: Dsadc3Transfer
+          DmaTransferId: 0
+          DmaTransferSourceAddress: 0xB0012414U
+          DmaTransferDestinationAddress: '&DsadcDemo_MainConvResult[0]'
+          DmaTransferSourceAddressMovement: DMA_ADDRESS_NO_INCREASE
+          DmaTransferDestinationAddressMovement: DMA_ADDRESS_INCREASE
+          DmaTransferSourceBurstNum: DMA_BURST_SIZE_1
+          DmaTransferDestinationBurstNum: DMA_BURST_SIZE_1
+          DmaTransferDataWidth: DMA_TRANSFER_DATA_16BIT
+          DmaTransferSize: 10
+          DmaTransferRemainingCountThr: 0
+          DmaTransferLinkedListEnable: false
+          DmaTransferDoubleBufferEnable: false
+          DmaTransferCircularBufferEnable: false
+          DmaTransferPatternEnable: false
+    - name: ADC1_AllChToOneResReg
+      DmaChannelId: 18
+      DmaChannelHwUnitAllocation: DMA1
+      DmaPhyChannel: 9
+      DmaChannelLinkedListEnable: false
+      DmaChannelContinuousEnable: true
+      DmaChannelDoubleBufferEnable: false
+      DmaChannelShadowOperationEnable: false
+      DmaChannelCircularBufferEnable: false
+      DmaChannelPatternEnable: false
+      DmaChannelInterruptEnable: false
+      DmaChTransferConfigFlowControl: DMA_P2M
+      DmaChannelSourceRequestSelect: DMA_REQUEST38_SARADC1_RESULT15
+      DmaChannelSourceGlobalRequestMUX: DMA_REQUEST0_GTM
+      DmaChannelDestinationRequestSelect: DMA_REQUEST0_GTM
+      DmaChannelDestinationGlobalRequestMUX: DMA_REQUEST0_GTM
+      DmaChannelNotification: NULL_PTR
+      DmaChannelInterruptConfig:
+        DmaChannelTerminalCountInterruptEnable: false
+        DmaChannelErrorInterruptEnable: false
+        DmaChannelRemainCountInterruptEnable: false
+        DmaChScbRollbackInterruptEnable: false
+        DmaChDcbRollbackInterruptEnable: false
+        DmaChPatternMatchedInterruptEnable: false
+      DmaChTransferConfig:
+        - name: ADC1_AllChToOneResRegTransfer
+          DmaTransferId: 0
+          DmaTransferSourceAddress: 0xB0000504U
+          DmaTransferDestinationAddress: '&Adc_DmaTransferSwTrigResult[0]'
+          DmaTransferSourceAddressMovement: DMA_ADDRESS_NO_INCREASE
+          DmaTransferDestinationAddressMovement: DMA_ADDRESS_INCREASE
+          DmaTransferSourceBurstNum: DMA_BURST_SIZE_1
+          DmaTransferDestinationBurstNum: DMA_BURST_SIZE_1
+          DmaTransferDataWidth: DMA_TRANSFER_DATA_16BIT
+          DmaTransferSize: 6
+          DmaTransferRemainingCountThr: 0
+          DmaTransferLinkedListEnable: false
+          DmaTransferDoubleBufferEnable: false
+          DmaTransferCircularBufferEnable: false
+          DmaTransferPatternEnable: false
+  DmaDoubleBuffer:
+    - name: DmaDoubleBuffer_0
+      DmaDoubleBufferId: 0
+      DmaDoubleBufferAddress: Dma_SrcBuf1_32bits
+      DmaDoubleBufferSelect: SOURCE
+      DmaDoubleBufferSwitchMethod: DMA_DBSWITCHMODE_HW_SW
+      DmaDoubleBufferFrozenNotification: DmaDemo_DoubleBuffer0_Notif
+  DmaCircularBuffer:
+    - name: DmaCircularBuffer_0
+      DmaCircularBufferId: 0
+      DmaSourceCircularBufferSize: DMA_CBSIZE_4BYTE
+      DmaDestinationCircularBufferSize: DMA_CBSIZE_NONE
+      DmaDcbRollbackHaltEnable: false
+  DmaPattern:
+    - name: DmaPattern_0
+      DmaPatternId: 0
+      DmaPatternSize: DMA_PATTERNSIZE_8BIT
+      DmaPatternData: 170
+      DmaPatternDataMaskBits: 0
+      DmaTransferStopPatternMatched: true
+  DmaDaisyChain:
+    - name: DmaDaisyChain_0
+      DmaDaisyChainId: 0
+    - name: DmaDaisyChain_ADC1_GroupSwTrig2
+      DmaDaisyChainId: 1
+
+CommonPublishedInformation:
+  ArReleaseMajorVersion: 4
+  ArReleaseMinorVersion: 4
+  ArReleaseRevisionVersion: 0
+  ModuleId: 255
+  SwMajorVersion: 1
+  SwMinorVersion: 2
+  SwPatchVersion: 0
+  VendorId: 175

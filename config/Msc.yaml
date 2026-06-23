@@ -1,0 +1,70 @@
+IMPLEMENTATION_CONFIG_VARIANT: VariantPostBuild
+
+MscConfigSet:
+  MscModuleConfiguration:
+    - name: MscModuleConfiguration_0
+      MscHWUnitMapping: Msc_0
+      MscClockConfiguration:
+        MscSerialOutputFrequency: 2500000
+        MscUpstreamDivider: MSC_UPDIV_16
+        MscClockDividerMode: MSC_DIVMODE_FRACTIONAL
+      MscTxConfiguration:
+        MscDataFrameTxMode: MSC_TRANSMODE_TRIGGERED
+        MscPassiveTimeFrameNumber: 0
+        MscCDCMode: MSC_CDCMODE_ENABLED
+        MscTxSignalTypeConfiguration:
+          MscTxClockSignalType: MSC_FCLLINEPOLARITY_NONINVERTED
+          MscTxDataSignalType: MSC_SIGNALPOLARITY_NONINVERTED
+          MscTxChipSelectSignalType: MSC_SIGNALPOLARITY_INVERTED
+          MscActivateClock: MSC_FCLVALID_ALWAYS
+        MscCmdFrameConfiguration:
+          MscCmdFrameLen: 15
+          MscCmdPassivePhaseLen: 2
+          MscCmdFrameIntService: MSC_INTRNODE_SR0
+          MscCmdFrameNotification: Msc0_CmdFrameNotification
+        MscTimeFrameConfiguration:
+          MscTimeFrameNotification: Msc0_TimeFrameNotification
+        MscDataFrameConfiguration:
+          MscSelectionBitHighEnable: MSC_SELBIT_NONE
+          MscSelectionBitLowEnable: MSC_SELBIT_LOWLEVEL
+          MscPassivePhaseLen: 4
+          MscDataFrameSrlLen: 16
+          MscDataFrameSrhLen: 15
+          MscDataFrameIntService: MSC_INTRNODE_SR2
+          MscDataFrameIntType: MSC_DFINTERRUPT_LASTBIT
+          MscDataFrameNotification: Msc0_DataFrameNotification
+        MscPinInjectConfiguration: {}
+      MscRxConfiguration:
+        MscRxFrameType: MSC_FRAMETYPE_16BIT
+        MscRxParityType: MSC_PARITY_EVEN
+        MscRxFrameIntService: MSC_INTRNODE_SR2
+        MscRxFrameIntType: MSC_RDITYPE_RECEIVEINUD3
+        MscRxIntDelayEnabled: MSC_REQDELAY_NODELAY
+        MscRxFrameNotification: Msc0_RxNotification
+        MscRxSignalTypeConfiguration:
+          MscRxClockSignalType: MSC_SIGNALPOLARITY_NONINVERTED
+
+MscConfigurationOfOptApiServices:
+  MscGetVersionInfo: true
+  MscDeInitApi: true
+  Msc_GetRxDataApi: true
+  MscGetTxStatusApi: true
+  MscSelectRxDeviceApi: true
+  MscTxDataFrameApi: true
+  MscChangeTxStateApi: true
+  MscChangeRxStateApi: true
+  Msc_StartRxTimeoutAPI: false
+  MscGetRxTimeoutStatusApi: true
+
+MscDriverConfiguration:
+  MscDevErrorDetect: true
+
+CommonPublishedInformation:
+  ArReleaseMajorVersion: 4
+  ArReleaseMinorVersion: 4
+  ArReleaseRevisionVersion: 0
+  SwMajorVersion: 1
+  SwMinorVersion: 2
+  SwPatchVersion: 0
+  ModuleId: 255
+  VendorId: 175

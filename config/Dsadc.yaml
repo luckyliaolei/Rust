@@ -1,0 +1,236 @@
+IMPLEMENTATION_CONFIG_VARIANT: VariantPostBuild
+
+DsadcDemEventParameterRefs: {}
+
+DsadcConfigSet:
+  DsadcAnalogClockSource: ASPath:/Mcu/Mcu/McuModuleConfiguration/McuClockSettingConfig_0/DSADC_CLK
+  DsadcChannel:
+    - name: SingleInt
+      DsadcChannelId: 0
+      DsadcHwUnitId: DSADC0
+      DsadcResultHandlingImplementation: DSADC_INTERRUPT_MODE
+      DsadcChAuxiliaryFilterChainEnable: true
+      DsadcChAuxFilterResultAcquisitionEnable: true
+      DsadcAccessMode: DSADC_ACCESS_MODE_SINGLE
+      DsadcStreamBufferMode: DSADC_STREAM_BUFFER_LEANER
+      DsadcTriggerMode: DSADC_TRIGG_MODE_EXTERNAL
+      DsadcChTimestampEnable: true
+      DsadcGateActiveLevel: DSADC_GATE_HIGH_LEVEL
+      DsadcStreamingNumSamples: 1
+      DsadcModulatorConfig:
+        - name: DsadcModulatorConfig_0
+          DsadcDitheringEnable: false
+          DsadcInputGain: DSADC_INPUT_GAIN_0dB
+          DsadcInputMuxChangeMode: DSADC_INPUTMUX_CHANGE_PRESET
+          DsadcInputMuxControlMode: DSADC_INPUTMUX_CTRL_SW
+          DsadcInputMuxInitPin: DSADC_INPUT_PIN_A
+          DsadcNegativeInputLine: DSADC_NEG_INPUT_COMM_MODE_VOLT
+          DsadcPositiveInputLine: DSADC_POS_INPUT_COMM_MODE_VOLT
+          DsadcCommonModeVoltageSelect: DSADC_COMM_MODE_VOLT_3
+      DsadcDemodulatorConfig:
+        - name: DsadcDemodulatorConfig_0
+          DsadcResultDisplayMode: DSADC_RES_MODE_SIGNED
+          DsadcTriggerSelect: DSADC_0_GTM_DSADC_TRIGGER0
+          DsadcTimestampConfig:
+            - name: DsadcTimestampConfig_0
+              DsadcTimestampClockDivider: 15
+              DsadcTimestampCounterClockSel: DSADC_TIMESTAMPCLOCKDIVIDER_8
+              DsadcInputMuxDispEnable: false
+              DsadcTimestampTrigSignal: DSADC_TIMESTAMP_TRIG_RISING_EDGE
+      DsadcFilterConfig:
+        - name: DsadcFilterConfig_0
+          DsadcFilterFIR0Enable: true
+          DsadcFilterFIR0DecimationRate: 2
+          DsadcFilterFIR0OutputShift: 0
+          DsadcFilterFIR1Enable: true
+          DsadcFilterFIR1DecimationRate: 2
+          DsadcFilterFIR1OutputShift: 0
+          DsadcFilterCICEnable: true
+          DsadcFilterCICSelect: CIC4
+          DsadcFilterCICSamplingFactor: 128
+          DsadcFilterOffsetComp: DSADC_OFFSET_COMP_FILTER_DISABLE
+          DsadcChIntegratorEnable: false
+          DsadcChMeanMode: DSADC_MEAN_POINTS_MODE
+          DsadcChMeanPoints: 10
+          DsadcChMeanPointShiftLength: DSADC_MEAN_POINT_16
+          DsadcAuxFilterConfig:
+            DsadcAuxFilterCICEnable: true
+            DsadcAuxFilterCICSelect: CIC4
+            DsadcAuxFilterCICDecimationFactor: 32
+          DsadcLimitCheckingConfig:
+            - name: DsadcLimitCheckingConfig_0
+              DsadcLimitCheckingEnable: true
+              DsadcLowerBoundaryValue: 0
+              DsadcUpperBoundaryValue: 0
+              DsadcBelowLowerLimitEventEnable: true
+              DsadcAboveUpperLimitEventEnable: false
+    - name: StreamingLinear
+      DsadcChannelId: 1
+      DsadcHwUnitId: DSADC1
+      DsadcResultHandlingImplementation: DSADC_INTERRUPT_MODE
+      DsadcChAuxiliaryFilterChainEnable: true
+      DsadcChAuxFilterResultAcquisitionEnable: false
+      DsadcAccessMode: DSADC_ACCESS_MODE_STREAMING
+      DsadcStreamBufferMode: DSADC_STREAM_BUFFER_LEANER
+      DsadcTriggerMode: DSADC_TRIGG_MODE_CONTINUOUS
+      DsadcChTimestampEnable: false
+      DsadcGateActiveLevel: DSADC_GATE_HIGH_LEVEL
+      DsadcStreamingNumSamples: 5
+      DsadcModulatorConfig:
+        - name: DsadcModulatorConfig_0
+          DsadcDitheringEnable: false
+          DsadcInputGain: DSADC_INPUT_GAIN_0dB
+          DsadcInputMuxChangeMode: DSADC_INPUTMUX_CHANGE_PRESET
+          DsadcInputMuxControlMode: DSADC_INPUTMUX_CTRL_SW
+          DsadcInputMuxInitPin: DSADC_INPUT_PIN_A
+          DsadcNegativeInputLine: DSADC_NEG_INPUT_COMM_MODE_VOLT
+          DsadcPositiveInputLine: DSADC_POS_INPUT_COMM_MODE_VOLT
+          DsadcCommonModeVoltageSelect: DSADC_COMM_MODE_VOLT_0
+      DsadcDemodulatorConfig:
+        - name: DsadcDemodulatorConfig_0
+          DsadcResultDisplayMode: DSADC_RES_MODE_SIGNED
+          DsadcTriggerSelect: DSADC_0_GTM_DSADC_TRIGGER0
+      DsadcFilterConfig:
+        - name: DsadcFilterConfig_0
+          DsadcFilterFIR0Enable: true
+          DsadcFilterFIR0DecimationRate: 2
+          DsadcFilterFIR0OutputShift: 0
+          DsadcFilterFIR1Enable: true
+          DsadcFilterFIR1DecimationRate: 2
+          DsadcFilterFIR1OutputShift: 0
+          DsadcFilterCICEnable: true
+          DsadcFilterCICSelect: CIC4
+          DsadcFilterCICSamplingFactor: 64
+          DsadcFilterOffsetComp: DSADC_OFFSET_COMP_FILTER_DISABLE
+          DsadcChIntegratorEnable: false
+          DsadcChMeanMode: DSADC_SINGLE_CARRIER_MODE
+          DsadcChMeanPoints: 1
+          DsadcChMeanPointShiftLength: DSADC_MEAN_POINT_2
+          DsadcAuxFilterConfig:
+            DsadcAuxFilterCICEnable: false
+            DsadcAuxFilterCICSelect: CIC1
+            DsadcAuxFilterCICDecimationFactor: 4
+    - name: StreamingCircular
+      DsadcChannelId: 2
+      DsadcHwUnitId: DSADC2
+      DsadcResultHandlingImplementation: DSADC_INTERRUPT_MODE
+      DsadcChAuxiliaryFilterChainEnable: false
+      DsadcChAuxFilterResultAcquisitionEnable: false
+      DsadcAccessMode: DSADC_ACCESS_MODE_STREAMING
+      DsadcStreamBufferMode: DSADC_STREAM_BUFFER_CIRCULAR
+      DsadcTriggerMode: DSADC_TRIGG_MODE_CONTINUOUS
+      DsadcChTimestampEnable: false
+      DsadcGateActiveLevel: DSADC_GATE_HIGH_LEVEL
+      DsadcStreamingNumSamples: 10
+      DsadcBufferFullNotification: DsadcDemo_CircularBufferFull
+      DsadcModulatorConfig:
+        - name: DsadcModulatorConfig_0
+          DsadcDitheringEnable: false
+          DsadcInputGain: DSADC_INPUT_GAIN_0dB
+          DsadcInputMuxChangeMode: DSADC_INPUTMUX_CHANGE_PRESET
+          DsadcInputMuxControlMode: DSADC_INPUTMUX_CTRL_SW
+          DsadcInputMuxInitPin: DSADC_INPUT_PIN_A
+          DsadcNegativeInputLine: DSADC_NEG_INPUT_COMM_MODE_VOLT
+          DsadcPositiveInputLine: DSADC_POS_INPUT_COMM_MODE_VOLT
+          DsadcCommonModeVoltageSelect: DSADC_COMM_MODE_VOLT_0
+      DsadcDemodulatorConfig:
+        - name: DsadcDemodulatorConfig_0
+          DsadcResultDisplayMode: DSADC_RES_MODE_SIGNED
+          DsadcTriggerSelect: DSADC_0_GTM_DSADC_TRIGGER0
+      DsadcFilterConfig:
+        - name: DsadcFilterConfig_0
+          DsadcFilterFIR0Enable: true
+          DsadcFilterFIR0DecimationRate: 2
+          DsadcFilterFIR0OutputShift: 0
+          DsadcFilterFIR1Enable: true
+          DsadcFilterFIR1DecimationRate: 2
+          DsadcFilterFIR1OutputShift: 0
+          DsadcFilterCICEnable: true
+          DsadcFilterCICSelect: CIC4
+          DsadcFilterCICSamplingFactor: 64
+          DsadcFilterOffsetComp: DSADC_OFFSET_COMP_FILTER_DISABLE
+          DsadcChIntegratorEnable: false
+          DsadcChMeanMode: DSADC_SINGLE_CARRIER_MODE
+          DsadcChMeanPoints: 1
+          DsadcChMeanPointShiftLength: DSADC_MEAN_POINT_2
+          DsadcAuxFilterConfig:
+            DsadcAuxFilterCICEnable: false
+            DsadcAuxFilterCICSelect: CIC1
+            DsadcAuxFilterCICDecimationFactor: 4
+    - name: SingleDma
+      DsadcChannelId: 3
+      DsadcHwUnitId: DSADC3
+      DsadcResultHandlingImplementation: DSADC_DMA_MODE
+      DsadcChAuxiliaryFilterChainEnable: false
+      DsadcChAuxFilterResultAcquisitionEnable: false
+      DsadcAccessMode: DSADC_ACCESS_MODE_SINGLE
+      DsadcStreamBufferMode: DSADC_STREAM_BUFFER_CIRCULAR
+      DsadcTriggerMode: DSADC_TRIGG_MODE_CONTINUOUS
+      DsadcChTimestampEnable: false
+      DsadcGateActiveLevel: DSADC_GATE_HIGH_LEVEL
+      DsadcStreamingNumSamples: 1
+      DsadcModulatorConfig:
+        - name: DsadcModulatorConfig_0
+          DsadcDitheringEnable: false
+          DsadcInputGain: DSADC_INPUT_GAIN_0dB
+          DsadcInputMuxChangeMode: DSADC_INPUTMUX_CHANGE_PRESET
+          DsadcInputMuxControlMode: DSADC_INPUTMUX_CTRL_SW
+          DsadcInputMuxInitPin: DSADC_INPUT_PIN_A
+          DsadcNegativeInputLine: DSADC_NEG_INPUT_PIN
+          DsadcPositiveInputLine: DSADC_POS_INPUT_PIN
+          DsadcCommonModeVoltageSelect: DSADC_COMM_MODE_VOLT_0
+      DsadcDemodulatorConfig:
+        - name: DsadcDemodulatorConfig_0
+          DsadcResultDisplayMode: DSADC_RES_MODE_SIGNED
+          DsadcTriggerSelect: DSADC_0_GTM_DSADC_TRIGGER0
+      DsadcFilterConfig:
+        - name: DsadcFilterConfig_0
+          DsadcFilterFIR0Enable: true
+          DsadcFilterFIR0DecimationRate: 2
+          DsadcFilterFIR0OutputShift: 0
+          DsadcFilterFIR1Enable: true
+          DsadcFilterFIR1DecimationRate: 2
+          DsadcFilterFIR1OutputShift: 0
+          DsadcFilterCICEnable: true
+          DsadcFilterCICSelect: CIC4
+          DsadcFilterCICSamplingFactor: 64
+          DsadcFilterOffsetComp: DSADC_OFFSET_COMP_FILTER_DISABLE
+          DsadcChIntegratorEnable: false
+          DsadcChMeanMode: DSADC_SINGLE_CARRIER_MODE
+          DsadcChMeanPoints: 1
+          DsadcChMeanPointShiftLength: DSADC_MEAN_POINT_2
+          DsadcAuxFilterConfig:
+            DsadcAuxFilterCICEnable: false
+            DsadcAuxFilterCICSelect: CIC1
+            DsadcAuxFilterCICDecimationFactor: 4
+  DsadcCarrierGenerator:
+    - name: DsadcCarrierGenerator_0
+      DsadcPCMEnable: false
+      DsadcCarrierSignalMode: DSADC_CARRIER_STOPPED
+      DsadcCarrierGenerationMode: DSADC_BIT_REVERSE_MODE
+      DsadcSetCarrierSyncParamApi: false
+      DsadcGetCarrierDelayValueApi: false
+
+DsadcGeneral:
+  DsadcDevErrorDetect: true
+  DsadcSafetyErrorDetect: true
+  DsadcDeInitApi: true
+  DsadcGetStreamLastPointerApi: true
+  DsadcNotifCapability: true
+  DsadcVersionInfoApi: true
+  DsadcTimestampEnable: true
+  DsadcClockSyncEnable: true
+  DsadcIntegratorEnable: true
+  DsadcAuxiliaryFilterChainEnable: true
+  DsadcAuxLimitCheckingEnable: true
+  DsadcInitSyncEnableHWUnit: true
+
+CommonPublishedInformation:
+  ArReleaseMajorVersion: 4
+  ArReleaseMinorVersion: 4
+  ArReleaseRevisionVersion: 0
+  ModuleId: 255
+  SwMajorVersion: 1
+  SwMinorVersion: 2
+  SwPatchVersion: 0
+  VendorId: 175

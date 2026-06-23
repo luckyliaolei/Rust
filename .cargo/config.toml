@@ -1,0 +1,14 @@
+# 交叉编译目标：thumbv7em-none-eabihf（fls-driver，嵌入式二进制）
+[target.thumbv7em-none-eabihf]
+rustflags = [
+    "-C", "link-arg=-Tlink.x",
+    "-C", "link-arg=-Tdefmt.x",
+]
+
+# 宿主机目标：x86_64-pc-windows-msvc（fls-macros proc-macro，宿主机编译）
+# 明确指定 MSVC link.exe，避免 git 自带的 /usr/bin/link 抢先被调用
+[target.x86_64-pc-windows-msvc]
+linker = "C:/Users/liao/AppData/Local/loonghao/msvc-kit/data/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/link.exe"
+
+[build]
+target = "thumbv7em-none-eabihf"

@@ -1,0 +1,302 @@
+IMPLEMENTATION_CONFIG_VARIANT: VariantPostBuild
+
+CanConfigSet:
+  CanController:
+    - name: CanController_0
+      CanControllerActivation: true
+      CanHardwareChannel: CAN_CONTROLLER_00
+      CanControllerBaseAddress: 0
+      CanControllerId: 0
+      CanRxProcessing: POLLING
+      CanTxProcessing: POLLING
+      CanBusoffProcessing: POLLING
+      CanWakeupProcessing: POLLING
+      CanWakeupFunctionalityAPI: true
+      CanFDSupport: false
+      CanWakeupSupport: true
+      CanControllerDefaultBaudrate: ASPath:/Can/Can/CanConfigSet/CanController_0/CanControllerBaudrateConfig_0
+      CanCpuClockRef: ASPath:/Mcu/Mcu/McuModuleConfiguration/McuClockSettingConfig_0/CAN_CLK
+      CanControllerBaudrateConfig:
+        - name: CanControllerBaudrateConfig_0
+          CanControllerBaudRateConfigID: 0
+          CanControllerBaudRate: 250.0
+          CanControllerPRESDIV: 9
+          CanControllerPropSeg: 0
+          CanControllerSeg1: 10
+          CanControllerSeg2: 3
+          CanControllerSyncJumpWidth: 1
+        - name: CanControllerBaudrateConfig_1
+          CanControllerBaudRateConfigID: 1
+          CanControllerBaudRate: 125.0
+          CanControllerPRESDIV: 19
+          CanControllerPropSeg: 0
+          CanControllerSeg1: 10
+          CanControllerSeg2: 3
+          CanControllerSyncJumpWidth: 1
+    - name: CanController_1
+      CanControllerActivation: true
+      CanHardwareChannel: CAN_CONTROLLER_01
+      CanControllerBaseAddress: 0
+      CanControllerId: 1
+      CanRxProcessing: INTERRUPT
+      CanTxProcessing: POLLING
+      CanBusoffProcessing: POLLING
+      CanWakeupProcessing: POLLING
+      CanWakeupFunctionalityAPI: false
+      CanFDSupport: false
+      CanWakeupSupport: false
+      CanControllerDefaultBaudrate: ASPath:/Can/Can/CanConfigSet/CanController_1/CanControllerBaudrateConfig_0
+      CanCpuClockRef: ASPath:/Mcu/Mcu/McuModuleConfiguration/McuClockSettingConfig_0/CAN_CLK
+      CanControllerBaudrateConfig:
+        - name: CanControllerBaudrateConfig_0
+          CanControllerBaudRateConfigID: 0
+          CanControllerBaudRate: 250.0
+          CanControllerPRESDIV: 9
+          CanControllerPropSeg: 0
+          CanControllerSeg1: 10
+          CanControllerSeg2: 3
+          CanControllerSyncJumpWidth: 1
+        - name: CanControllerBaudrateConfig_1
+          CanControllerBaudRateConfigID: 1
+          CanControllerBaudRate: 125.0
+          CanControllerPRESDIV: 19
+          CanControllerPropSeg: 0
+          CanControllerSeg1: 10
+          CanControllerSeg2: 3
+          CanControllerSyncJumpWidth: 1
+    - name: CanController_2
+      CanControllerActivation: true
+      CanHardwareChannel: CAN_CONTROLLER_02
+      CanControllerBaseAddress: 0
+      CanControllerId: 2
+      CanRxProcessing: POLLING
+      CanTxProcessing: POLLING
+      CanBusoffProcessing: POLLING
+      CanWakeupProcessing: POLLING
+      CanWakeupFunctionalityAPI: false
+      CanFDSupport: true
+      CanWakeupSupport: false
+      CanControllerDefaultBaudrate: ASPath:/Can/Can/CanConfigSet/CanController_2/CanControllerBaudrateConfig_0
+      CanCpuClockRef: ASPath:/Mcu/Mcu/McuModuleConfiguration/McuClockSettingConfig_0/CAN_CLK
+      CanControllerBaudrateConfig:
+        - name: CanControllerBaudrateConfig_0
+          CanControllerBaudRateConfigID: 0
+          CanControllerBaudRate: 250.0
+          CanControllerPRESDIV: 9
+          CanControllerPropSeg: 0
+          CanControllerSeg1: 10
+          CanControllerSeg2: 3
+          CanControllerSyncJumpWidth: 1
+          CanControllerFdBaudRate: 400.0
+          CanControllerFdPropSeg: 0
+          CanControllerFdSeg1: 5
+          CanControllerFdSeg2: 2
+          CanControllerFdSyncJumpWidth: 1
+          CanControllerFdBaudRatePRESDIV: 9
+          CanFDBytePayload: 64
+          CanControllerTxBitRateSwitch: true
+    - name: CanController_3
+      CanControllerActivation: true
+      CanHardwareChannel: CAN_CONTROLLER_10
+      CanControllerBaseAddress: 0
+      CanControllerId: 3
+      CanRxProcessing: POLLING
+      CanTxProcessing: POLLING
+      CanBusoffProcessing: POLLING
+      CanWakeupProcessing: POLLING
+      CanWakeupFunctionalityAPI: false
+      CanFDSupport: true
+      CanWakeupSupport: false
+      CanControllerDefaultBaudrate: ASPath:/Can/Can/CanConfigSet/CanController_3/CanControllerBaudrateConfig_0
+      CanCpuClockRef: ASPath:/Mcu/Mcu/McuModuleConfiguration/McuClockSettingConfig_0/CAN_CLK
+      CanControllerBaudrateConfig:
+        - name: CanControllerBaudrateConfig_0
+          CanControllerBaudRateConfigID: 0
+          CanControllerBaudRate: 250.0
+          CanControllerPRESDIV: 9
+          CanControllerPropSeg: 0
+          CanControllerSeg1: 10
+          CanControllerSeg2: 3
+          CanControllerSyncJumpWidth: 1
+          CanControllerFdBaudRate: 400.0
+          CanControllerFdPropSeg: 0
+          CanControllerFdSeg1: 5
+          CanControllerFdSeg2: 2
+          CanControllerFdSyncJumpWidth: 1
+          CanControllerFdBaudRatePRESDIV: 9
+          CanFDBytePayload: 64
+          CanControllerTxBitRateSwitch: true
+    - name: CanController_4
+      CanControllerActivation: true
+      CanHardwareChannel: CAN_CONTROLLER_11
+      CanControllerBaseAddress: 0
+      CanControllerId: 4
+      CanRxProcessing: POLLING
+      CanTxProcessing: POLLING
+      CanBusoffProcessing: POLLING
+      CanWakeupProcessing: POLLING
+      CanWakeupFunctionalityAPI: false
+      CanFDSupport: false
+      CanWakeupSupport: false
+      CanControllerDefaultBaudrate: ASPath:/Can/Can/CanConfigSet/CanController_4/CanControllerBaudrateConfig_0
+      CanCpuClockRef: ASPath:/Mcu/Mcu/McuModuleConfiguration/McuClockSettingConfig_0/CAN_CLK
+      CanControllerBaudrateConfig:
+        - name: CanControllerBaudrateConfig_0
+          CanControllerBaudRateConfigID: 0
+          CanControllerBaudRate: 250.0
+          CanControllerPRESDIV: 9
+          CanControllerPropSeg: 0
+          CanControllerSeg1: 10
+          CanControllerSeg2: 3
+          CanControllerSyncJumpWidth: 1
+  CanHardwareObject:
+    - name: CAN4_Tx_Stand_Test0
+      CanHandleType: BASIC
+      CanHwObjectCount: 1
+      CanHwFIFOThreshold: 1
+      CanIdType: STANDARD
+      CanObjectId: 0
+      CanObjectType: TRANSMIT
+      CanTriggerTransmitEnable: false
+      CanControllerRef: ASPath:/Can/Can/CanConfigSet/CanController_4
+      CanMainFunctionRWPeriodRef: ASPath:/Can/Can/CanGeneral/CanMainFunctionRWPeriods_1
+      CanHwFilterCode: 0
+      CanHwFilterMask: 4294967295
+    - name: CAN1_Rx_Standard
+      CanHandleType: BASIC
+      CanHwObjectCount: 1
+      CanHwFIFOThreshold: 1
+      CanIdType: STANDARD
+      CanObjectId: 1
+      CanObjectType: RECEIVE
+      CanTriggerTransmitEnable: false
+      CanControllerRef: ASPath:/Can/Can/CanConfigSet/CanController_1
+      CanMainFunctionRWPeriodRef: ASPath:/Can/Can/CanGeneral/CanMainFunctionRWPeriods_0
+      CanHwFilterCode: 257
+      CanHwFilterMask: 257
+    - name: CAN2_Tx_FD_Extended_Test1
+      CanHandleType: FULL
+      CanHwObjectCount: 1
+      CanHwFIFOThreshold: 1
+      CanIdType: EXTENDED
+      CanObjectId: 2
+      CanObjectType: TRANSMIT
+      CanTriggerTransmitEnable: false
+      CanControllerRef: ASPath:/Can/Can/CanConfigSet/CanController_2
+      CanMainFunctionRWPeriodRef: ASPath:/Can/Can/CanGeneral/CanMainFunctionRWPeriods_0
+      CanHwFilterCode: 0
+      CanHwFilterMask: 4294967295
+    - name: CAN1_Rx_Standard_FIFO
+      CanHandleType: BASIC
+      CanHwObjectCount: 8
+      CanHwFIFOThreshold: 1
+      CanIdType: STANDARD
+      CanObjectId: 3
+      CanObjectType: RECEIVE
+      CanTriggerTransmitEnable: false
+      CanControllerRef: ASPath:/Can/Can/CanConfigSet/CanController_1
+      CanHwFilterCode: 512
+      CanHwFilterMask: 0
+    - name: CAN1_Rx_Extended
+      CanHandleType: BASIC
+      CanHwObjectCount: 1
+      CanHwFIFOThreshold: 1
+      CanIdType: EXTENDED
+      CanObjectId: 4
+      CanObjectType: RECEIVE
+      CanTriggerTransmitEnable: false
+      CanControllerRef: ASPath:/Can/Can/CanConfigSet/CanController_1
+      CanMainFunctionRWPeriodRef: ASPath:/Can/Can/CanGeneral/CanMainFunctionRWPeriods_0
+      CanHwFilterCode: 519041024
+      CanHwFilterMask: 4294967295
+    - name: CAN3_Rx_FD_Standard
+      CanHandleType: FULL
+      CanHwObjectCount: 1
+      CanHwFIFOThreshold: 1
+      CanIdType: STANDARD
+      CanObjectId: 5
+      CanObjectType: RECEIVE
+      CanTriggerTransmitEnable: false
+      CanControllerRef: ASPath:/Can/Can/CanConfigSet/CanController_3
+      CanMainFunctionRWPeriodRef: ASPath:/Can/Can/CanGeneral/CanMainFunctionRWPeriods_0
+      CanHwFilterCode: 259
+      CanHwFilterMask: 4294967295
+    - name: CAN3_Rx_FD_Extended
+      CanHandleType: FULL
+      CanHwObjectCount: 1
+      CanHwFIFOThreshold: 1
+      CanIdType: EXTENDED
+      CanObjectId: 6
+      CanObjectType: RECEIVE
+      CanTriggerTransmitEnable: false
+      CanControllerRef: ASPath:/Can/Can/CanConfigSet/CanController_3
+      CanMainFunctionRWPeriodRef: ASPath:/Can/Can/CanGeneral/CanMainFunctionRWPeriods_0
+      CanHwFilterCode: 519041027
+      CanHwFilterMask: 4294967295
+    - name: CAN0_Tx_Standard_Test0
+      CanHandleType: BASIC
+      CanHwObjectCount: 8
+      CanHwFIFOThreshold: 1
+      CanIdType: STANDARD
+      CanObjectId: 7
+      CanObjectType: TRANSMIT
+      CanTriggerTransmitEnable: false
+      CanControllerRef: ASPath:/Can/Can/CanConfigSet/CanController_0
+      CanMainFunctionRWPeriodRef: ASPath:/Can/Can/CanGeneral/CanMainFunctionRWPeriods_0
+      CanHwFilterCode: 0
+      CanHwFilterMask: 4294967295
+    - name: CAN0_Tx_Extended_Test1
+      CanHandleType: BASIC
+      CanHwObjectCount: 1
+      CanHwFIFOThreshold: 1
+      CanIdType: EXTENDED
+      CanObjectId: 8
+      CanObjectType: TRANSMIT
+      CanTriggerTransmitEnable: false
+      CanControllerRef: ASPath:/Can/Can/CanConfigSet/CanController_0
+      CanMainFunctionRWPeriodRef: ASPath:/Can/Can/CanGeneral/CanMainFunctionRWPeriods_0
+      CanHwFilterCode: 0
+      CanHwFilterMask: 4294967295
+    - name: CAN2_Tx_FD_Standard_Test0
+      CanHandleType: FULL
+      CanHwObjectCount: 1
+      CanHwFIFOThreshold: 1
+      CanIdType: STANDARD
+      CanObjectId: 9
+      CanObjectType: TRANSMIT
+      CanTriggerTransmitEnable: false
+      CanControllerRef: ASPath:/Can/Can/CanConfigSet/CanController_2
+      CanMainFunctionRWPeriodRef: ASPath:/Can/Can/CanGeneral/CanMainFunctionRWPeriods_1
+      CanHwFilterCode: 0
+      CanHwFilterMask: 4294967295
+
+CanGeneral:
+  CanDevErrorDetect: true
+  CanSafetyErrorDetect: true
+  CanSupportMultipartition: true
+  CanIndex: 0
+  CanMainFunctionModePeriod: 0.001
+  CanMultiplexedTransmission: true
+  CanPublicIcomSupport: false
+  CanOSCounterSupport: false
+  CanNoAckErrSupport: false
+  CanSetBaudrateApi: true
+  CanTimeoutLoopTime: 0.001
+  CanTimeoutDuration: 1.0e-06
+  CanVersionInfoApi: true
+  CanIcomGeneral:
+    CanIcomVariant: CAN_ICOM_VARIANT_NONE
+  CanMainFunctionRWPeriods:
+    - name: CanMainFunctionRWPeriods_0
+      CanMainFunctionPeriod: 0.001
+    - name: CanMainFunctionRWPeriods_1
+      CanMainFunctionPeriod: 0.001
+
+CommonPublishedInformation:
+  ArReleaseMajorVersion: 4
+  ArReleaseMinorVersion: 4
+  ArReleaseRevisionVersion: 0
+  VendorId: 175
+  SwMajorVersion: 1
+  SwMinorVersion: 2
+  SwPatchVersion: 0

@@ -1,0 +1,47 @@
+IMPLEMENTATION_CONFIG_VARIANT: VariantPostBuild
+
+LinClockSet:
+  LinSysClockRef: ASPath:/Mcu/Mcu/McuModuleConfiguration/McuClockSettingConfig_0/LIN_CLK
+
+LinGeneral:
+  LinDevErrorDetect: true
+  LinIndex: 0
+  LinInterruptEnable: true
+  LinTimeoutDuration: 1000
+  LinVersionInfoApi: true
+
+LinGlobalConfig:
+  LinChannel:
+    - name: Lin_TestChannel_0
+      LinChannelBaudRate: 19200
+      LinChannelId: 0
+      LinChannelWakeupSupport: false
+      LinFrameBreakFieldLength: LIN_BREAKLEN_13BIT
+      LinHwUnit: ASI2
+      LinNodeType: MASTER
+    - name: Lin_TestChannel_1
+      LinChannelId: 1
+      LinHwUnit: ASI3
+      LinChannelBaudRate: 19200
+      LinFrameBreakFieldLength: LIN_BREAKLEN_13BIT
+      LinChannelWakeupSupport: false
+      LinNodeType: MASTER
+    - name: Lin_TestSlaveChannel_0
+      LinChannelId: 2
+      LinHwUnit: ASI5
+      LinChannelBaudRate: 19200
+      LinFrameBreakFieldLength: LIN_BREAKLEN_13BIT
+      LinChannelWakeupSupport: false
+      LinNodeType: SLAVE
+
+LinDemEventParameterRefs: {}
+
+CommonPublishedInformation:
+  ArReleaseMajorVersion: 4
+  ArReleaseMinorVersion: 4
+  ArReleaseRevisionVersion: 0
+  ModuleId: 82
+  SwMajorVersion: 1
+  SwMinorVersion: 2
+  SwPatchVersion: 0
+  VendorId: 175

@@ -1,0 +1,67 @@
+IMPLEMENTATION_CONFIG_VARIANT: VariantPostBuild
+
+FlsGeneral:
+  FlsDriverIndex: 0
+  FlsAcLoadOnJobStart: false
+  FlsBlankCheckApi: true
+  FlsCancelApi: true
+  FlsCompareApi: true
+  FlsGetJobResultApi: true
+  FlsGetStatusApi: true
+  FlsSetModeApi: true
+  FlsUseInterrupts: false
+  FlsBaseAddress: 2483027968
+  FlsTotalSize: 524288
+  FlsDevErrorDetect: true
+  FlsDflashECCTriggerBusErrorMaskEnable: true
+  FlsSafetyErrorDetect: true
+  FlsVersionInfoApi: true
+  FlsWriteVerificationEnabled: true
+  FlsEraseVerificationEnabled: true
+  FlsTimeoutSupervisionEnabled: true
+
+FlsConfigSet:
+  FlsAcErase: 0
+  FlsAcWrite: 0
+  FlsCallCycle: 0.01
+  FlsDefaultMode: MEMIF_MODE_FAST
+  FlsJobEndNotification: Fee_JobEndNotification
+  FlsJobErrorNotification: Fee_JobErrorNotification
+  FlsMaxReadFastMode: 256
+  FlsMaxReadNormalMode: 128
+  FlsMaxWriteFastMode: 128
+  FlsMaxWriteNormalMode: 128
+  FlsProtection: 0
+  FlsSectorList:
+    FlsSector:
+      - name: FlsSector_0
+        FlsNumberOfSectors: 32
+        FlsPageSize: 16
+        FlsSectorSize: 8192
+        FlsSectorStartaddress: 0
+      - name: FlsSector_1
+        FlsNumberOfSectors: 32
+        FlsPageSize: 32
+        FlsSectorSize: 16384
+        FlsSectorStartaddress: 268435456
+
+FlsPublishedInformation:
+  FlsAcLocationErase: 0
+  FlsAcLocationWrite: 0
+  FlsAcSizeErase: 0
+  FlsAcSizeWrite: 0
+  FlsEraseTime: 16000.0
+  FlsErasedValue: 255
+  FlsExpectedHwId: '0'
+  FlsSpecifiedEraseCycles: 100000
+  FlsWriteTime: 1500.0
+
+CommonPublishedInformation:
+  ArReleaseMajorVersion: 4
+  ArReleaseMinorVersion: 4
+  ArReleaseRevisionVersion: 0
+  ModuleId: 92
+  SwMajorVersion: 1
+  SwMinorVersion: 2
+  SwPatchVersion: 0
+  VendorId: 175

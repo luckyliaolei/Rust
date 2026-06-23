@@ -1,0 +1,92 @@
+IMPLEMENTATION_CONFIG_VARIANT: VariantPostBuild
+
+EthConfigSet:
+  EthCtrlConfig:
+    - name: EthCtrlConfig_0
+      EthCtrlEnableMii: true
+      EthCtrlEnableLoopback: false
+      EthCtrlEnableRxInterrupt: false
+      EthCtrlEnableTxInterrupt: false
+      EthOpMode: FULLDUPLEX
+      EthSkewTxClockDelay: 0
+      EthSkewRxClockDelay: 0
+      EthCtrlIdx: 0
+      EthCtrlMacLayerSpeed: ETH_MAC_LAYER_SPEED_100M
+      EthCtrlMacLayerSubType: REDUCED
+      EthCtrlMacLayerType: ETH_MAC_LAYER_TYPE_XMII
+      EthCtrlPhyAddress: 00:DE:AD:00:00:02
+      EthCtrlConfigEgress:
+        EthCtrlConfigEgressFifo:
+          - name: EthCtrlConfigEgressFifo_0
+            EthCtrlConfigEgressFifoBufLenByte: 256
+            EthCtrlConfigEgressFifoBufTotal: 4
+            EthCtrlConfigEgressFifoIdx: 0
+            EthCtrlConfigEgressFifoPriorityAssignment:
+              - 0
+              - 1
+              - 2
+              - 3
+              - 4
+              - 5
+              - 6
+          - name: EthCtrlConfigEgressFifo_1
+            EthCtrlConfigEgressFifoBufLenByte: 256
+            EthCtrlConfigEgressFifoBufTotal: 5
+            EthCtrlConfigEgressFifoIdx: 1
+            EthCtrlConfigEgressFifoPriorityAssignment:
+              - 7
+        EthCtrlConfigScheduler:
+          - name: EthCtrlConfigScheduler_0
+            EthCtrlConfigSchedulerAlgorithm: ETH_SCHEDULER_STRICT_PRIORITY
+            EthCtrlConfigSchedulerPredecessor:
+              - name: EthCtrlConfigSchedulerPredecessor_0
+                EthCtrlConfigSchedulerPredecessorOrder: 0
+                EthCtrlConfigSchedulerPredecessorRef: ASPath:/Eth/Eth/EthConfigSet/EthCtrlConfig_0/EthCtrlConfigEgress/EthCtrlConfigEgressFifo_0
+              - name: EthCtrlConfigSchedulerPredecessor_1
+                EthCtrlConfigSchedulerPredecessorOrder: 1
+                EthCtrlConfigSchedulerPredecessorRef: ASPath:/Eth/Eth/EthConfigSet/EthCtrlConfig_0/EthCtrlConfigEgress/EthCtrlConfigShaper_0
+        EthCtrlConfigShaper:
+          - name: EthCtrlConfigShaper_0
+            EthCtrlConfigShaperIdleSlope:
+              - 0
+            EthCtrlConfigShaperPredecessorFifoRef: ASPath:/Eth/Eth/EthConfigSet/EthCtrlConfig_0/EthCtrlConfigEgress/EthCtrlConfigEgressFifo_1
+            EthCtrlConfigShaperHiCredit: 0
+            EthCtrlConfigShaperLoCredit: 0
+        EthCtrlConfigDMAArbitration:
+          - name: EthCtrlConfigDMAArbitration_0
+            EthCtrlConfigDMAArbitrationAlgorithm: ETH_DMA_ARBITRATION_FIXED_PRIORITY
+      EthCtrlConfigIngress:
+        EthCtrlConfigIngressUntaggedPktsFifoRef: ASPath:/Eth/Eth/EthConfigSet/EthCtrlConfig_0/EthCtrlConfigIngress/EthCtrlConfigIngressFifo_0
+        EthCtrlConfigIngressFifo:
+          - name: EthCtrlConfigIngressFifo_0
+            EthCtrlConfigIngressFifoBufLenByte: 256
+            EthCtrlConfigIngressFifoBufTotal: 4
+            EthCtrlConfigIngressFifoIdx: 0
+
+EthGeneral:
+  EthDevErrorDetect: true
+  EthSafetyErrorDetect: true
+  EthGetDropCountApi: true
+  EthGetEtherStatsApi: true
+  EthGetTxErrorCounterValuesApi: false
+  EthGetTxStatsApi: false
+  EthGlobalTimeSupport: true
+  EthIndex: 0
+  EthMainFunctionPeriod: 0.005
+  EthMaxCtrlsSupported: 1
+  EthVersionInfoApi: true
+  EthCtrlOffloading:
+    EthCtrlEnableOffloadChecksumICMP: true
+    EthCtrlEnableOffloadChecksumIPv4: true
+    EthCtrlEnableOffloadChecksumTCP: true
+    EthCtrlEnableOffloadChecksumUDP: true
+
+CommonPublishedInformation:
+  ArReleaseMajorVersion: 4
+  ArReleaseMinorVersion: 4
+  ArReleaseRevisionVersion: 0
+  ModuleId: 88
+  SwMajorVersion: 1
+  SwMinorVersion: 2
+  SwPatchVersion: 0
+  VendorId: 175

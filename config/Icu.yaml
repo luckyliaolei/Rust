@@ -1,0 +1,173 @@
+IMPLEMENTATION_CONFIG_VARIANT: VariantPostBuild
+
+IcuConfigSet:
+  IcuMaxChannel: 23
+  IcuChannel:
+    - name: IcuChannel_0
+      IcuChannelId: 0
+      IcuChannelInputSelection: ASPath:/Mcu/Mcu/GtmConfiguration_0/GtmResourceAllocationConf_0/GtmTim_0/GtmTimChannel_0
+      IcuDefaultStartEdge: ICU_FALLING_EDGE
+      IcuMeasurementMode: ICU_MODE_SIGNAL_MEASUREMENT
+      IcuWakeupCapability: false
+      TimChannelInputSelect: INPUT_OF_CURRENT_TIM_CHANNEL
+      AuxInSource: TOM0CH01N
+      IcuGtmSmuClkSrc: CMU_CLK1
+      IcuSignalMeasurementProperty: ICU_DUTY_CYCLE
+      TimChannelFilterConfig:
+        TimChannelFilterEnable: false
+        TimChFilterCounterFreqSelect: CMU_TIM_FILTER_CLK_0
+        TimChFilterModeForRisingEdge: TIM_FLTMODE_IMMEDIATE
+        TimChFilterModeForFallingEdge: TIM_FLTMODE_IMMEDIATE
+        TimChFilterTimeForRisingEdge: 0
+        TimChFilterTimeForFallingEdge: 0
+    - name: IcuChannel_1
+      IcuChannelId: 1
+      IcuChannelInputSelection: ASPath:/Mcu/Mcu/GtmConfiguration_0/GtmResourceAllocationConf_0/GtmTim_2/GtmTimChannel_1
+      IcuDefaultStartEdge: ICU_RISING_EDGE
+      IcuMeasurementMode: ICU_MODE_SIGNAL_EDGE_DETECT
+      IcuWakeupCapability: false
+      TimChannelInputSelect: INPUT_OF_CURRENT_TIM_CHANNEL
+      AuxInSource: TOM1CH02N
+      IcuGtmSmuClkSrc: CMU_CLK1
+      IcuSignalNotification: Icu_SignalNotification_1
+      TimChannelFilterConfig:
+        TimChannelFilterEnable: false
+        TimChFilterCounterFreqSelect: CMU_TIM_FILTER_CLK_0
+        TimChFilterModeForRisingEdge: TIM_FLTMODE_IMMEDIATE
+        TimChFilterModeForFallingEdge: TIM_FLTMODE_IMMEDIATE
+        TimChFilterTimeForRisingEdge: 0
+        TimChFilterTimeForFallingEdge: 0
+    - name: IcuChannel_2
+      IcuChannelId: 2
+      IcuChannelInputSelection: ASPath:/Mcu/Mcu/GtmConfiguration_0/GtmResourceAllocationConf_0/GtmTim_0/GtmTimChannel_5
+      IcuDefaultStartEdge: ICU_BOTH_EDGES
+      IcuMeasurementMode: ICU_MODE_EDGE_COUNTER
+      IcuWakeupCapability: false
+      TimChannelInputSelect: INPUT_OF_CURRENT_TIM_CHANNEL
+      AuxInSource: TOM0CH06N
+      IcuGtmSmuClkSrc: CMU_CLK1
+      TimChannelFilterConfig:
+        TimChannelFilterEnable: false
+        TimChFilterCounterFreqSelect: CMU_TIM_FILTER_CLK_0
+        TimChFilterModeForRisingEdge: TIM_FLTMODE_IMMEDIATE
+        TimChFilterModeForFallingEdge: TIM_FLTMODE_IMMEDIATE
+        TimChFilterTimeForRisingEdge: 0
+        TimChFilterTimeForFallingEdge: 0
+    - name: IcuChannel_3
+      IcuChannelId: 3
+      IcuChannelInputSelection: ASPath:/Mcu/Mcu/GtmConfiguration_0/GtmResourceAllocationConf_0/GtmTim_2/GtmTimChannel_0
+      IcuDefaultStartEdge: ICU_FALLING_EDGE
+      IcuMeasurementMode: ICU_MODE_TIMESTAMP
+      IcuWakeupCapability: false
+      TimChannelInputSelect: INPUT_OF_CURRENT_TIM_CHANNEL
+      AuxInSource: TOM1CH01N
+      IcuGtmSmuClkSrc: CMU_CLK1
+      IcuTimestampMeasurementProperty: ICU_CIRCULAR_BUFFER
+      IcuTimestampNotification: Icu_TimestampNotification_3
+      TimChannelFilterConfig:
+        TimChannelFilterEnable: false
+        TimChFilterCounterFreqSelect: CMU_TIM_FILTER_CLK_0
+        TimChFilterModeForRisingEdge: TIM_FLTMODE_IMMEDIATE
+        TimChFilterModeForFallingEdge: TIM_FLTMODE_IMMEDIATE
+        TimChFilterTimeForRisingEdge: 0
+        TimChFilterTimeForFallingEdge: 0
+    - name: IcuChannel_4
+      IcuChannelId: 4
+      IcuChannelInputSelection: ASPath:/Mcu/Mcu/GtmConfiguration_0/GtmResourceAllocationConf_0/GtmTim_0/GtmTimChannel_1
+      IcuDefaultStartEdge: ICU_RISING_EDGE
+      IcuMeasurementMode: ICU_MODE_SIGNAL_MEASUREMENT
+      IcuWakeupCapability: false
+      TimChannelInputSelect: INPUT_OF_CURRENT_TIM_CHANNEL
+      AuxInSource: TOM0CH02N
+      IcuGtmSmuClkSrc: CMU_CLK1
+      IcuSignalMeasurementProperty: ICU_DUTY_CYCLE
+      TimChannelFilterConfig:
+        TimChannelFilterEnable: false
+        TimChFilterCounterFreqSelect: CMU_TIM_FILTER_CLK_0
+        TimChFilterModeForRisingEdge: TIM_FLTMODE_IMMEDIATE
+        TimChFilterModeForFallingEdge: TIM_FLTMODE_IMMEDIATE
+        TimChFilterTimeForRisingEdge: 0
+        TimChFilterTimeForFallingEdge: 0
+    - name: IcuChannel_5
+      IcuChannelId: 5
+      IcuChannelInputSelection: ASPath:/Mcu/Mcu/GtmConfiguration_0/GtmResourceAllocationConf_0/GtmTim_0/GtmTimChannel_2
+      IcuDefaultStartEdge: ICU_FALLING_EDGE
+      IcuMeasurementMode: ICU_MODE_SIGNAL_EDGE_DETECT
+      IcuWakeupCapability: false
+      TimChannelInputSelect: INPUT_OF_CURRENT_TIM_CHANNEL
+      AuxInSource: TOM0CH03N
+      IcuGtmSmuClkSrc: CMU_CLK1
+      IcuSignalNotification: Icu_SignalNotification_5
+      TimChannelFilterConfig:
+        TimChannelFilterEnable: false
+        TimChFilterCounterFreqSelect: CMU_TIM_FILTER_CLK_0
+        TimChFilterModeForRisingEdge: TIM_FLTMODE_IMMEDIATE
+        TimChFilterModeForFallingEdge: TIM_FLTMODE_IMMEDIATE
+        TimChFilterTimeForRisingEdge: 0
+        TimChFilterTimeForFallingEdge: 0
+    - name: IcuChannel_6
+      IcuChannelId: 6
+      IcuChannelInputSelection: ASPath:/Mcu/Mcu/GtmConfiguration_0/GtmResourceAllocationConf_0/GtmTim_0/GtmTimChannel_3
+      IcuDefaultStartEdge: ICU_RISING_EDGE
+      IcuMeasurementMode: ICU_MODE_EDGE_COUNTER
+      IcuWakeupCapability: false
+      TimChannelInputSelect: INPUT_OF_CURRENT_TIM_CHANNEL
+      AuxInSource: TOM0CH04N
+      IcuGtmSmuClkSrc: CMU_CLK1
+      TimChannelFilterConfig:
+        TimChannelFilterEnable: false
+        TimChFilterCounterFreqSelect: CMU_TIM_FILTER_CLK_0
+        TimChFilterModeForRisingEdge: TIM_FLTMODE_IMMEDIATE
+        TimChFilterModeForFallingEdge: TIM_FLTMODE_IMMEDIATE
+        TimChFilterTimeForRisingEdge: 0
+        TimChFilterTimeForFallingEdge: 0
+    - name: IcuChannel_7
+      IcuChannelId: 7
+      IcuChannelInputSelection: ASPath:/Mcu/Mcu/GtmConfiguration_0/GtmResourceAllocationConf_0/GtmTim_0/GtmTimChannel_4
+      IcuDefaultStartEdge: ICU_RISING_EDGE
+      IcuMeasurementMode: ICU_MODE_TIMESTAMP
+      IcuWakeupCapability: false
+      TimChannelInputSelect: INPUT_OF_CURRENT_TIM_CHANNEL
+      AuxInSource: TOM0CH05N
+      IcuGtmSmuClkSrc: CMU_CLK1
+      IcuTimestampMeasurementProperty: ICU_CIRCULAR_BUFFER
+      IcuTimestampNotification: Icu_TimestampNotification_7
+      TimChannelFilterConfig:
+        TimChannelFilterEnable: false
+        TimChFilterCounterFreqSelect: CMU_TIM_FILTER_CLK_0
+        TimChFilterModeForRisingEdge: TIM_FLTMODE_IMMEDIATE
+        TimChFilterModeForFallingEdge: TIM_FLTMODE_IMMEDIATE
+        TimChFilterTimeForRisingEdge: 0
+        TimChFilterTimeForFallingEdge: 0
+
+IcuGeneral:
+  IcuDevErrorDetect: true
+  IcuSafetyErrorDetect: true
+  IcuReportWakeupSource: false
+  IcuAlreadyEnableDisableDetCheck: true
+  IcuAlreadyInitDetCheck: true
+
+IcuOptionalApis:
+  IcuDeInitApi: true
+  IcuDisableWakeupApi: false
+  IcuEdgeCountApi: true
+  IcuEdgeDetectApi: true
+  IcuEnableWakeupApi: false
+  IcuGetDutyCycleValuesApi: true
+  IcuGetInputStateApi: true
+  IcuGetTimeElapsedApi: true
+  IcuGetVersionInfoApi: true
+  IcuSetModeApi: false
+  IcuSignalMeasurementApi: true
+  IcuTimestampApi: true
+  IcuWakeupFunctionalityApi: false
+
+CommonPublishedInformation:
+  ArReleaseMajorVersion: 4
+  ArReleaseMinorVersion: 4
+  ArReleaseRevisionVersion: 0
+  ModuleId: 122
+  SwMajorVersion: 1
+  SwMinorVersion: 2
+  SwPatchVersion: 0
+  VendorId: 175

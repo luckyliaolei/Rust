@@ -1,0 +1,125 @@
+IMPLEMENTATION_CONFIG_VARIANT: VariantPostBuild
+
+SentConfigSet:
+  - name: SentConfigSet_0
+    SentChannelConfigSet:
+      - name: SentChannelConfigSet_0
+        SentChLogiIndex: 0
+        SentChPhyIndex: SENT2
+        SentChanCRCType: SENT_CRC_TYPE_2010
+        SentChanStatusNibbleCRCInc: false
+        SentChanFrameCrcDisable: false
+        SentChanFrameDataLen: 6
+        SentChanIgnoreEndPulse: false
+        SentChanInPulse: SENT_POLARITY_FALLING
+        SentClocksPerTick: 300
+        SentChanCalloutFn: Sent_CalloutChan0
+        SentChanErrCalloutFn: Sent_ErrCalloutChan0
+        SPCConfig:
+          SentChanUsedSpc: false
+          SentTriggerMode: SENT_TRIGGER_MODE_SPC
+          SentSpcPlusWidth: 3
+          SentGtmChannel: ASPath:/Mcu/Mcu/GtmConfiguration_0/GtmToPeripheral_0/SaradcSent_0
+      - name: SentChannelConfigSet_1
+        SentChLogiIndex: 1
+        SentChPhyIndex: SENT3
+        SentChanCRCType: SENT_CRC_TYPE_2010
+        SentChanStatusNibbleCRCInc: true
+        SentChanFrameCrcDisable: false
+        SentChanFrameDataLen: 6
+        SentChanIgnoreEndPulse: true
+        SentChanInPulse: SENT_POLARITY_FALLING
+        SentClocksPerTick: 300
+        SentChanCalloutFn: Sent_CalloutChan1
+        SentChanErrCalloutFn: Sent_ErrCalloutChan1
+        SPCConfig:
+          SentChanUsedSpc: true
+          SentTriggerMode: SENT_TRIGGER_MODE_SPC
+          SentSpcPlusWidth: 3
+          SentGtmChannel: ASPath:/Mcu/Mcu/GtmConfiguration_0/GtmToPeripheral_0/SaradcSent_0
+      - name: SentChannelConfigSet_2
+        SentChLogiIndex: 2
+        SentChPhyIndex: SENT6
+        SentChanCRCType: SENT_CRC_TYPE_2010
+        SentChanStatusNibbleCRCInc: true
+        SentChanFrameCrcDisable: false
+        SentChanFrameDataLen: 6
+        SentChanIgnoreEndPulse: true
+        SentChanInPulse: SENT_POLARITY_FALLING
+        SentClocksPerTick: 300
+        SentChanCalloutFn: Sent_CalloutChan2
+        SentChanErrCalloutFn: Sent_ErrCalloutChan2
+        SPCConfig:
+          SentChanUsedSpc: true
+          SentTriggerMode: SENT_TRIGGER_MODE_GTM
+          SentSpcPlusWidth: 3
+          SentGtmChannel: ASPath:/Mcu/Mcu/GtmConfiguration_0/GtmToPeripheral_0/SaradcSent_12
+      - name: SentChannelConfigSet_3
+        SentChLogiIndex: 3
+        SentChPhyIndex: SENT7
+        SentChanCRCType: SENT_CRC_TYPE_2010
+        SentChanStatusNibbleCRCInc: false
+        SentChanFrameCrcDisable: false
+        SentChanFrameDataLen: 6
+        SentChanIgnoreEndPulse: false
+        SentChanInPulse: SENT_POLARITY_RISING
+        SentClocksPerTick: 300
+        SentChanCalloutFn: NULL_PTR
+        SentChanErrCalloutFn: NULL_PTR
+        SPCConfig:
+          SentChanUsedSpc: false
+          SentTriggerMode: SENT_TRIGGER_MODE_SPC
+          SentSpcPlusWidth: 3
+          SentGtmChannel: ASPath:/Mcu/Mcu/GtmConfiguration_0/GtmToPeripheral_0/SaradcSent_0
+      - name: SentChannelConfigSet_4
+        SentChLogiIndex: 4
+        SentChPhyIndex: SENT9
+        SentChanCRCType: SENT_CRC_TYPE_2010
+        SentChanStatusNibbleCRCInc: false
+        SentChanFrameCrcDisable: false
+        SentChanFrameDataLen: 6
+        SentChanIgnoreEndPulse: false
+        SentChanInPulse: SENT_POLARITY_RISING
+        SentClocksPerTick: 300
+        SentChanCalloutFn: NULL_PTR
+        SentChanErrCalloutFn: NULL_PTR
+        SPCConfig:
+          SentChanUsedSpc: false
+          SentTriggerMode: SENT_TRIGGER_MODE_SPC
+          SentSpcPlusWidth: 3
+          SentGtmChannel: ASPath:/Mcu/Mcu/GtmConfiguration_0/GtmToPeripheral_0/SaradcSent_0
+      - name: SentChannelConfigSet_5
+        SentChLogiIndex: 5
+        SentChPhyIndex: SENT5
+        SentChanCRCType: SENT_CRC_TYPE_2010
+        SentChanStatusNibbleCRCInc: false
+        SentChanFrameCrcDisable: false
+        SentChanFrameDataLen: 6
+        SentChanIgnoreEndPulse: false
+        SentChanInPulse: SENT_POLARITY_RISING
+        SentClocksPerTick: 300
+        SentChanCalloutFn: NULL_PTR
+        SentChanErrCalloutFn: NULL_PTR
+        SPCConfig:
+          SentChanUsedSpc: false
+          SentTriggerMode: SENT_TRIGGER_MODE_SPC
+          SentSpcPlusWidth: 3
+          SentGtmChannel: ASPath:/Mcu/Mcu/GtmConfiguration_0/GtmToPeripheral_0/SaradcSent_0
+
+SentGeneral:
+  SentDeInitApi: true
+  SentDevErrorDetect: true
+  SentSafetyErrorDetect: true
+  SentSpcFeatureSupport: true
+  SentVersionInfoApi: true
+  SentIndex: 0
+
+CommonPublishedInformation:
+  ArReleaseMajorVersion: 4
+  ArReleaseMinorVersion: 4
+  ArReleaseRevisionVersion: 0
+  ModuleId: 255
+  SwMajorVersion: 1
+  SwMinorVersion: 2
+  SwPatchVersion: 0
+  VendorId: 175

@@ -1,0 +1,211 @@
+IMPLEMENTATION_CONFIG_VARIANT: VariantPostBuild
+
+GptChannelConfigSet:
+  GptChannelConfiguration:
+    - name: GptChannelConfiguration_0
+      GptChannelId: 0
+      GptChannelMode: GPT_CH_MODE_CONTINUOUS
+      GptTimerChannelUsage: GPT_TIMER_CHANNEL_NORMAL
+      GptChannelTickFrequency: 1000000.0
+      GptChannelTickValueMax: 65535
+      GptEnableWakeup: false
+      GptChannelClkSrcRef: ASPath:/Gpt/Gpt/GptDriverConfiguration/CMU_FXCLK
+      GptAssignedHwUnit: GTM
+      GptNotification:
+        - Gpt_Notification_0
+      BaseTimerUsed: BASETIMER0
+      GtmTimerOutputModuleConfiguration:
+        - name: GtmTimerOutputModuleConfiguration_0
+          GtmTimerUsed: ASPath:/Mcu/Mcu/GtmConfiguration_0/GtmResourceAllocationConf_0/GtmTom_0/GtmTomChannel_0
+          GtmTimerClockSelect: CMU_FXCLK0
+    - name: GptChannelConfiguration_1
+      GptChannelId: 1
+      GptChannelMode: GPT_CH_MODE_ONESHOT
+      GptTimerChannelUsage: GPT_TIMER_CHANNEL_NORMAL
+      GptChannelTickFrequency: 1000000.0
+      GptChannelTickValueMax: 65535
+      GptEnableWakeup: false
+      GptChannelClkSrcRef: ASPath:/Gpt/Gpt/GptDriverConfiguration/CMU_FXCLK
+      GptAssignedHwUnit: GTM
+      GptNotification:
+        - Gpt_Notification_1
+      BaseTimerUsed: BASETIMER0
+      GtmTimerOutputModuleConfiguration:
+        - name: GtmTimerOutputModuleConfiguration_0
+          GtmTimerUsed: ASPath:/Mcu/Mcu/GtmConfiguration_0/GtmResourceAllocationConf_0/GtmTom_0/GtmTomChannel_1
+          GtmTimerClockSelect: CMU_FXCLK0
+    - name: GptChannelConfiguration_2
+      GptChannelId: 2
+      GptChannelMode: GPT_CH_MODE_CONTINUOUS
+      GptTimerChannelUsage: GPT_TIMER_CHANNEL_NORMAL
+      GptChannelTickFrequency: 1000000.0
+      GptChannelTickValueMax: 65535
+      GptEnableWakeup: false
+      GptChannelClkSrcRef: ASPath:/Gpt/Gpt/GptDriverConfiguration/CMU_FXCLK
+      GptAssignedHwUnit: GTM
+      GptNotification:
+        - Gpt_Notification_2
+      BaseTimerUsed: BASETIMER0
+      GtmTimerOutputModuleConfiguration:
+        - name: GtmTimerOutputModuleConfiguration_0
+          GtmTimerUsed: ASPath:/Mcu/Mcu/GtmConfiguration_0/GtmResourceAllocationConf_0/GtmTom_0/GtmTomChannel_2
+          GtmTimerClockSelect: CMU_FXCLK0
+    - name: GptChannelConfiguration_3
+      GptChannelId: 3
+      GptChannelMode: GPT_CH_MODE_ONESHOT
+      GptTimerChannelUsage: GPT_TIMER_CHANNEL_NORMAL
+      GptChannelTickFrequency: 1000000.0
+      GptChannelTickValueMax: 65535
+      GptEnableWakeup: false
+      GptChannelClkSrcRef: ASPath:/Gpt/Gpt/GptDriverConfiguration/CMU_FXCLK
+      GptAssignedHwUnit: GTM
+      GptNotification:
+        - Gpt_Notification_3
+      BaseTimerUsed: BASETIMER0
+      GtmTimerOutputModuleConfiguration:
+        - name: GtmTimerOutputModuleConfiguration_0
+          GtmTimerUsed: ASPath:/Mcu/Mcu/GtmConfiguration_0/GtmResourceAllocationConf_0/GtmTom_0/GtmTomChannel_3
+          GtmTimerClockSelect: CMU_FXCLK0
+    - name: GptChannelConfiguration_6
+      GptChannelId: 4
+      GptChannelMode: GPT_CH_MODE_CONTINUOUS
+      GptTimerChannelUsage: GPT_TIMER_CHANNEL_NORMAL
+      GptChannelTickFrequency: 1000000.0
+      GptChannelTickValueMax: 65535
+      GptEnableWakeup: false
+      GptChannelClkSrcRef: ASPath:/Gpt/Gpt/GptDriverConfiguration/CMU_FXCLK
+      GptAssignedHwUnit: GTM
+      GptNotification:
+        - Gpt_Notification_UartPrintf
+      BaseTimerUsed: BASETIMER0
+      GtmTimerOutputModuleConfiguration:
+        - name: GtmTimerOutputModuleConfiguration_0
+          GtmTimerUsed: ASPath:/Mcu/Mcu/GtmConfiguration_0/GtmResourceAllocationConf_0/GtmTom_0/GtmTomChannel_10
+          GtmTimerClockSelect: CMU_FXCLK0
+    - name: GptForMcu_SetMode
+      GptChannelId: 9
+      GptChannelMode: GPT_CH_MODE_ONESHOT
+      GptTimerChannelUsage: GPT_TIMER_CHANNEL_NORMAL
+      GptChannelTickFrequency: 1000000.0
+      GptChannelTickValueMax: 65535
+      GptEnableWakeup: false
+      GptChannelClkSrcRef: ASPath:/Gpt/Gpt/GptDriverConfiguration/CMU_FXCLK
+      GptAssignedHwUnit: GTM
+      GptNotification:
+        - Gpt_Notification_9
+      BaseTimerUsed: BASETIMER0
+      GtmTimerOutputModuleConfiguration:
+        - name: GtmTimerOutputModuleConfiguration_0
+          GtmTimerUsed: ASPath:/Mcu/Mcu/GtmConfiguration_0/GtmResourceAllocationConf_0/GtmTom_1/GtmTomChannel_8
+          GtmTimerClockSelect: CMU_FXCLK0
+    - name: GptChannelConfiguration_5
+      GptChannelId: 10
+      GptChannelMode: GPT_CH_MODE_CONTINUOUS
+      GptTimerChannelUsage: GPT_PREDEF_TIMER_1US_16_24_32BIT_ENABLED
+      GptChannelTickFrequency: 1000000.0
+      GptChannelTickValueMax: 4294967295
+      GptEnableWakeup: false
+      GptChannelClkSrcRef: ASPath:/Gpt/Gpt/GptDriverConfiguration/BASETIMER5_1M
+      GptAssignedHwUnit: BASETIMER
+      GptNotification: []
+      BaseTimerUsed: BASETIMER5
+    - name: GptChannelConfiguration_7
+      GptChannelId: 5
+      GptChannelMode: GPT_CH_MODE_CONTINUOUS
+      GptTimerChannelUsage: GPT_TIMER_CHANNEL_NORMAL
+      GptChannelTickFrequency: 1000000.0
+      GptChannelTickValueMax: 4294967295
+      GptEnableWakeup: false
+      GptChannelClkSrcRef: ASPath:/Gpt/Gpt/GptDriverConfiguration/BASETIMER0_1M
+      GptAssignedHwUnit: BASETIMER
+      GptNotification:
+        - Gpt_Notification_5
+      BaseTimerUsed: BASETIMER0
+    - name: GptChannelConfiguration_8
+      GptChannelId: 6
+      GptChannelMode: GPT_CH_MODE_CONTINUOUS
+      GptTimerChannelUsage: GPT_TIMER_CHANNEL_NORMAL
+      GptChannelTickFrequency: 1000000.0
+      GptChannelTickValueMax: 4294967295
+      GptEnableWakeup: false
+      GptChannelClkSrcRef: ASPath:/Gpt/Gpt/GptDriverConfiguration/BASETIMER1_1M
+      GptAssignedHwUnit: BASETIMER
+      GptNotification:
+        - Gpt_Notification_6
+      BaseTimerUsed: BASETIMER1
+    - name: GptChannelConfiguration_9
+      GptChannelId: 7
+      GptChannelMode: GPT_CH_MODE_ONESHOT
+      GptTimerChannelUsage: GPT_TIMER_CHANNEL_NORMAL
+      GptChannelTickFrequency: 1000000.0
+      GptChannelTickValueMax: 4294967295
+      GptEnableWakeup: false
+      GptChannelClkSrcRef: ASPath:/Gpt/Gpt/GptDriverConfiguration/BASETIMER2_1M
+      GptAssignedHwUnit: BASETIMER
+      GptNotification:
+        - Gpt_Notification_7
+      BaseTimerUsed: BASETIMER2
+    - name: GptChannelConfiguration_10
+      GptChannelId: 8
+      GptChannelMode: GPT_CH_MODE_ONESHOT
+      GptTimerChannelUsage: GPT_TIMER_CHANNEL_NORMAL
+      GptChannelTickFrequency: 1000000.0
+      GptChannelTickValueMax: 4294967295
+      GptEnableWakeup: false
+      GptChannelClkSrcRef: ASPath:/Gpt/Gpt/GptDriverConfiguration/BASETIMER3_1M
+      GptAssignedHwUnit: BASETIMER
+      GptNotification:
+        - Gpt_Notification_8
+      BaseTimerUsed: BASETIMER3
+    - name: GptChannelConfiguration_4
+      GptChannelId: 11
+      GptChannelMode: GPT_CH_MODE_CONTINUOUS
+      GptTimerChannelUsage: GPT_PREDEF_TIMER_100US_32BIT_ENABLED
+      GptChannelTickFrequency: 10000.0
+      GptChannelTickValueMax: 4294967295
+      GptEnableWakeup: false
+      GptChannelClkSrcRef: ASPath:/Gpt/Gpt/GptDriverConfiguration/BASETIMER4_10K
+      GptAssignedHwUnit: BASETIMER
+      GptNotification:
+        - Gpt_Notification_3
+      BaseTimerUsed: BASETIMER4
+
+GptConfigurationOfOptApiServices:
+  GptDeinitApi: true
+  GptEnableDisableNotificationApi: true
+  GptTimeElapsedApi: true
+  GptTimeRemainingApi: true
+  GptVersionInfoApi: true
+  GptWakeupFunctionalityApi: false
+
+GptDriverConfiguration:
+  GptDevErrorDetect: true
+  GptSafetyErrorDetect: true
+  GptPredefTimer100us32bitEnable: true
+  GptPredefTimer1usEnablingGrade: GPT_PREDEF_TIMER_1US_16_24_32BIT_ENABLED
+  GptReportWakeupSource: false
+  GptClockReferencePoint:
+    - name: CMU_FXCLK
+      GptClockReference: ASPath:/Mcu/Mcu/GtmConfiguration_0/Cmu_0/FixClock
+    - name: BASETIMER0_1M
+      GptClockReference: ASPath:/Mcu/Mcu/McuModuleConfiguration/McuClockSettingConfig_0/BASETIMER0_1M
+    - name: BASETIMER1_1M
+      GptClockReference: ASPath:/Mcu/Mcu/McuModuleConfiguration/McuClockSettingConfig_0/BASETIMER1_1M
+    - name: BASETIMER2_1M
+      GptClockReference: ASPath:/Mcu/Mcu/McuModuleConfiguration/McuClockSettingConfig_0/BASETIMER2_1M
+    - name: BASETIMER3_1M
+      GptClockReference: ASPath:/Mcu/Mcu/McuModuleConfiguration/McuClockSettingConfig_0/BASETIMER3_1M
+    - name: BASETIMER4_10K
+      GptClockReference: ASPath:/Mcu/Mcu/McuModuleConfiguration/McuClockSettingConfig_0/BASETIMER4_10K
+    - name: BASETIMER5_1M
+      GptClockReference: ASPath:/Mcu/Mcu/McuModuleConfiguration/McuClockSettingConfig_0/BASETIMER5_1M
+
+CommonPublishedInformation:
+  ArReleaseMajorVersion: 4
+  ArReleaseMinorVersion: 4
+  ArReleaseRevisionVersion: 0
+  ModuleId: 100
+  SwMajorVersion: 1
+  SwMinorVersion: 2
+  SwPatchVersion: 0
+  VendorId: 175

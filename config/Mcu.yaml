@@ -1,0 +1,1758 @@
+IMPLEMENTATION_CONFIG_VARIANT: VariantPostBuild
+
+CommonPublishedInformation:
+  ArReleaseMajorVersion: 4
+  ArReleaseMinorVersion: 4
+  ArReleaseRevisionVersion: 0
+  ModuleId: 101
+  SwMajorVersion: 1
+  SwMinorVersion: 2
+  SwPatchVersion: 0
+  VendorId: 175
+
+GtmConfiguration:
+  - name: GtmConfiguration_0
+    Atom:
+      - name: Atom_0
+        AtomChannel:
+          - name: AtomChannel_0
+            AtomChannelOutput:
+              AtomChannelNegativePortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomChannelPortPinSelect: ATOM0CH00_TOUT000_SEL2_PORT02_PIN00
+              AtomId: 0
+              ChannelId: 0
+              GTM_Atom_Negative_Support: false
+          - name: AtomChannel_1
+            AtomChannelOutput:
+              AtomChannelNegativePortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomChannelPortPinSelect: ATOM0CH01_TOUT001_SEL2_PORT02_PIN01
+              AtomId: 0
+              ChannelId: 1
+              GTM_Atom_Negative_Support: false
+          - name: AtomChannel_2
+            AtomChannelOutput:
+              AtomChannelNegativePortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomChannelPortPinSelect: ATOM0CH02_TOUT002_SEL2_PORT02_PIN02
+              AtomId: 0
+              ChannelId: 2
+              GTM_Atom_Negative_Support: false
+          - name: AtomChannel_3
+            AtomChannelOutput:
+              AtomChannelNegativePortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomChannelPortPinSelect: ATOM0CH03_TOUT003_SEL2_PORT02_PIN03
+              AtomId: 0
+              ChannelId: 3
+              GTM_Atom_Negative_Support: false
+          - name: AtomChannel_4
+            AtomChannelOutput:
+              AtomChannelNegativePortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomChannelPortPinSelect: ATOM0CH04_TOUT014_SEL2_PORT00_PIN05
+              AtomId: 0
+              ChannelId: 4
+              GTM_Atom_Negative_Support: false
+          - name: AtomChannel_5
+            AtomChannelOutput:
+              AtomChannelNegativePortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomChannelPortPinSelect: ATOM0CH05_TOUT015_SEL2_PORT00_PIN06
+              AtomId: 0
+              ChannelId: 5
+              GTM_Atom_Negative_Support: false
+          - name: AtomChannel_6
+            AtomChannelOutput:
+              AtomChannelNegativePortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomChannelPortPinSelect: ATOM0CH06_TOUT006_SEL2_PORT02_PIN06
+              AtomId: 0
+              ChannelId: 6
+              GTM_Atom_Negative_Support: false
+          - name: AtomChannel_7
+            AtomChannelOutput:
+              AtomChannelNegativePortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomChannelPortPinSelect: ATOM0CH07_TOUT007_SEL2_PORT02_PIN07
+              AtomId: 0
+              ChannelId: 7
+              GTM_Atom_Negative_Support: false
+      - name: Atom_1
+        AtomChannel:
+          - name: AtomChannel_0
+            AtomChannelOutput:
+              AtomChannelNegativePortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomChannelPortPinSelect: ATOM1CH00_TOUT109_SEL2_PORT10_PIN07
+              AtomId: 1
+              ChannelId: 0
+              GTM_Atom_Negative_Support: false
+          - name: AtomChannel_1
+            AtomChannelOutput:
+              AtomChannelNegativePortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomChannelPortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomId: 1
+              ChannelId: 1
+              GTM_Atom_Negative_Support: false
+          - name: AtomChannel_2
+            AtomChannelOutput:
+              AtomChannelNegativePortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomChannelPortPinSelect: ATOM1CH02_TOUT080_SEL2_PORT14_PIN00
+              AtomId: 1
+              ChannelId: 2
+              GTM_Atom_Negative_Support: false
+          - name: AtomChannel_3
+            AtomChannelOutput:
+              AtomChannelNegativePortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomChannelPortPinSelect: ATOM1CH03_TOUT038_SEL3_PORT32_PIN02
+              AtomId: 1
+              ChannelId: 3
+              GTM_Atom_Negative_Support: false
+          - name: AtomChannel_4
+            AtomChannelOutput:
+              AtomChannelNegativePortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomChannelPortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomId: 1
+              ChannelId: 4
+              GTM_Atom_Negative_Support: false
+          - name: AtomChannel_5
+            AtomChannelOutput:
+              AtomChannelNegativePortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomChannelPortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomId: 1
+              ChannelId: 5
+              GTM_Atom_Negative_Support: false
+          - name: AtomChannel_6
+            AtomChannelOutput:
+              AtomChannelNegativePortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomChannelPortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomId: 1
+              ChannelId: 6
+              GTM_Atom_Negative_Support: false
+          - name: AtomChannel_7
+            AtomChannelOutput:
+              AtomChannelNegativePortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomChannelPortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomId: 1
+              ChannelId: 7
+              GTM_Atom_Negative_Support: false
+      - name: Atom_2
+        AtomChannel:
+          - name: AtomChannel_0
+            AtomChannelOutput:
+              AtomChannelNegativePortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomChannelPortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomId: 2
+              ChannelId: 0
+              GTM_Atom_Negative_Support: false
+          - name: AtomChannel_1
+            AtomChannelOutput:
+              AtomChannelNegativePortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomChannelPortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomId: 2
+              ChannelId: 1
+              GTM_Atom_Negative_Support: false
+          - name: AtomChannel_2
+            AtomChannelOutput:
+              AtomChannelNegativePortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomChannelPortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomId: 2
+              ChannelId: 2
+              GTM_Atom_Negative_Support: false
+          - name: AtomChannel_3
+            AtomChannelOutput:
+              AtomChannelNegativePortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomChannelPortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomId: 2
+              ChannelId: 3
+              GTM_Atom_Negative_Support: false
+          - name: AtomChannel_4
+            AtomChannelOutput:
+              AtomChannelNegativePortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomChannelPortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomId: 2
+              ChannelId: 4
+              GTM_Atom_Negative_Support: false
+          - name: AtomChannel_5
+            AtomChannelOutput:
+              AtomChannelNegativePortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomChannelPortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomId: 2
+              ChannelId: 5
+              GTM_Atom_Negative_Support: false
+          - name: AtomChannel_6
+            AtomChannelOutput:
+              AtomChannelNegativePortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomChannelPortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomId: 2
+              ChannelId: 6
+              GTM_Atom_Negative_Support: false
+          - name: AtomChannel_7
+            AtomChannelOutput:
+              AtomChannelNegativePortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomChannelPortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomId: 2
+              ChannelId: 7
+              GTM_Atom_Negative_Support: false
+      - name: Atom_3
+        AtomChannel:
+          - name: AtomChannel_0
+            AtomChannelOutput:
+              AtomChannelNegativePortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomChannelPortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomId: 3
+              ChannelId: 0
+              GTM_Atom_Negative_Support: false
+          - name: AtomChannel_1
+            AtomChannelOutput:
+              AtomChannelNegativePortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomChannelPortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomId: 3
+              ChannelId: 1
+              GTM_Atom_Negative_Support: false
+          - name: AtomChannel_2
+            AtomChannelOutput:
+              AtomChannelNegativePortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomChannelPortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomId: 3
+              ChannelId: 2
+              GTM_Atom_Negative_Support: false
+          - name: AtomChannel_3
+            AtomChannelOutput:
+              AtomChannelNegativePortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomChannelPortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomId: 3
+              ChannelId: 3
+              GTM_Atom_Negative_Support: false
+          - name: AtomChannel_4
+            AtomChannelOutput:
+              AtomChannelNegativePortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomChannelPortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomId: 3
+              ChannelId: 4
+              GTM_Atom_Negative_Support: false
+          - name: AtomChannel_5
+            AtomChannelOutput:
+              AtomChannelNegativePortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomChannelPortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomId: 3
+              ChannelId: 5
+              GTM_Atom_Negative_Support: false
+          - name: AtomChannel_6
+            AtomChannelOutput:
+              AtomChannelNegativePortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomChannelPortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomId: 3
+              ChannelId: 6
+              GTM_Atom_Negative_Support: false
+          - name: AtomChannel_7
+            AtomChannelOutput:
+              AtomChannelNegativePortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomChannelPortPinSelect: ATOMXCHXX_NO_USED_ATOM_CHANNEL
+              AtomId: 3
+              ChannelId: 7
+              GTM_Atom_Negative_Support: false
+    Cmu:
+      - name: Cmu_0
+        CmuClockReferencePoint:
+          - name: FixClock
+            CmuClockReferencePointFrequency: 1000000.0
+            McuClockReferenceSelect: CMU_FXCLK
+          - name: cmu_clk1
+            CmuClockReferencePointFrequency: 1000000.0
+            McuClockReferenceSelect: CMU_CLK1
+        CmuConfigurableClock:
+          CmuClk6SourceSelect: CMU_CLK_6_DIVIDER
+          CmuClk7SourceSelect: CMU_CLK_7_DIVIDER
+          CmuConfigurableClk0Div: 1
+          CmuConfigurableClk1Div: 19
+          CmuConfigurableClk2Div: 0
+          CmuConfigurableClk3Div: 0
+          CmuConfigurableClk4Div: 0
+          CmuConfigurableClk5Div: 19
+          CmuConfigurableClk6Div: 0
+          CmuConfigurableClk7Div: 0
+          CmuEnableConfigurableClk0: true
+          CmuEnableConfigurableClk1: true
+          CmuEnableConfigurableClk2: false
+          CmuEnableConfigurableClk3: false
+          CmuEnableConfigurableClk4: false
+          CmuEnableConfigurableClk5: true
+          CmuEnableConfigurableClk6: false
+          CmuEnableConfigurableClk7: false
+        CmuExternalClock:
+          CmuEnableExternalClk0: false
+          CmuEnableExternalClk1: true
+          CmuEnableExternalClk2: false
+          CmuExternalClk0Denominator: 1
+          CmuExternalClk0Numerator: 1
+          CmuExternalClk1Denominator: 1
+          CmuExternalClk1Numerator: 10000
+          CmuExternalClk2Denominator: 1
+          CmuExternalClk2Numerator: 1
+        CmuFixedClock:
+          CmuEnableAllFixedClocks: true
+          CmuFxdClkFrequency: 1000000.0
+          CmuFxdClkSourceSelect: GTM_CMU_CLK5
+    GtmGeneral:
+      CMUClusterClockCfg: 11184725
+      CMUGlobalClkDivDenominator: 1
+      CMUGlobalClkDivNumerator: 10
+      GTM_TBU_Support: true
+    GtmToPeripheral:
+      - name: GtmToPeripheral_0
+        SaradcSent:
+          - name: SaradcSent_0
+            ChannelId: 0
+            GtmTriggerSelect: TRI0CH00_ATOM1_CH07_SEL0_CH12
+          - name: SaradcSent_1
+            ChannelId: 0
+            GtmTriggerSelect: TRIXCHXX_NO_TRIGGER_SELX_CH00
+          - name: SaradcSent_2
+            ChannelId: 0
+            GtmTriggerSelect: TRIXCHXX_NO_TRIGGER_SELX_CH00
+          - name: SaradcSent_3
+            ChannelId: 0
+            GtmTriggerSelect: TRIXCHXX_NO_TRIGGER_SELX_CH00
+          - name: SaradcSent_4
+            ChannelId: 1
+            GtmTriggerSelect: TRIXCHXX_NO_TRIGGER_SELX_CH00
+          - name: SaradcSent_5
+            ChannelId: 1
+            GtmTriggerSelect: TRIXCHXX_NO_TRIGGER_SELX_CH00
+          - name: SaradcSent_6
+            ChannelId: 1
+            GtmTriggerSelect: TRIXCHXX_NO_TRIGGER_SELX_CH00
+          - name: SaradcSent_7
+            ChannelId: 1
+            GtmTriggerSelect: TRIXCHXX_NO_TRIGGER_SELX_CH00
+          - name: SaradcSent_8
+            ChannelId: 2
+            GtmTriggerSelect: TRIXCHXX_NO_TRIGGER_SELX_CH00
+          - name: SaradcSent_9
+            ChannelId: 2
+            GtmTriggerSelect: TRIXCHXX_NO_TRIGGER_SELX_CH00
+          - name: SaradcSent_10
+            ChannelId: 2
+            GtmTriggerSelect: TRIXCHXX_NO_TRIGGER_SELX_CH00
+          - name: SaradcSent_11
+            ChannelId: 2
+            GtmTriggerSelect: TRIXCHXX_NO_TRIGGER_SELX_CH00
+          - name: SaradcSent_12
+            ChannelId: 3
+            GtmTriggerSelect: TRI0CH03_ATOM3_CH05_SEL3_CH14
+          - name: SaradcSent_13
+            ChannelId: 3
+            GtmTriggerSelect: TRIXCHXX_NO_TRIGGER_SELX_CH00
+          - name: SaradcSent_14
+            ChannelId: 3
+            GtmTriggerSelect: TRIXCHXX_NO_TRIGGER_SELX_CH00
+          - name: SaradcSent_15
+            ChannelId: 3
+            GtmTriggerSelect: TRIXCHXX_NO_TRIGGER_SELX_CH00
+          - name: SaradcSent_16
+            ChannelId: 4
+            GtmTriggerSelect: TRIXCHXX_NO_TRIGGER_SELX_CH00
+          - name: SaradcSent_17
+            ChannelId: 4
+            GtmTriggerSelect: TRIXCHXX_NO_TRIGGER_SELX_CH00
+          - name: SaradcSent_18
+            ChannelId: 4
+            GtmTriggerSelect: TRIXCHXX_NO_TRIGGER_SELX_CH00
+          - name: SaradcSent_19
+            ChannelId: 4
+            GtmTriggerSelect: TRIXCHXX_NO_TRIGGER_SELX_CH00
+          - name: SaradcSent_20
+            ChannelId: 5
+            GtmTriggerSelect: TRIXCHXX_NO_TRIGGER_SELX_CH00
+          - name: SaradcSent_21
+            ChannelId: 5
+            GtmTriggerSelect: TRIXCHXX_NO_TRIGGER_SELX_CH00
+          - name: SaradcSent_22
+            ChannelId: 5
+            GtmTriggerSelect: TRIXCHXX_NO_TRIGGER_SELX_CH00
+          - name: SaradcSent_23
+            ChannelId: 5
+            GtmTriggerSelect: TRIXCHXX_NO_TRIGGER_SELX_CH00
+          - name: SaradcSent_24
+            ChannelId: 6
+            GtmTriggerSelect: TRIXCHXX_NO_TRIGGER_SELX_CH00
+          - name: SaradcSent_25
+            ChannelId: 6
+            GtmTriggerSelect: TRIXCHXX_NO_TRIGGER_SELX_CH00
+          - name: SaradcSent_26
+            ChannelId: 6
+            GtmTriggerSelect: TRIXCHXX_NO_TRIGGER_SELX_CH00
+          - name: SaradcSent_27
+            ChannelId: 6
+            GtmTriggerSelect: TRIXCHXX_NO_TRIGGER_SELX_CH00
+          - name: SaradcSent_28
+            ChannelId: 7
+            GtmTriggerSelect: TRIXCHXX_NO_TRIGGER_SELX_CH00
+          - name: SaradcSent_29
+            ChannelId: 7
+            GtmTriggerSelect: TRIXCHXX_NO_TRIGGER_SELX_CH00
+          - name: SaradcSent_30
+            ChannelId: 7
+            GtmTriggerSelect: TRIXCHXX_NO_TRIGGER_SELX_CH00
+          - name: SaradcSent_31
+            ChannelId: 7
+            GtmTriggerSelect: TRIXCHXX_NO_TRIGGER_SELX_CH00
+          - name: SaradcSent_32
+            ChannelId: 8
+            GtmTriggerSelect: TRI1CH08_ATOM1_CH07_SEL8_CH08
+          - name: SaradcSent_33
+            ChannelId: 8
+            GtmTriggerSelect: TRIXCHXX_NO_TRIGGER_SELX_CH00
+          - name: SaradcSent_34
+            ChannelId: 8
+            GtmTriggerSelect: TRIXCHXX_NO_TRIGGER_SELX_CH00
+          - name: SaradcSent_35
+            ChannelId: 8
+            GtmTriggerSelect: TRIXCHXX_NO_TRIGGER_SELX_CH00
+          - name: SaradcSent_36
+            ChannelId: 9
+            GtmTriggerSelect: TRIXCHXX_NO_TRIGGER_SELX_CH00
+          - name: SaradcSent_37
+            ChannelId: 9
+            GtmTriggerSelect: TRIXCHXX_NO_TRIGGER_SELX_CH00
+          - name: SaradcSent_38
+            ChannelId: 9
+            GtmTriggerSelect: TRIXCHXX_NO_TRIGGER_SELX_CH00
+          - name: SaradcSent_39
+            ChannelId: 9
+            GtmTriggerSelect: TRIXCHXX_NO_TRIGGER_SELX_CH00
+          - name: SaradcSent_40
+            ChannelId: 10
+            GtmTriggerSelect: TRIXCHXX_NO_TRIGGER_SELX_CH00
+          - name: SaradcSent_41
+            ChannelId: 10
+            GtmTriggerSelect: TRIXCHXX_NO_TRIGGER_SELX_CH00
+          - name: SaradcSent_42
+            ChannelId: 10
+            GtmTriggerSelect: TRIXCHXX_NO_TRIGGER_SELX_CH00
+          - name: SaradcSent_43
+            ChannelId: 10
+            GtmTriggerSelect: TRIXCHXX_NO_TRIGGER_SELX_CH00
+          - name: SaradcSent_44
+            ChannelId: 11
+            GtmTriggerSelect: TRIXCHXX_NO_TRIGGER_SELX_CH00
+          - name: SaradcSent_45
+            ChannelId: 11
+            GtmTriggerSelect: TRIXCHXX_NO_TRIGGER_SELX_CH00
+          - name: SaradcSent_46
+            ChannelId: 11
+            GtmTriggerSelect: TRIXCHXX_NO_TRIGGER_SELX_CH00
+          - name: SaradcSent_47
+            ChannelId: 11
+            GtmTriggerSelect: TRIXCHXX_NO_TRIGGER_SELX_CH00
+        Dsadc:
+          - name: Dsadc_0
+            ChannelId: 0
+            GtmTriggerSelect: TRI0CH00_ATOM1_CH06_SEL0_CH10
+          - name: Dsadc_1
+            ChannelId: 1
+            GtmTriggerSelect: TRIXCHXX_NO_TRIGGER_SELX_CH0F
+          - name: Dsadc_2
+            ChannelId: 2
+            GtmTriggerSelect: TRIXCHXX_NO_TRIGGER_SELX_CH0F
+          - name: Dsadc_3
+            ChannelId: 3
+            GtmTriggerSelect: TRIXCHXX_NO_TRIGGER_SELX_CH0F
+        Msc:
+          - name: Msc_0
+            HwId: 0
+            MscDataBit:
+              - name: MscDataBit_0
+                BitId: 0
+                MscDataBitLowConfiguration: SET0_ATOM0_CH05_21
+                MscDataBitHighConfiguration: SETX_NO_USED
+              - name: MscDataBit_1
+                BitId: 1
+                MscDataBitLowConfiguration: SETX_NO_USED
+                MscDataBitHighConfiguration: SETX_NO_USED
+              - name: MscDataBit_2
+                BitId: 2
+                MscDataBitLowConfiguration: SETX_NO_USED
+                MscDataBitHighConfiguration: SETX_NO_USED
+              - name: MscDataBit_3
+                BitId: 3
+                MscDataBitLowConfiguration: SETX_NO_USED
+                MscDataBitHighConfiguration: SETX_NO_USED
+              - name: MscDataBit_4
+                BitId: 4
+                MscDataBitLowConfiguration: SETX_NO_USED
+                MscDataBitHighConfiguration: SETX_NO_USED
+              - name: MscDataBit_5
+                BitId: 5
+                MscDataBitLowConfiguration: SETX_NO_USED
+                MscDataBitHighConfiguration: SETX_NO_USED
+              - name: MscDataBit_6
+                BitId: 6
+                MscDataBitLowConfiguration: SETX_NO_USED
+                MscDataBitHighConfiguration: SETX_NO_USED
+              - name: MscDataBit_7
+                BitId: 7
+                MscDataBitLowConfiguration: SETX_NO_USED
+                MscDataBitHighConfiguration: SETX_NO_USED
+              - name: MscDataBit_8
+                BitId: 8
+                MscDataBitLowConfiguration: SETX_NO_USED
+                MscDataBitHighConfiguration: SETX_NO_USED
+              - name: MscDataBit_9
+                BitId: 9
+                MscDataBitLowConfiguration: SETX_NO_USED
+                MscDataBitHighConfiguration: SETX_NO_USED
+              - name: MscDataBit_10
+                BitId: 10
+                MscDataBitLowConfiguration: SETX_NO_USED
+                MscDataBitHighConfiguration: SETX_NO_USED
+              - name: MscDataBit_11
+                BitId: 11
+                MscDataBitLowConfiguration: SETX_NO_USED
+                MscDataBitHighConfiguration: SETX_NO_USED
+              - name: MscDataBit_12
+                BitId: 12
+                MscDataBitLowConfiguration: SETX_NO_USED
+                MscDataBitHighConfiguration: SETX_NO_USED
+              - name: MscDataBit_13
+                BitId: 13
+                MscDataBitLowConfiguration: SETX_NO_USED
+                MscDataBitHighConfiguration: SETX_NO_USED
+              - name: MscDataBit_14
+                BitId: 14
+                MscDataBitLowConfiguration: SETX_NO_USED
+                MscDataBitHighConfiguration: SETX_NO_USED
+              - name: MscDataBit_15
+                BitId: 15
+                MscDataBitLowConfiguration: SETX_NO_USED
+                MscDataBitHighConfiguration: SETX_NO_USED
+        Dma:
+          - name: Dma_0
+            DmaRequestId: 0
+            TriggerSource: MUX0_16_GTM_ATOM0_IRQ0
+          - name: Dma_1
+            DmaRequestId: 1
+            TriggerSource: MUXN_63_NO_DMA_TRIGGER
+          - name: Dma_2
+            DmaRequestId: 2
+            TriggerSource: MUXN_63_NO_DMA_TRIGGER
+          - name: Dma_3
+            DmaRequestId: 3
+            TriggerSource: MUXN_63_NO_DMA_TRIGGER
+          - name: Dma_4
+            DmaRequestId: 4
+            TriggerSource: MUXN_63_NO_DMA_TRIGGER
+          - name: Dma_5
+            DmaRequestId: 5
+            TriggerSource: MUXN_63_NO_DMA_TRIGGER
+          - name: Dma_6
+            DmaRequestId: 6
+            TriggerSource: MUXN_63_NO_DMA_TRIGGER
+          - name: Dma_7
+            DmaRequestId: 7
+            TriggerSource: MUXN_63_NO_DMA_TRIGGER
+        GtmOutput:
+          - name: GtmOutput_0
+            GtmTimerUsed: ASPath:/Mcu/Mcu/GtmConfiguration_0/GtmResourceAllocationConf_0/GtmAtom_1/GtmAtomChannel_1
+            GtmMcuClockReference: ASPath:/Mcu/Mcu/GtmConfiguration_0/Cmu_0/cmu_clk1
+            GtmTimerClockSelect: CMUFXCLK0
+            GtmTimerTimePeriod: 20000
+            GtmTimerCM0Ticks: 0
+          - name: GtmOutput_1
+            GtmTimerUsed: ASPath:/Mcu/Mcu/GtmConfiguration_0/GtmResourceAllocationConf_0/GtmAtom_3/GtmAtomChannel_5
+            GtmMcuClockReference: ASPath:/Mcu/Mcu/GtmConfiguration_0/Cmu_0/cmu_clk1
+            GtmTimerClockSelect: CMUFXCLK0
+            GtmTimerTimePeriod: 20000
+            GtmTimerCM0Ticks: 0
+          - name: GtmOutput_2
+            GtmTimerUsed: ASPath:/Mcu/Mcu/GtmConfiguration_0/GtmResourceAllocationConf_0/GtmAtom_1/GtmAtomChannel_7
+            GtmMcuClockReference: ASPath:/Mcu/Mcu/GtmConfiguration_0/Cmu_0/cmu_clk1
+            GtmTimerClockSelect: CMUFXCLK0
+            GtmTimerTimePeriod: 20000
+            GtmTimerCM0Ticks: 0
+    Tbu:
+      - name: Tbu_0
+        TbuChannel:
+          - name: TbuChannel_0
+            TbuChannelClockSource: GTM_CMU_CLK_1
+            TbuChannelID: 0
+            TbuChannelModeSelect: GTM_TBU_MODE_FREERUNNING
+            TbuChannelResolution: GTM_TBU_TS0_BIT_LOWER
+            TbuEnableChannel: true
+            TbuTimebaseValue: 0
+          - name: TbuChannel_1
+            TbuChannelClockSource: GTM_CMU_CLK_1
+            TbuChannelID: 1
+            TbuChannelModeSelect: GTM_TBU_MODE_FREERUNNING
+            TbuChannelResolution: GTM_TBU_TS0_BIT_LOWER
+            TbuEnableChannel: true
+            TbuTimebaseValue: 0
+          - name: TbuChannel_2
+            TbuChannelClockSource: GTM_CMU_CLK_0
+            TbuChannelID: 2
+            TbuChannelModeSelect: GTM_TBU_MODE_FREERUNNING
+            TbuChannelResolution: GTM_TBU_TS0_BIT_LOWER
+            TbuEnableChannel: false
+            TbuTimebaseValue: 0
+    Tim:
+      - name: Tim_0
+        TimChannel:
+          - name: TimChannel_0
+            TimChannelGeneral:
+              TimId: 0
+              ChannelId: 0
+              TimChannelPortPinSelect: TIM0_CH0_PORT00_PIN09_SEL01
+          - name: TimChannel_1
+            TimChannelGeneral:
+              TimId: 0
+              ChannelId: 1
+              TimChannelPortPinSelect: TIM0_CH1_PORT10_PIN01_SEL03
+          - name: TimChannel_2
+            TimChannelGeneral:
+              TimId: 0
+              ChannelId: 2
+              TimChannelPortPinSelect: TIM0_CH2_PORT10_PIN02_SEL03
+          - name: TimChannel_3
+            TimChannelGeneral:
+              TimId: 0
+              ChannelId: 3
+              TimChannelPortPinSelect: TIM0_CH3_PORT10_PIN03_SEL03
+          - name: TimChannel_4
+            TimChannelGeneral:
+              TimId: 0
+              ChannelId: 4
+              TimChannelPortPinSelect: TIM0_CH4_PORT10_PIN00_SEL02
+          - name: TimChannel_5
+            TimChannelGeneral:
+              TimId: 0
+              ChannelId: 5
+              TimChannelPortPinSelect: TIM0_CH5_PORT10_PIN08_SEL02
+          - name: TimChannel_6
+            TimChannelGeneral:
+              TimId: 0
+              ChannelId: 6
+              TimChannelPortPinSelect: TIM0_CH6_DSADC_SRM2_2_SEL0E
+          - name: TimChannel_7
+            TimChannelGeneral:
+              TimId: 0
+              ChannelId: 7
+              TimChannelPortPinSelect: TIM0_CH7_PORT02_PIN07_SEL01
+      - name: Tim_1
+        TimChannel:
+          - name: TimChannel_0
+            TimChannelGeneral:
+              TimId: 1
+              ChannelId: 0
+              TimChannelPortPinSelect: TIM_CHANNEL_IS_NOUSED_SEL00
+          - name: TimChannel_1
+            TimChannelGeneral:
+              TimId: 1
+              ChannelId: 1
+              TimChannelPortPinSelect: TIM_CHANNEL_IS_NOUSED_SEL00
+          - name: TimChannel_2
+            TimChannelGeneral:
+              TimId: 1
+              ChannelId: 2
+              TimChannelPortPinSelect: TIM_CHANNEL_IS_NOUSED_SEL00
+          - name: TimChannel_3
+            TimChannelGeneral:
+              TimId: 1
+              ChannelId: 3
+              TimChannelPortPinSelect: TIM_CHANNEL_IS_NOUSED_SEL00
+          - name: TimChannel_4
+            TimChannelGeneral:
+              TimId: 1
+              ChannelId: 4
+              TimChannelPortPinSelect: TIM_CHANNEL_IS_NOUSED_SEL00
+          - name: TimChannel_5
+            TimChannelGeneral:
+              TimId: 1
+              ChannelId: 5
+              TimChannelPortPinSelect: TIM_CHANNEL_IS_NOUSED_SEL00
+          - name: TimChannel_6
+            TimChannelGeneral:
+              TimId: 1
+              ChannelId: 6
+              TimChannelPortPinSelect: TIM_CHANNEL_IS_NOUSED_SEL00
+          - name: TimChannel_7
+            TimChannelGeneral:
+              TimId: 1
+              ChannelId: 7
+              TimChannelPortPinSelect: TIM_CHANNEL_IS_NOUSED_SEL00
+      - name: Tim_2
+        TimChannel:
+          - name: TimChannel_0
+            TimChannelGeneral:
+              TimId: 2
+              ChannelId: 0
+              TimChannelPortPinSelect: TIM2_CH0_PORT00_PIN00_SEL01
+          - name: TimChannel_1
+            TimChannelGeneral:
+              TimId: 2
+              ChannelId: 1
+              TimChannelPortPinSelect: TIM2_CH1_PORT00_PIN02_SEL02
+          - name: TimChannel_2
+            TimChannelGeneral:
+              TimId: 2
+              ChannelId: 2
+              TimChannelPortPinSelect: TIM_CHANNEL_IS_NOUSED_SEL00
+          - name: TimChannel_3
+            TimChannelGeneral:
+              TimId: 2
+              ChannelId: 3
+              TimChannelPortPinSelect: TIM_CHANNEL_IS_NOUSED_SEL00
+          - name: TimChannel_4
+            TimChannelGeneral:
+              TimId: 2
+              ChannelId: 4
+              TimChannelPortPinSelect: TIM_CHANNEL_IS_NOUSED_SEL00
+          - name: TimChannel_5
+            TimChannelGeneral:
+              TimId: 2
+              ChannelId: 5
+              TimChannelPortPinSelect: TIM_CHANNEL_IS_NOUSED_SEL00
+          - name: TimChannel_6
+            TimChannelGeneral:
+              TimId: 2
+              ChannelId: 6
+              TimChannelPortPinSelect: TIM_CHANNEL_IS_NOUSED_SEL00
+          - name: TimChannel_7
+            TimChannelGeneral:
+              TimId: 2
+              ChannelId: 7
+              TimChannelPortPinSelect: TIM_CHANNEL_IS_NOUSED_SEL00
+    Tom:
+      - name: Tom_0
+        TomChannel:
+          - name: TomChannel_0
+            TomChannelOutput:
+              ChannelId: 0
+              GTM_Tom_Negative_Support: false
+              TomChannelNegativePortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomChannelPortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomId: 0
+          - name: TomChannel_1
+            TomChannelOutput:
+              ChannelId: 1
+              GTM_Tom_Negative_Support: false
+              TomChannelNegativePortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomChannelPortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomId: 0
+          - name: TomChannel_10
+            TomChannelOutput:
+              ChannelId: 10
+              GTM_Tom_Negative_Support: false
+              TomChannelNegativePortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomChannelPortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomId: 0
+          - name: TomChannel_11
+            TomChannelOutput:
+              ChannelId: 11
+              GTM_Tom_Negative_Support: false
+              TomChannelNegativePortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomChannelPortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomId: 0
+          - name: TomChannel_12
+            TomChannelOutput:
+              ChannelId: 12
+              GTM_Tom_Negative_Support: false
+              TomChannelNegativePortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomChannelPortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomId: 0
+          - name: TomChannel_13
+            TomChannelOutput:
+              ChannelId: 13
+              GTM_Tom_Negative_Support: false
+              TomChannelNegativePortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomChannelPortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomId: 0
+          - name: TomChannel_14
+            TomChannelOutput:
+              ChannelId: 14
+              GTM_Tom_Negative_Support: false
+              TomChannelNegativePortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomChannelPortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomId: 0
+          - name: TomChannel_15
+            TomChannelOutput:
+              ChannelId: 15
+              GTM_Tom_Negative_Support: false
+              TomChannelNegativePortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomChannelPortPinSelect: TOM00CH15_TOUT017_SEL0_PORT00_PIN08
+              TomId: 0
+          - name: TomChannel_2
+            TomChannelOutput:
+              ChannelId: 2
+              GTM_Tom_Negative_Support: false
+              TomChannelNegativePortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomChannelPortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomId: 0
+          - name: TomChannel_3
+            TomChannelOutput:
+              ChannelId: 3
+              GTM_Tom_Negative_Support: false
+              TomChannelNegativePortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomChannelPortPinSelect: TOM00CH03_TOUT029_SEL0_PORT33_PIN07
+              TomId: 0
+          - name: TomChannel_4
+            TomChannelOutput:
+              ChannelId: 4
+              GTM_Tom_Negative_Support: false
+              TomChannelNegativePortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomChannelPortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomId: 0
+          - name: TomChannel_5
+            TomChannelOutput:
+              ChannelId: 5
+              GTM_Tom_Negative_Support: false
+              TomChannelNegativePortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomChannelPortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomId: 0
+          - name: TomChannel_6
+            TomChannelOutput:
+              ChannelId: 6
+              GTM_Tom_Negative_Support: false
+              TomChannelNegativePortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomChannelPortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomId: 0
+          - name: TomChannel_7
+            TomChannelOutput:
+              ChannelId: 7
+              GTM_Tom_Negative_Support: false
+              TomChannelNegativePortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomChannelPortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomId: 0
+          - name: TomChannel_8
+            TomChannelOutput:
+              ChannelId: 8
+              GTM_Tom_Negative_Support: false
+              TomChannelNegativePortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomChannelPortPinSelect: TOM00CH08_TOUT009_SEL0_PORT00_PIN00
+              TomId: 0
+          - name: TomChannel_9
+            TomChannelOutput:
+              ChannelId: 9
+              GTM_Tom_Negative_Support: false
+              TomChannelNegativePortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomChannelPortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomId: 0
+      - name: Tom_1
+        TomChannel:
+          - name: TomChannel_0
+            TomChannelOutput:
+              ChannelId: 0
+              GTM_Tom_Negative_Support: false
+              TomChannelNegativePortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomChannelPortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomId: 1
+          - name: TomChannel_1
+            TomChannelOutput:
+              ChannelId: 1
+              GTM_Tom_Negative_Support: false
+              TomChannelNegativePortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomChannelPortPinSelect: TOM01CH01_TOUT010_SEL1_PORT00_PIN01
+              TomId: 1
+          - name: TomChannel_10
+            TomChannelOutput:
+              ChannelId: 10
+              GTM_Tom_Negative_Support: false
+              TomChannelNegativePortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomChannelPortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomId: 1
+          - name: TomChannel_11
+            TomChannelOutput:
+              ChannelId: 11
+              GTM_Tom_Negative_Support: false
+              TomChannelNegativePortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomChannelPortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomId: 1
+          - name: TomChannel_12
+            TomChannelOutput:
+              ChannelId: 12
+              GTM_Tom_Negative_Support: false
+              TomChannelNegativePortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomChannelPortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomId: 1
+          - name: TomChannel_13
+            TomChannelOutput:
+              ChannelId: 13
+              GTM_Tom_Negative_Support: false
+              TomChannelNegativePortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomChannelPortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomId: 1
+          - name: TomChannel_14
+            TomChannelOutput:
+              ChannelId: 14
+              GTM_Tom_Negative_Support: false
+              TomChannelNegativePortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomChannelPortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomId: 1
+          - name: TomChannel_15
+            TomChannelOutput:
+              ChannelId: 15
+              GTM_Tom_Negative_Support: false
+              TomChannelNegativePortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomChannelPortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomId: 1
+          - name: TomChannel_2
+            TomChannelOutput:
+              ChannelId: 2
+              GTM_Tom_Negative_Support: false
+              TomChannelNegativePortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomChannelPortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomId: 1
+          - name: TomChannel_3
+            TomChannelOutput:
+              ChannelId: 3
+              GTM_Tom_Negative_Support: false
+              TomChannelNegativePortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomChannelPortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomId: 1
+          - name: TomChannel_4
+            TomChannelOutput:
+              ChannelId: 4
+              GTM_Tom_Negative_Support: false
+              TomChannelNegativePortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomChannelPortPinSelect: TOM01CH04_TOUT022_SEL1_PORT33_PIN00
+              TomId: 1
+          - name: TomChannel_5
+            TomChannelOutput:
+              ChannelId: 5
+              GTM_Tom_Negative_Support: false
+              TomChannelNegativePortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomChannelPortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomId: 1
+          - name: TomChannel_6
+            TomChannelOutput:
+              ChannelId: 6
+              GTM_Tom_Negative_Support: false
+              TomChannelNegativePortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomChannelPortPinSelect: TOM01CH06_TOUT024_SEL1_PORT33_PIN02
+              TomId: 1
+          - name: TomChannel_7
+            TomChannelOutput:
+              ChannelId: 7
+              GTM_Tom_Negative_Support: false
+              TomChannelNegativePortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomChannelPortPinSelect: TOM01CH07_TOUT025_SEL1_PORT33_PIN03
+              TomId: 1
+          - name: TomChannel_8
+            TomChannelOutput:
+              ChannelId: 8
+              GTM_Tom_Negative_Support: false
+              TomChannelNegativePortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomChannelPortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomId: 1
+          - name: TomChannel_9
+            TomChannelOutput:
+              ChannelId: 9
+              GTM_Tom_Negative_Support: false
+              TomChannelNegativePortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomChannelPortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomId: 1
+      - name: Tom_2
+        TomChannel:
+          - name: TomChannel_0
+            TomChannelOutput:
+              ChannelId: 0
+              GTM_Tom_Negative_Support: false
+              TomChannelNegativePortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomChannelPortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomId: 2
+          - name: TomChannel_1
+            TomChannelOutput:
+              ChannelId: 1
+              GTM_Tom_Negative_Support: false
+              TomChannelNegativePortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomChannelPortPinSelect: TOM02CH01_TOUT127_SEL4_PORT11_PIN15
+              TomId: 2
+          - name: TomChannel_10
+            TomChannelOutput:
+              ChannelId: 10
+              GTM_Tom_Negative_Support: false
+              TomChannelNegativePortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomChannelPortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomId: 2
+          - name: TomChannel_11
+            TomChannelOutput:
+              ChannelId: 11
+              GTM_Tom_Negative_Support: false
+              TomChannelNegativePortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomChannelPortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomId: 2
+          - name: TomChannel_12
+            TomChannelOutput:
+              ChannelId: 12
+              GTM_Tom_Negative_Support: false
+              TomChannelNegativePortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomChannelPortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomId: 2
+          - name: TomChannel_13
+            TomChannelOutput:
+              ChannelId: 13
+              GTM_Tom_Negative_Support: false
+              TomChannelNegativePortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomChannelPortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomId: 2
+          - name: TomChannel_14
+            TomChannelOutput:
+              ChannelId: 14
+              GTM_Tom_Negative_Support: false
+              TomChannelNegativePortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomChannelPortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomId: 2
+          - name: TomChannel_15
+            TomChannelOutput:
+              ChannelId: 15
+              GTM_Tom_Negative_Support: false
+              TomChannelNegativePortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomChannelPortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomId: 2
+          - name: TomChannel_2
+            TomChannelOutput:
+              ChannelId: 2
+              GTM_Tom_Negative_Support: false
+              TomChannelNegativePortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomChannelPortPinSelect: TOM02CH02_TOUT096_SEL1_PORT11_PIN03
+              TomId: 2
+          - name: TomChannel_3
+            TomChannelOutput:
+              ChannelId: 3
+              GTM_Tom_Negative_Support: false
+              TomChannelNegativePortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomChannelPortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomId: 2
+          - name: TomChannel_4
+            TomChannelOutput:
+              ChannelId: 4
+              GTM_Tom_Negative_Support: false
+              TomChannelNegativePortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomChannelPortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomId: 2
+          - name: TomChannel_5
+            TomChannelOutput:
+              ChannelId: 5
+              GTM_Tom_Negative_Support: false
+              TomChannelNegativePortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomChannelPortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomId: 2
+          - name: TomChannel_6
+            TomChannelOutput:
+              ChannelId: 6
+              GTM_Tom_Negative_Support: false
+              TomChannelNegativePortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomChannelPortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomId: 2
+          - name: TomChannel_7
+            TomChannelOutput:
+              ChannelId: 7
+              GTM_Tom_Negative_Support: false
+              TomChannelNegativePortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomChannelPortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomId: 2
+          - name: TomChannel_8
+            TomChannelOutput:
+              ChannelId: 8
+              GTM_Tom_Negative_Support: false
+              TomChannelNegativePortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomChannelPortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomId: 2
+          - name: TomChannel_9
+            TomChannelOutput:
+              ChannelId: 9
+              GTM_Tom_Negative_Support: false
+              TomChannelNegativePortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomChannelPortPinSelect: TOMXXCHXX_NO_USED_TOM_CHANNEL
+              TomId: 2
+    GtmResourceAllocationConf:
+      - name: GtmResourceAllocationConf_0
+        GtmTim:
+          - name: GtmTim_0
+            GtmTimChannel:
+              - name: GtmTimChannel_0
+                ModuleId: 0
+                ChannelId: 0
+                GtmTimChannel: GTM_TIM_CHANNEL_NOT_USED
+              - name: GtmTimChannel_1
+                ModuleId: 0
+                ChannelId: 1
+                GtmTimChannel: GTM_TIM_CHANNEL_NOT_USED
+              - name: GtmTimChannel_2
+                ModuleId: 0
+                ChannelId: 2
+                GtmTimChannel: GTM_TIM_CHANNEL_NOT_USED
+              - name: GtmTimChannel_3
+                ModuleId: 0
+                ChannelId: 3
+                GtmTimChannel: GTM_TIM_CHANNEL_NOT_USED
+              - name: GtmTimChannel_4
+                ModuleId: 0
+                ChannelId: 4
+                GtmTimChannel: GTM_TIM_CHANNEL_NOT_USED
+              - name: GtmTimChannel_5
+                ModuleId: 0
+                ChannelId: 5
+                GtmTimChannel: GTM_TIM_CHANNEL_NOT_USED
+              - name: GtmTimChannel_6
+                ModuleId: 0
+                ChannelId: 6
+                GtmTimChannel: GTM_TIM_CHANNEL_NOT_USED
+              - name: GtmTimChannel_7
+                ModuleId: 0
+                ChannelId: 7
+                GtmTimChannel: GTM_TIM_CHANNEL_NOT_USED
+          - name: GtmTim_1
+            GtmTimChannel:
+              - name: GtmTimChannel_0
+                ModuleId: 1
+                ChannelId: 0
+                GtmTimChannel: GTM_TIM_CHANNEL_NOT_USED
+              - name: GtmTimChannel_1
+                ModuleId: 1
+                ChannelId: 1
+                GtmTimChannel: GTM_TIM_CHANNEL_NOT_USED
+              - name: GtmTimChannel_2
+                ModuleId: 1
+                ChannelId: 2
+                GtmTimChannel: GTM_TIM_CHANNEL_NOT_USED
+              - name: GtmTimChannel_3
+                ModuleId: 1
+                ChannelId: 3
+                GtmTimChannel: GTM_TIM_CHANNEL_NOT_USED
+              - name: GtmTimChannel_4
+                ModuleId: 1
+                ChannelId: 4
+                GtmTimChannel: GTM_TIM_CHANNEL_NOT_USED
+              - name: GtmTimChannel_5
+                ModuleId: 1
+                ChannelId: 5
+                GtmTimChannel: GTM_TIM_CHANNEL_NOT_USED
+              - name: GtmTimChannel_6
+                ModuleId: 1
+                ChannelId: 6
+                GtmTimChannel: GTM_TIM_CHANNEL_NOT_USED
+              - name: GtmTimChannel_7
+                ModuleId: 1
+                ChannelId: 7
+                GtmTimChannel: GTM_TIM_CHANNEL_NOT_USED
+          - name: GtmTim_2
+            GtmTimChannel:
+              - name: GtmTimChannel_0
+                ModuleId: 2
+                ChannelId: 0
+                GtmTimChannel: GTM_TIM_CHANNEL_NOT_USED
+              - name: GtmTimChannel_1
+                ModuleId: 2
+                ChannelId: 1
+                GtmTimChannel: GTM_TIM_CHANNEL_NOT_USED
+              - name: GtmTimChannel_2
+                ModuleId: 2
+                ChannelId: 2
+                GtmTimChannel: GTM_TIM_CHANNEL_NOT_USED
+              - name: GtmTimChannel_3
+                ModuleId: 2
+                ChannelId: 3
+                GtmTimChannel: GTM_TIM_CHANNEL_NOT_USED
+              - name: GtmTimChannel_4
+                ModuleId: 2
+                ChannelId: 4
+                GtmTimChannel: GTM_TIM_CHANNEL_NOT_USED
+              - name: GtmTimChannel_5
+                ModuleId: 2
+                ChannelId: 5
+                GtmTimChannel: GTM_TIM_CHANNEL_NOT_USED
+              - name: GtmTimChannel_6
+                ModuleId: 2
+                ChannelId: 6
+                GtmTimChannel: GTM_TIM_CHANNEL_NOT_USED
+              - name: GtmTimChannel_7
+                ModuleId: 2
+                ChannelId: 7
+                GtmTimChannel: GTM_TIM_CHANNEL_NOT_USED
+        GtmTom:
+          - name: GtmTom_0
+            GtmTomChannel:
+              - name: GtmTomChannel_0
+                ModuleId: 0
+                ChannelId: 0
+                GtmTomChannel: GTM_TOM_CHANNEL_NOT_USED
+              - name: GtmTomChannel_1
+                ModuleId: 0
+                ChannelId: 1
+                GtmTomChannel: GTM_TOM_CHANNEL_NOT_USED
+              - name: GtmTomChannel_2
+                ModuleId: 0
+                ChannelId: 2
+                GtmTomChannel: GTM_TOM_CHANNEL_NOT_USED
+              - name: GtmTomChannel_3
+                ModuleId: 0
+                ChannelId: 3
+                GtmTomChannel: GTM_TOM_CHANNEL_NOT_USED
+              - name: GtmTomChannel_4
+                ModuleId: 0
+                ChannelId: 4
+                GtmTomChannel: GTM_TOM_CHANNEL_NOT_USED
+              - name: GtmTomChannel_5
+                ModuleId: 0
+                ChannelId: 5
+                GtmTomChannel: GTM_TOM_CHANNEL_NOT_USED
+              - name: GtmTomChannel_6
+                ModuleId: 0
+                ChannelId: 6
+                GtmTomChannel: GTM_TOM_CHANNEL_NOT_USED
+              - name: GtmTomChannel_7
+                ModuleId: 0
+                ChannelId: 7
+                GtmTomChannel: GTM_TOM_CHANNEL_NOT_USED
+              - name: GtmTomChannel_8
+                ModuleId: 0
+                ChannelId: 8
+                GtmTomChannel: GTM_TOM_CHANNEL_NOT_USED
+              - name: GtmTomChannel_9
+                ModuleId: 0
+                ChannelId: 9
+                GtmTomChannel: GTM_TOM_CHANNEL_NOT_USED
+              - name: GtmTomChannel_10
+                ModuleId: 0
+                ChannelId: 10
+                GtmTomChannel: GTM_TOM_CHANNEL_NOT_USED
+              - name: GtmTomChannel_11
+                ModuleId: 0
+                ChannelId: 11
+                GtmTomChannel: GTM_TOM_CHANNEL_NOT_USED
+              - name: GtmTomChannel_12
+                ModuleId: 0
+                ChannelId: 12
+                GtmTomChannel: GTM_TOM_CHANNEL_NOT_USED
+              - name: GtmTomChannel_13
+                ModuleId: 0
+                ChannelId: 13
+                GtmTomChannel: GTM_TOM_CHANNEL_NOT_USED
+              - name: GtmTomChannel_14
+                ModuleId: 0
+                ChannelId: 14
+                GtmTomChannel: GTM_TOM_CHANNEL_NOT_USED
+              - name: GtmTomChannel_15
+                ModuleId: 0
+                ChannelId: 15
+                GtmTomChannel: GTM_TOM_CHANNEL_NOT_USED
+          - name: GtmTom_1
+            GtmTomChannel:
+              - name: GtmTomChannel_0
+                ModuleId: 1
+                ChannelId: 0
+                GtmTomChannel: GTM_TOM_CHANNEL_NOT_USED
+              - name: GtmTomChannel_1
+                ModuleId: 1
+                ChannelId: 1
+                GtmTomChannel: GTM_TOM_CHANNEL_NOT_USED
+              - name: GtmTomChannel_2
+                ModuleId: 1
+                ChannelId: 2
+                GtmTomChannel: GTM_TOM_CHANNEL_NOT_USED
+              - name: GtmTomChannel_3
+                ModuleId: 1
+                ChannelId: 3
+                GtmTomChannel: GTM_TOM_CHANNEL_NOT_USED
+              - name: GtmTomChannel_4
+                ModuleId: 1
+                ChannelId: 4
+                GtmTomChannel: GTM_TOM_CHANNEL_NOT_USED
+              - name: GtmTomChannel_5
+                ModuleId: 1
+                ChannelId: 5
+                GtmTomChannel: GTM_TOM_CHANNEL_NOT_USED
+              - name: GtmTomChannel_6
+                ModuleId: 1
+                ChannelId: 6
+                GtmTomChannel: GTM_TOM_CHANNEL_NOT_USED
+              - name: GtmTomChannel_7
+                ModuleId: 1
+                ChannelId: 7
+                GtmTomChannel: GTM_TOM_CHANNEL_NOT_USED
+              - name: GtmTomChannel_8
+                ModuleId: 1
+                ChannelId: 8
+                GtmTomChannel: GTM_TOM_CHANNEL_NOT_USED
+              - name: GtmTomChannel_9
+                ModuleId: 1
+                ChannelId: 9
+                GtmTomChannel: GTM_TOM_CHANNEL_NOT_USED
+              - name: GtmTomChannel_10
+                ModuleId: 1
+                ChannelId: 10
+                GtmTomChannel: GTM_TOM_CHANNEL_NOT_USED
+              - name: GtmTomChannel_11
+                ModuleId: 1
+                ChannelId: 11
+                GtmTomChannel: GTM_TOM_CHANNEL_NOT_USED
+              - name: GtmTomChannel_12
+                ModuleId: 1
+                ChannelId: 12
+                GtmTomChannel: GTM_TOM_CHANNEL_NOT_USED
+              - name: GtmTomChannel_13
+                ModuleId: 1
+                ChannelId: 13
+                GtmTomChannel: GTM_TOM_CHANNEL_NOT_USED
+              - name: GtmTomChannel_14
+                ModuleId: 1
+                ChannelId: 14
+                GtmTomChannel: GTM_TOM_CHANNEL_NOT_USED
+              - name: GtmTomChannel_15
+                ModuleId: 1
+                ChannelId: 15
+                GtmTomChannel: GTM_TOM_CHANNEL_NOT_USED
+          - name: GtmTom_2
+            GtmTomChannel:
+              - name: GtmTomChannel_0
+                ModuleId: 2
+                ChannelId: 0
+                GtmTomChannel: GTM_TOM_CHANNEL_NOT_USED
+              - name: GtmTomChannel_1
+                ModuleId: 2
+                ChannelId: 1
+                GtmTomChannel: GTM_TOM_CHANNEL_NOT_USED
+              - name: GtmTomChannel_2
+                ModuleId: 2
+                ChannelId: 2
+                GtmTomChannel: GTM_TOM_CHANNEL_NOT_USED
+              - name: GtmTomChannel_3
+                ModuleId: 2
+                ChannelId: 3
+                GtmTomChannel: GTM_TOM_CHANNEL_NOT_USED
+              - name: GtmTomChannel_4
+                ModuleId: 2
+                ChannelId: 4
+                GtmTomChannel: GTM_TOM_CHANNEL_NOT_USED
+              - name: GtmTomChannel_5
+                ModuleId: 2
+                ChannelId: 5
+                GtmTomChannel: GTM_TOM_CHANNEL_NOT_USED
+              - name: GtmTomChannel_6
+                ModuleId: 2
+                ChannelId: 6
+                GtmTomChannel: GTM_TOM_CHANNEL_NOT_USED
+              - name: GtmTomChannel_7
+                ModuleId: 2
+                ChannelId: 7
+                GtmTomChannel: GTM_TOM_CHANNEL_NOT_USED
+              - name: GtmTomChannel_8
+                ModuleId: 2
+                ChannelId: 8
+                GtmTomChannel: GTM_TOM_CHANNEL_NOT_USED
+              - name: GtmTomChannel_9
+                ModuleId: 2
+                ChannelId: 9
+                GtmTomChannel: GTM_TOM_CHANNEL_NOT_USED
+              - name: GtmTomChannel_10
+                ModuleId: 2
+                ChannelId: 10
+                GtmTomChannel: GTM_TOM_CHANNEL_NOT_USED
+              - name: GtmTomChannel_11
+                ModuleId: 2
+                ChannelId: 11
+                GtmTomChannel: GTM_TOM_CHANNEL_NOT_USED
+              - name: GtmTomChannel_12
+                ModuleId: 2
+                ChannelId: 12
+                GtmTomChannel: GTM_TOM_CHANNEL_NOT_USED
+              - name: GtmTomChannel_13
+                ModuleId: 2
+                ChannelId: 13
+                GtmTomChannel: GTM_TOM_CHANNEL_NOT_USED
+              - name: GtmTomChannel_14
+                ModuleId: 2
+                ChannelId: 14
+                GtmTomChannel: GTM_TOM_CHANNEL_NOT_USED
+              - name: GtmTomChannel_15
+                ModuleId: 2
+                ChannelId: 15
+                GtmTomChannel: GTM_TOM_CHANNEL_NOT_USED
+        GtmAtom:
+          - name: GtmAtom_0
+            GtmAtomChannel:
+              - name: GtmAtomChannel_0
+                ModuleId: 0
+                ChannelId: 0
+                GtmAtomChannel: GTM_ATOM_CHANNEL_NOT_USED
+              - name: GtmAtomChannel_1
+                ModuleId: 0
+                ChannelId: 1
+                GtmAtomChannel: GTM_ATOM_CHANNEL_NOT_USED
+              - name: GtmAtomChannel_2
+                ModuleId: 0
+                ChannelId: 2
+                GtmAtomChannel: GTM_ATOM_CHANNEL_NOT_USED
+              - name: GtmAtomChannel_3
+                ModuleId: 0
+                ChannelId: 3
+                GtmAtomChannel: GTM_ATOM_CHANNEL_NOT_USED
+              - name: GtmAtomChannel_4
+                ModuleId: 0
+                ChannelId: 4
+                GtmAtomChannel: GTM_ATOM_CHANNEL_NOT_USED
+              - name: GtmAtomChannel_5
+                ModuleId: 0
+                ChannelId: 5
+                GtmAtomChannel: GTM_ATOM_CHANNEL_NOT_USED
+              - name: GtmAtomChannel_6
+                ModuleId: 0
+                ChannelId: 6
+                GtmAtomChannel: GTM_ATOM_CHANNEL_NOT_USED
+              - name: GtmAtomChannel_7
+                ModuleId: 0
+                ChannelId: 7
+                GtmAtomChannel: GTM_ATOM_CHANNEL_NOT_USED
+          - name: GtmAtom_1
+            GtmAtomChannel:
+              - name: GtmAtomChannel_0
+                ModuleId: 1
+                ChannelId: 0
+                GtmAtomChannel: GTM_ATOM_CHANNEL_NOT_USED
+              - name: GtmAtomChannel_1
+                ModuleId: 1
+                ChannelId: 1
+                GtmAtomChannel: GTM_ATOM_CHANNEL_NOT_USED
+              - name: GtmAtomChannel_2
+                ModuleId: 1
+                ChannelId: 2
+                GtmAtomChannel: GTM_ATOM_CHANNEL_NOT_USED
+              - name: GtmAtomChannel_3
+                ModuleId: 1
+                ChannelId: 3
+                GtmAtomChannel: GTM_ATOM_CHANNEL_NOT_USED
+              - name: GtmAtomChannel_4
+                ModuleId: 1
+                ChannelId: 4
+                GtmAtomChannel: GTM_ATOM_CHANNEL_NOT_USED
+              - name: GtmAtomChannel_5
+                ModuleId: 1
+                ChannelId: 5
+                GtmAtomChannel: GTM_ATOM_CHANNEL_NOT_USED
+              - name: GtmAtomChannel_6
+                ModuleId: 1
+                ChannelId: 6
+                GtmAtomChannel: GTM_ATOM_CHANNEL_NOT_USED
+              - name: GtmAtomChannel_7
+                ModuleId: 1
+                ChannelId: 7
+                GtmAtomChannel: GTM_ATOM_CHANNEL_NOT_USED
+          - name: GtmAtom_2
+            GtmAtomChannel:
+              - name: GtmAtomChannel_0
+                ModuleId: 2
+                ChannelId: 0
+                GtmAtomChannel: GTM_ATOM_CHANNEL_NOT_USED
+              - name: GtmAtomChannel_1
+                ModuleId: 2
+                ChannelId: 1
+                GtmAtomChannel: GTM_ATOM_CHANNEL_NOT_USED
+              - name: GtmAtomChannel_2
+                ModuleId: 2
+                ChannelId: 2
+                GtmAtomChannel: GTM_ATOM_CHANNEL_NOT_USED
+              - name: GtmAtomChannel_3
+                ModuleId: 2
+                ChannelId: 3
+                GtmAtomChannel: GTM_ATOM_CHANNEL_NOT_USED
+              - name: GtmAtomChannel_4
+                ModuleId: 2
+                ChannelId: 4
+                GtmAtomChannel: GTM_ATOM_CHANNEL_NOT_USED
+              - name: GtmAtomChannel_5
+                ModuleId: 2
+                ChannelId: 5
+                GtmAtomChannel: GTM_ATOM_CHANNEL_NOT_USED
+              - name: GtmAtomChannel_6
+                ModuleId: 2
+                ChannelId: 6
+                GtmAtomChannel: GTM_ATOM_CHANNEL_NOT_USED
+              - name: GtmAtomChannel_7
+                ModuleId: 2
+                ChannelId: 7
+                GtmAtomChannel: GTM_ATOM_CHANNEL_NOT_USED
+          - name: GtmAtom_3
+            GtmAtomChannel:
+              - name: GtmAtomChannel_0
+                ModuleId: 3
+                ChannelId: 0
+                GtmAtomChannel: GTM_ATOM_CHANNEL_NOT_USED
+              - name: GtmAtomChannel_1
+                ModuleId: 3
+                ChannelId: 1
+                GtmAtomChannel: GTM_ATOM_CHANNEL_NOT_USED
+              - name: GtmAtomChannel_2
+                ModuleId: 3
+                ChannelId: 2
+                GtmAtomChannel: GTM_ATOM_CHANNEL_NOT_USED
+              - name: GtmAtomChannel_3
+                ModuleId: 3
+                ChannelId: 3
+                GtmAtomChannel: GTM_ATOM_CHANNEL_NOT_USED
+              - name: GtmAtomChannel_4
+                ModuleId: 3
+                ChannelId: 4
+                GtmAtomChannel: GTM_ATOM_CHANNEL_NOT_USED
+              - name: GtmAtomChannel_5
+                ModuleId: 3
+                ChannelId: 5
+                GtmAtomChannel: GTM_ATOM_CHANNEL_NOT_USED
+              - name: GtmAtomChannel_6
+                ModuleId: 3
+                ChannelId: 6
+                GtmAtomChannel: GTM_ATOM_CHANNEL_NOT_USED
+              - name: GtmAtomChannel_7
+                ModuleId: 3
+                ChannelId: 7
+                GtmAtomChannel: GTM_ATOM_CHANNEL_NOT_USED
+
+McuGeneralConfiguration:
+  McuDevErrorDetect: true
+  McuSafetyErrorDetect: true
+  McuGetRamStateApi: false
+  McuClearColdResetStatusApi: false
+  McuInitClock: true
+  McuNoPll: false
+  McuPerformResetApi: true
+  McuVersionInfoApi: true
+
+McuModuleConfiguration:
+  McuClockSrcFailureNotification: DISABLED
+  McuNumberOfMcuModes: 1
+  McuRamSectors: 0
+  McuResetConfig:
+    McuSWResetConf: RCC_RSTTYPE_APP
+    McuESR0ResetConf: RCC_RSTTYPE_NONE
+    McuESR1ResetConf: RCC_RSTTYPE_NONE
+    McuSACResetConf: RCC_RSTTYPE_SYS
+    McuIWDGResetConf: RCC_RSTTYPE_NONE
+    McuCPU0REQResetConf: RCC_RSTTYPE_NONE
+    McuCPU1REQResetConf: RCC_RSTTYPE_NONE
+    McuResetTimeoutCnt: 400
+  McuClockSettingConfig:
+    - name: McuClockSettingConfig_0
+      McuClockSettingId: 0
+      McuCanClk_Configuration:
+        CANClockDiv: 9
+        CANClockSource: RCC_MODULECLOCKSOURCE_PERPLL
+        McuCAN_PEClkFrequency: 40000000.0
+      McuBaseTimerClk_Configuration:
+        BaseTimer0ClockSource: RCC_MODULECLOCKSOURCE_PERPLL
+        BaseTimer0ClockDiv: 199
+        BaseTimer0Frequency: 1000000.0
+        BaseTimer1ClockSource: RCC_MODULECLOCKSOURCE_PERPLL
+        BaseTimer1ClockDiv: 199
+        BaseTimer1Frequency: 1000000.0
+        BaseTimer2ClockSource: RCC_MODULECLOCKSOURCE_PERPLL
+        BaseTimer2ClockDiv: 199
+        BaseTimer2Frequency: 1000000.0
+        BaseTimer3ClockSource: RCC_MODULECLOCKSOURCE_PERPLL
+        BaseTimer3ClockDiv: 199
+        BaseTimer3Frequency: 1000000.0
+        BaseTimer4ClockSource: RCC_MODULECLOCKSOURCE_PERPLL
+        BaseTimer4ClockDiv: 19999
+        BaseTimer4Frequency: 10000.0
+        BaseTimer5ClockSource: RCC_MODULECLOCKSOURCE_PERPLL
+        BaseTimer5ClockDiv: 199
+        BaseTimer5Frequency: 1000000.0
+      Mcu_Dsadc_Rdc_Clk_Configuration:
+        ClockSource: RCC_MODULECLOCKSOURCE_PERPLL
+        DSADCClockDiv: 39
+        McuDSADC_ClkFrequency: 10000000.0
+        RDCClockDiv: 19
+        McuRdc_ClkFrequency: 20000000.0
+      McuClockReferencePoint:
+        - name: ADC_CLK
+          McuClockReferencePointFrequency: 200000000.0
+          McuClockReferenceSelect: SAR_ADC_CLK
+        - name: CAN_CLK
+          McuClockReferencePointFrequency: 40000000.0
+          McuClockReferenceSelect: CAN_CLK
+        - name: LIN_CLK
+          McuClockReferencePointFrequency: 200000000.0
+          McuClockReferenceSelect: ASI_CLK
+        - name: McuClockReferencePoint_0
+          McuClockReferencePointFrequency: 200000000.0
+          McuClockReferenceSelect: AXI_CLK
+        - name: SPI_CLK
+          McuClockReferencePointFrequency: 40000000.0
+          McuClockReferenceSelect: ESPI_CLK
+        - name: UART_CLK
+          McuClockReferencePointFrequency: 200000000.0
+          McuClockReferenceSelect: ASI_CLK
+        - name: WDT_CLK
+          McuClockReferencePointFrequency: 50000000.0
+          McuClockReferenceSelect: WDT_CLK
+        - name: msc
+          McuClockReferencePointFrequency: 20000000.0
+          McuClockReferenceSelect: MSC_CLK
+        - name: BASETIMER0_1M
+          McuClockReferenceSelect: BASE_TIMER0_CLK
+          McuClockReferencePointFrequency: 1000000.0
+        - name: BASETIMER1_1M
+          McuClockReferenceSelect: BASE_TIMER1_CLK
+          McuClockReferencePointFrequency: 1000000.0
+        - name: BASETIMER2_1M
+          McuClockReferenceSelect: BASE_TIMER2_CLK
+          McuClockReferencePointFrequency: 1000000.0
+        - name: BASETIMER3_1M
+          McuClockReferenceSelect: BASE_TIMER3_CLK
+          McuClockReferencePointFrequency: 1000000.0
+        - name: BASETIMER4_10K
+          McuClockReferenceSelect: BASE_TIMER4_CLK
+          McuClockReferencePointFrequency: 10000.0
+        - name: BASETIMER5_1M
+          McuClockReferenceSelect: BASE_TIMER5_CLK
+          McuClockReferencePointFrequency: 1000000.0
+        - name: DSADC_CLK
+          McuClockReferenceSelect: DSADC_CLK
+          McuClockReferencePointFrequency: 10000000.0
+      McuDMAClk_Configuration:
+        DMA0_CLKEN: true
+        DMA1_CLKEN: true
+        DMA2_CLKEN: true
+        DMA3_CLKEN: true
+      McuESPIClk_Configuration:
+        ESPIClockDiv: 4
+        ESPIClockSource: RCC_MODULECLOCKSOURCE_PERPLL
+        McuESPIClkFrequency: 40000000.0
+      McuGTMClk_Configuration:
+        GTMClockDiv: 0
+        GTMClockSource: RCC_MODULECLOCKSOURCE_PERPLL
+        McuGTMClkFrequency: 200000000.0
+      McuMSCClk_Configuration:
+        MSCClockSource: RCC_MODULECLOCKSOURCE_HSE
+      McuPerPllClk_Configuration:
+        McuPerPllFBDiv: 80
+        McuPerPllFRAC: 0
+        McuPerPllFrequency: 400000000.0
+        McuPerPllMode: RCC_PLLMODE_INTEGER
+        McuPerPllPostDiv1: 1
+        McuPerPllPostDiv2: 1
+        McuPerPllRefDiv: 2
+        McuPerPllSource: RCC_PLLCLOCKSOURCE_HSE
+      McuSarAdcClk_Configuration:
+        SarAdcClockSource: RCC_MODULECLOCKSOURCE_PERPLL
+      McuSysClkDiv_Configuration:
+        AhbDiv: 3
+        AxiDiv: 1
+        CpuClkDiv: 0
+        McuAHBClkFrequency: 100000000.0
+        McuAXIClkFrequency: 200000000.0
+        McuCpuClkFrequency: 400000000.0
+        McuSysClkFrequency: 400000000.0
+        McuSysClockSource: RCC_CPUCLOCKSOURCE_SYSPLL
+        SysClkDiv: 0
+      McuSysPllClk_Configuration:
+        McuHSEClkFrequency: 20000000.0
+        McuHSIClkFrequency: 100000000.0
+        McuSysPllFBDiv: 80
+        McuSysPllFRAC: 0
+        McuSysPllFrequency: 400000000.0
+        McuSysPllMode: RCC_PLLMODE_INTEGER
+        McuSysPllPostDiv1: 1
+        McuSysPllPostDiv2: 1
+        McuSysPllRefDiv: 2
+        McuSysPllSource: RCC_PLLCLOCKSOURCE_HSE
+      McuWDTClk_Configuration:
+        CpuWDTClockDiv: 3
+        CpuWDTClockSource: RCC_MODULECLOCKSOURCE_PERPLL
+        McuCPU_WDTClkFrequency: 50000000.0
+  McuModeSettingConf:
+    - name: McuModeSettingConf_0
+      McuMode: 0
+      McuStdbySettingConf:
+        McuStdbyWakeupSource:
+          ESR0: false
+          ESR0Edge: FALLING
+          ESR1: false
+          ESR1Edge: FALLING
+          PINA: false
+          PINAEdge: FALLING
+          PINB: false
+          PINBEdge: FALLING
+          PORST: false
+          PORSTEdge: FALLING
+          VEXT: false
+          VEXTEdge: FALLING
+          P33_00: false
+          P33_00Edge: FALLING
+          P33_01: false
+          P33_01Edge: FALLING
+          P33_02: false
+          P33_02Edge: FALLING
+          P33_03: false
+          P33_03Edge: FALLING
+          P33_04: false
+          P33_04Edge: FALLING
+          P33_05: false
+          P33_05Edge: FALLING
+          P33_06: false
+          P33_06Edge: FALLING
+          P33_07: false
+          P33_07Edge: FALLING
+          P33_08: false
+          P33_08Edge: FALLING
+          P33_09: false
+          P33_09Edge: FALLING
+          P33_10: false
+          P33_10Edge: FALLING
+          P33_11: false
+          P33_11Edge: FALLING
+          P33_13: false
+          P33_13Edge: FALLING
+          P33_14: false
+          P33_14Edge: FALLING
+          P33_15: false
+          P33_15Edge: FALLING
+          P34_01: false
+          P34_01Edge: FALLING
+          P34_02: false
+          P34_02Edge: FALLING
+          P34_03: false
+          P34_03Edge: FALLING
+          P34_04: false
+          P34_04Edge: FALLING
+          P34_05: false
+          P34_05Edge: FALLING
+  McuRamSectorSettingConf:
+    - name: ATCM
+      McuRamDefaultValue: 170
+      McuRamSectionBaseAddress: 4096
+      McuRamSectionSize: 64
+      McuRamSectionWriteSize: 8
+    - name: CTCM
+      McuRamDefaultValue: 85
+      McuRamSectionBaseAddress: 2097920
+      McuRamSectionSize: 512
+      McuRamSectionWriteSize: 8
+    - name: GMU
+      McuRamDefaultValue: 124
+      McuRamSectionBaseAddress: 2181046272
+      McuRamSectionSize: 8192
+      McuRamSectionWriteSize: 8
+
+McuPublishedInformation:
+  McuResetReasonConf:
+    - name: MCU_POWER_ON_RESET
+      McuResetReason: 23
+    - name: MCU_RESET_UNDEFINED
+      McuResetReason: 25
+    - name: MCU_RSTREASON_CPU0WARMRST
+      McuResetReason: 7
+    - name: MCU_RSTREASON_CPU1WARMRST
+      McuResetReason: 8
+    - name: MCU_RSTREASON_ESR0
+      McuResetReason: 0
+    - name: MCU_RSTREASON_ESR1
+      McuResetReason: 1
+    - name: MCU_RSTREASON_HSMAPP
+      McuResetReason: 18
+    - name: MCU_RSTREASON_HSMSYS
+      McuResetReason: 19
+    - name: MCU_RSTREASON_IST
+      McuResetReason: 17
+    - name: MCU_RSTREASON_MUTITYPE
+      McuResetReason: 24
+    - name: MCU_RSTREASON_PORSTPIN
+      McuResetReason: 16
+    - name: MCU_RSTREASON_SAC
+      McuResetReason: 2
+    - name: MCU_SW_RESET
+      McuResetReason: 3
+    - name: MCU_WATCHDOG_RESET
+      McuResetReason: 4

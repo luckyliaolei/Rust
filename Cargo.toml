@@ -1,0 +1,6 @@
+[workspace]
+members = [
+    "fls-driver",
+    "fls-macros",
+]
+resolver = "2"

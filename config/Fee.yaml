@@ -1,0 +1,52 @@
+IMPLEMENTATION_CONFIG_VARIANT: VariantPreCompile
+
+FeeDemEventParameterRefs: {}
+
+FeeBlockConfiguration:
+  - name: FeeBlockConfiguration_0
+    FeeBlockNumber: 8
+    FeeBlockSize: 32
+    FeeImmediateData: false
+    FeeNumberOfWriteCycles: 0
+    FeeDeviceIndex: ASPath:/Fls/Fls/FlsGeneral
+  - name: FeeBlockConfiguration_1
+    FeeBlockNumber: 9
+    FeeBlockSize: 64
+    FeeImmediateData: true
+    FeeNumberOfWriteCycles: 100
+    FeeDeviceIndex: ASPath:/Fls/Fls/FlsGeneral
+
+FeeGeneral:
+  FeeDevErrorDetect: true
+  FeeSoftwareVerify: true
+  FeeMainFunctionPeriod: 0.01
+  FeeNvmJobEndNotification: NvM_JobEndNotification
+  FeeNvmJobErrorNotification: NvM_JobErrorNotification
+  FeeUnavailableFailureNotification: NvM_UnavailableFailureNotification
+  FeeDiscoverNonErasableAreasNotification: NvM_DiscoverNonErasableAreasNotification
+  FeeNotFoundManagementInfoNotification: NvM_NotFoundManagementInfoNotification
+  FeePollingMode: false
+  FeeSetModeSupported: true
+  FeeVersionInfoApi: true
+  FeeNotFoundManagementInfo: false
+  FeeGcRestart: FEE_GC_RESTART_WRITE
+  FeeThresholdValue: 200
+  FeeMaxBlockCount: 1
+  FeeMaxAllowedBadSector: 10
+  FeeMaxWriteBytesPerCycle: FEE_MAX_BYTES_128_PERCYCLE
+  FeeVirtualPageSize: 16
+  FeeFlsSectorSelectionRef: ASPath:/Fls/Fls/FlsConfigSet/FlsSectorList/FlsSector_0
+
+FeePublishedInformation:
+  FeeBlockOverhead: 24
+  FeePageOverhead: 1
+
+CommonPublishedInformation:
+  ArReleaseMajorVersion: 4
+  ArReleaseMinorVersion: 4
+  ArReleaseRevisionVersion: 0
+  ModuleId: 21
+  SwMajorVersion: 1
+  SwMinorVersion: 2
+  SwPatchVersion: 0
+  VendorId: 175

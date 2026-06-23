@@ -1,0 +1,55 @@
+IMPLEMENTATION_CONFIG_VARIANT: VariantPreCompile
+
+DioConfig:
+  DioPort:
+    - name: DioPort_14
+      DioPortId: 14
+      DioChannel:
+        - name: DIO_TEST_OUT1
+          DioChannelId: 3
+        - name: DIO_TEST_OUT2
+          DioChannelId: 4
+        - name: DIO_TEST_OUT3
+          DioChannelId: 5
+        - name: DIO_TEST_IN1
+          DioChannelId: 6
+        - name: DIO_TEST_IN2
+          DioChannelId: 7
+        - name: DIO_TEST_IN3
+          DioChannelId: 8
+        - name: ESPI2_SLSO
+          DioChannelId: 9
+      DioChannelGroup:
+        - name: DioChannelGroup_0
+          DioChannelGroupIdentification: DIO_GROUP_TEST_OUT
+          DioPortMask: 48
+          DioPortOffset: 0
+        - name: DioChannelGroup_1
+          DioChannelGroupIdentification: DIO_GROUP_TEST_IN
+          DioPortMask: 56
+          DioPortOffset: 0
+    - name: DioPort_0
+      DioPortId: 0
+      DioChannel:
+        - name: OCU_TEST
+          DioChannelId: 2
+        - name: GPT_TEST
+          DioChannelId: 10
+    - name: DioPort_1
+      DioPortId: 1
+
+DioGeneral:
+  DioDevErrorDetect: true
+  DioFlipChannelApi: true
+  DioMaskedWritePortApi: false
+  DioVersionInfoApi: true
+
+CommonPublishedInformation:
+  ArReleaseMajorVersion: 4
+  ArReleaseMinorVersion: 4
+  ArReleaseRevisionVersion: 0
+  ModuleId: 120
+  SwMajorVersion: 1
+  SwMinorVersion: 2
+  SwPatchVersion: 0
+  VendorId: 175

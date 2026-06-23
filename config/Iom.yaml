@@ -1,0 +1,70 @@
+IMPLEMENTATION_CONFIG_VARIANT: VariantPostBuild
+
+IomGeneralConfiguration:
+  IomVersionInfoApi: true
+  IomPpuPrecalerApi: false
+  IomPpuFilterApi: true
+  IomGetPpuGlitchApi: true
+  IomDevErrorDetect: true
+  IomSafetyErrorDetect: true
+  IomGtmExor: false
+
+IomModuleConfiguration:
+  IomPPUConfiguration:
+    - name: IomPPUConfiguration_2
+      IomPPUUnitNo: 2
+      IomPPUFilterTime: 1
+      IomPPUPrescalerCompareVal: 0
+      IomPPUFilterMode: BOTHEDGES_DD
+      IomPPUMonInputSel: CHANNEL0_IOM_MONINPUT_GTMTOUT24
+      IomPPUReferInputSel: CHANNEL0_IOM_REFINPUT_GTMTOUT2
+    - name: IomPPUConfiguration_3
+      IomPPUUnitNo: 3
+      IomPPUFilterTime: 1
+      IomPPUPrescalerCompareVal: 0
+      IomPPUFilterMode: BOTHEDGES_DD
+      IomPPUMonInputSel: CHANNEL0_IOM_MONINPUT_GTMTOUT25
+      IomPPUReferInputSel: CHANNEL0_IOM_REFINPUT_GTMTOUT3
+  IomLPUConfiguration:
+    - name: IomLPUConfiguration_0
+      IomLPUUnitNo: 0
+      IomLPUEventWinTime: 0
+      IomLPUInvReferSignal: false
+      IomLPUInvMonSignal: false
+      IomLPUInvEventWin: true
+      IomLPUEventSrcSelect: IOM_LPUEVENTSOURCE_MON
+      IomLPURunMode: IOM_LPUEVENTWINDOWRUNCONTROL_FREERUNNING
+      IomLPUEventWinSelect: IOM_LPUEVENTWINDOWCONTROLSOURCE_MON
+      IomLPUEveActiveEdgeSelect: IOM_LPUEVENTTRIGGER_FALLINGEDGE
+      IomLPUEveWinActiveEdgeSelect: IOM_LPUEVENTWINDOWCLEAREVENT_RISINGEDGE
+      IomLPUMonInputSel: CH2
+      IomLPURefInputSel: CH3
+      IomLPUchannelInputEMUSel: IOM_EVENTCOUNTERCHANNEL_NOCOUNTER
+  IomGtmConfiguration:
+    IomGtmInput0: IOM_DISABLE_GTM_INPUT
+    IomGtmInput1: IOM_DISABLE_GTM_INPUT
+    IomGtmInput2: IOM_DISABLE_GTM_INPUT
+    IomGtmInput3: IOM_DISABLE_GTM_INPUT
+    IomGtmInput4: IOM_DISABLE_GTM_INPUT
+    IomGtmInput5: IOM_DISABLE_GTM_INPUT
+    IomGtmInput6: IOM_DISABLE_GTM_INPUT
+    IomGtmInput7: IOM_DISABLE_GTM_INPUT
+  IomEMUConfiguration:
+    IomEventCombModCount:
+      IomEMUThreshold0: IOM_EVENTCOUNTERTHRESHOLD_10
+      IomEMUThreshold1: IOM_EVENTCOUNTERTHRESHOLD_DISABLE
+      IomEMUThreshold2: IOM_EVENTCOUNTERTHRESHOLD_DISABLE
+      IomEMUThreshold3: IOM_EVENTCOUNTERTHRESHOLD_DISABLE
+      BlockEventOutputRunTime: true
+  IomClkConfiguration:
+    IomClkConfiguration: 1
+
+CommonPublishedInformation:
+  ArReleaseMajorVersion: 4
+  ArReleaseMinorVersion: 4
+  ArReleaseRevisionVersion: 0
+  ModuleId: 255
+  SwMajorVersion: 1
+  SwMinorVersion: 2
+  SwPatchVersion: 0
+  VendorId: 175

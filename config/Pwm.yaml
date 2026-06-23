@@ -1,0 +1,187 @@
+IMPLEMENTATION_CONFIG_VARIANT: VariantPostBuild
+
+PwmChannelConfigSet:
+  PwmChannel:
+    - name: PwmChannel_0
+      PwmChannelId: 0
+      PwmDutycycleDefault: 1000
+      PwmIdleState: PWM_HIGH
+      PwmPeriodDefault: 0.002
+      PwmPolarity: PWM_LOW
+      PwmChannelSelection: ASPath:/Mcu/Mcu/GtmConfiguration_0/GtmResourceAllocationConf_0/GtmAtom_0/GtmAtomChannel_0
+      PwmClockSrc: CMU_FXCLK0
+      PwmMcuClockReferencePoint: ASPath:/Mcu/Mcu/GtmConfiguration_0/Cmu_0/cmu_clk1
+      PwmShiftValue: 1
+      PwmCoherentUpdate: false
+      PwmChannelClass: PWM_FIXED_PERIOD
+      PwmNotification: Pwm_Notification_0
+    - name: PwmChannel_1
+      PwmChannelId: 1
+      PwmDutycycleDefault: 1000
+      PwmIdleState: PWM_HIGH
+      PwmPeriodDefault: 0.002
+      PwmPolarity: PWM_LOW
+      PwmChannelSelection: ASPath:/Mcu/Mcu/GtmConfiguration_0/GtmResourceAllocationConf_0/GtmAtom_0/GtmAtomChannel_1
+      PwmClockSrc: CMU_FXCLK0
+      PwmMcuClockReferencePoint: ASPath:/Mcu/Mcu/GtmConfiguration_0/Cmu_0/cmu_clk1
+      PwmShiftValue: 1
+      PwmCoherentUpdate: false
+      PwmChannelClass: PWM_VARIABLE_PERIOD
+      PwmNotification: Pwm_Notification_1
+    - name: PwmChannel_2
+      PwmChannelId: 2
+      PwmDutycycleDefault: 1000
+      PwmIdleState: PWM_HIGH
+      PwmPeriodDefault: 0.0
+      PwmPolarity: PWM_LOW
+      PwmChannelSelection: ASPath:/Mcu/Mcu/GtmConfiguration_0/GtmResourceAllocationConf_0/GtmAtom_0/GtmAtomChannel_2
+      PwmClockSrc: CMU_FXCLK0
+      PwmMcuClockReferencePoint: ASPath:/Mcu/Mcu/GtmConfiguration_0/Cmu_0/cmu_clk1
+      PwmShiftValue: 200
+      PwmReferenceChannel: ASPath:/Pwm/Pwm/PwmChannelConfigSet/PwmChannel_0
+      PwmCoherentUpdate: false
+      PwmChannelClass: PWM_FIXED_PERIOD_SHIFTED
+    - name: PwmChannel_3
+      PwmChannelId: 3
+      PwmDutycycleDefault: 1000
+      PwmIdleState: PWM_HIGH
+      PwmPeriodDefault: 0.0
+      PwmPolarity: PWM_LOW
+      PwmChannelSelection: ASPath:/Mcu/Mcu/GtmConfiguration_0/GtmResourceAllocationConf_0/GtmAtom_0/GtmAtomChannel_3
+      PwmClockSrc: CMU_FXCLK0
+      PwmMcuClockReferencePoint: ASPath:/Mcu/Mcu/GtmConfiguration_0/Cmu_0/cmu_clk1
+      PwmShiftValue: 1
+      PwmReferenceChannel: ASPath:/Pwm/Pwm/PwmChannelConfigSet/PwmChannel_0
+      PwmCoherentUpdate: false
+      PwmChannelClass: PWM_FIXED_PERIOD_CENTER_ALIGNED
+    - name: PwmChannel_4
+      PwmChannelId: 4
+      PwmDutycycleDefault: 1000
+      PwmIdleState: PWM_HIGH
+      PwmPeriodDefault: 0.002
+      PwmPolarity: PWM_LOW
+      PwmChannelSelection: ASPath:/Mcu/Mcu/GtmConfiguration_0/GtmResourceAllocationConf_0/GtmAtom_0/GtmAtomChannel_4
+      PwmClockSrc: CMU_FXCLK0
+      PwmMcuClockReferencePoint: ASPath:/Mcu/Mcu/GtmConfiguration_0/Cmu_0/cmu_clk1
+      PwmShiftValue: 1
+      PwmCoherentUpdate: false
+      PwmChannelClass: PWM_FIXED_PERIOD
+      PwmNotification: Pwm_Notification_4
+    - name: PwmChannel_5
+      PwmChannelId: 5
+      PwmDutycycleDefault: 1000
+      PwmIdleState: PWM_HIGH
+      PwmPeriodDefault: 0.002
+      PwmPolarity: PWM_LOW
+      PwmChannelSelection: ASPath:/Mcu/Mcu/GtmConfiguration_0/GtmResourceAllocationConf_0/GtmAtom_0/GtmAtomChannel_5
+      PwmClockSrc: CMU_FXCLK0
+      PwmMcuClockReferencePoint: ASPath:/Mcu/Mcu/GtmConfiguration_0/Cmu_0/cmu_clk1
+      PwmShiftValue: 1
+      PwmCoherentUpdate: false
+      PwmChannelClass: PWM_VARIABLE_PERIOD
+      PwmNotification: Pwm_Notification_5
+    - name: PwmChannel_6
+      PwmChannelId: 6
+      PwmDutycycleDefault: 1000
+      PwmIdleState: PWM_HIGH
+      PwmPeriodDefault: 0.0
+      PwmPolarity: PWM_LOW
+      PwmChannelSelection: ASPath:/Mcu/Mcu/GtmConfiguration_0/GtmResourceAllocationConf_0/GtmAtom_0/GtmAtomChannel_6
+      PwmClockSrc: CMU_FXCLK0
+      PwmMcuClockReferencePoint: ASPath:/Mcu/Mcu/GtmConfiguration_0/Cmu_0/cmu_clk1
+      PwmShiftValue: 200
+      PwmReferenceChannel: ASPath:/Pwm/Pwm/PwmChannelConfigSet/PwmChannel_4
+      PwmCoherentUpdate: false
+      PwmChannelClass: PWM_FIXED_PERIOD_SHIFTED
+    - name: PwmChannel_7
+      PwmChannelId: 7
+      PwmDutycycleDefault: 1000
+      PwmIdleState: PWM_HIGH
+      PwmPeriodDefault: 0.0
+      PwmPolarity: PWM_LOW
+      PwmChannelSelection: ASPath:/Mcu/Mcu/GtmConfiguration_0/GtmResourceAllocationConf_0/GtmAtom_0/GtmAtomChannel_7
+      PwmClockSrc: CMU_FXCLK0
+      PwmMcuClockReferencePoint: ASPath:/Mcu/Mcu/GtmConfiguration_0/Cmu_0/cmu_clk1
+      PwmShiftValue: 1
+      PwmReferenceChannel: ASPath:/Pwm/Pwm/PwmChannelConfigSet/PwmChannel_4
+      PwmCoherentUpdate: false
+      PwmChannelClass: PWM_FIXED_PERIOD_CENTER_ALIGNED
+    - name: ICU_DEMO
+      PwmChannelId: 8
+      PwmDutycycleDefault: 600
+      PwmIdleState: PWM_HIGH
+      PwmPeriodDefault: 0.001
+      PwmPolarity: PWM_LOW
+      PwmChannelSelection: ASPath:/Mcu/Mcu/GtmConfiguration_0/GtmResourceAllocationConf_0/GtmTom_1/GtmTomChannel_1
+      PwmClockSrc: CMU_FXCLK0
+      PwmMcuClockReferencePoint: ASPath:/Mcu/Mcu/GtmConfiguration_0/Cmu_0/FixClock
+      PwmShiftValue: 1
+      PwmCoherentUpdate: false
+      PwmChannelClass: PWM_VARIABLE_PERIOD
+    - name: PwmChannel_8
+      PwmChannelId: 9
+      PwmDutycycleDefault: 0
+      PwmIdleState: PWM_HIGH
+      PwmPeriodDefault: 0.0
+      PwmPolarity: PWM_HIGH
+      PwmChannelSelection: ASPath:/Mcu/Mcu/GtmConfiguration_0/GtmResourceAllocationConf_0/GtmTom_1/GtmTomChannel_6
+      PwmClockSrc: CMU_FXCLK0
+      PwmMcuClockReferencePoint: ASPath:/Mcu/Mcu/GtmConfiguration_0/Cmu_0/FixClock
+      PwmShiftValue: 1
+      PwmCoherentUpdate: false
+      PwmChannelClass: PWM_VARIABLE_PERIOD
+    - name: PwmChannel_9
+      PwmChannelId: 10
+      PwmDutycycleDefault: 0
+      PwmIdleState: PWM_HIGH
+      PwmPeriodDefault: 0.0
+      PwmPolarity: PWM_HIGH
+      PwmChannelSelection: ASPath:/Mcu/Mcu/GtmConfiguration_0/GtmResourceAllocationConf_0/GtmTom_1/GtmTomChannel_7
+      PwmClockSrc: CMU_FXCLK0
+      PwmMcuClockReferencePoint: ASPath:/Mcu/Mcu/GtmConfiguration_0/Cmu_0/FixClock
+      PwmShiftValue: 1
+      PwmCoherentUpdate: false
+      PwmChannelClass: PWM_VARIABLE_PERIOD
+    - name: PwmToDsadc
+      PwmChannelClass: PWM_VARIABLE_PERIOD
+      PwmChannelId: 11
+      PwmDutycycleDefault: 500
+      PwmIdleState: PWM_HIGH
+      PwmPeriodDefault: 0.001
+      PwmPolarity: PWM_LOW
+      PwmChannelSelection: ASPath:/Mcu/Mcu/GtmConfiguration_0/GtmResourceAllocationConf_0/GtmAtom_1/GtmAtomChannel_6
+      PwmClockSrc: CMU_FXCLK0
+      PwmMcuClockReferencePoint: ASPath:/Mcu/Mcu/GtmConfiguration_0/Cmu_0/cmu_clk1
+      PwmShiftValue: 1
+      PwmCoherentUpdate: false
+
+PwmConfigurationOfOptApiServices:
+  PwmDeInitApi: true
+  PwmGetOutputState: true
+  PwmSetDutyCycle: true
+  PwmSetOutputToIdle: true
+  PwmSetPeriodAndDuty: true
+  PwmVersionInfoApi: true
+
+PwmGeneral:
+  PwmDevErrorDetect: true
+  PwmSafetyErrorDetect: true
+  PwmDutycycleUpdatedEndperiod: true
+  PwmIndex: 0
+  PwmNotificationSupported: true
+  PwmChannelCoherentSelection: false
+  PwmHandleShiftByOffset: false
+  PwmEnable0Or100DutyHandle: true
+  PwmDutyShiftInTicks: true
+  PwmPeriodUpdatedEndperiod: true
+  PwmRefChannelOutputAhead: false
+
+CommonPublishedInformation:
+  ArReleaseMajorVersion: 4
+  ArReleaseMinorVersion: 4
+  ArReleaseRevisionVersion: 0
+  ModuleId: 121
+  SwMajorVersion: 1
+  SwMinorVersion: 2
+  SwPatchVersion: 0
+  VendorId: 175

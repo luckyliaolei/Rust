@@ -1,0 +1,53 @@
+IMPLEMENTATION_CONFIG_VARIANT: VariantPostBuild
+
+WdgGeneral:
+  WdgDevErrorDetect: true
+  WdgSafetyErrorDetect: true
+  WdgDisableAllowed: true
+  WdgVersionInfoApi: true
+  WdgOverflowAction: WDG_OVERFLOW_ACTION_RESET
+  WdgIndex: 0
+  WdgInitialTimeout: 2.0
+  WdgMaxTimeout: 10.0
+  WdgClockReference: ASPath:/Mcu/Mcu/McuModuleConfiguration/McuClockSettingConfig_0/WDT_CLK
+  WdgRunArea: ROM
+  WdgTriggerLocation: NULL_PTR
+
+WdgSettingsConfig:
+  - name: WdgSettingsConfig_0
+    WdgDeviceID: 0
+    WdgDeviceDisableAllowed: true
+    WdgDeviceMaxTimeout: 10.0
+    WdgDeviceInitialTimeout: 10.0
+    WdgProcessTimeBeforeReset: 0.01
+    WdgDefaultMode: WDGIF_SLOW_MODE
+    WdgSettingsFast:
+      WdgRefreshTime: 0.01
+    WdgSettingsSlow:
+      WdgRefreshTime: 0.02
+  - name: WdgSettingsConfig_1
+    WdgDeviceID: 1
+    WdgDeviceDisableAllowed: false
+    WdgDeviceMaxTimeout: 10.0
+    WdgDeviceInitialTimeout: 10.0
+    WdgProcessTimeBeforeReset: 0.01
+    WdgDefaultMode: WDGIF_FAST_MODE
+    WdgSettingsFast:
+      WdgRefreshTime: 0.01
+    WdgSettingsSlow:
+      WdgRefreshTime: 0.02
+
+WdgPublishedInformation:
+  WdgTriggerMode: WDG_TOGGLE
+
+CommonPublishedInformation:
+  ArReleaseMajorVersion: 4
+  ArReleaseMinorVersion: 4
+  ArReleaseRevisionVersion: 0
+  ModuleId: 102
+  SwMajorVersion: 1
+  SwMinorVersion: 2
+  SwPatchVersion: 0
+  VendorId: 175
+
+WdgDemEventParameterRefs: {}

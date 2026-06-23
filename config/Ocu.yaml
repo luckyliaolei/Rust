@@ -1,0 +1,95 @@
+IMPLEMENTATION_CONFIG_VARIANT: VariantPostBuild
+
+OcuCountdirection:
+  - OCU_UPCOUNTING
+
+OcuConfigSet:
+  OcuChannel:
+    - name: OcuChannel_0
+      OcuAssignedHardwareChannel: 0
+      OcuChannelId: 0
+      OcuChannelTickDuration: 1
+      OcuDefaultThreshold: 1000
+      OcuMaxCounterValue: 16777215
+      OcuNotification:
+        - Ocu_Notification_Channel0
+      OcuOuptutPinUsed: true
+      OcuOutputPinDefaultState:
+        - OCU_LOW
+      GtmTimerOutputModuleConfiguration:
+        - name: GtmTimerOutputModuleConfiguration_0
+          GtmTimerUsed: ASPath:/Mcu/Mcu/GtmConfiguration_0/GtmResourceAllocationConf_0/GtmAtom_1/GtmAtomChannel_0
+          GtmTimerClockSelect: GTM_TBU_TS0
+    - name: OcuChannel_1
+      OcuAssignedHardwareChannel: 0
+      OcuChannelId: 1
+      OcuChannelTickDuration: 1
+      OcuDefaultThreshold: 1000
+      OcuHardwareTriggeredAdc:
+        - 0
+      OcuMaxCounterValue: 16777215
+      OcuNotification:
+        - Ocu_Notification_Channel1
+      OcuOuptutPinUsed: false
+      OcuOutputPinDefaultState:
+        - OCU_LOW
+      GtmTimerOutputModuleConfiguration:
+        - name: GtmTimerOutputModuleConfiguration_0
+          GtmTimerUsed: ASPath:/Mcu/Mcu/GtmConfiguration_0/GtmResourceAllocationConf_0/GtmAtom_1/GtmAtomChannel_4
+          GtmTimerClockSelect: GTM_TBU_TS0
+    - name: OcuChannel_2
+      OcuAssignedHardwareChannel: 0
+      OcuChannelId: 2
+      OcuChannelTickDuration: 1
+      OcuDefaultThreshold: 1000
+      OcuMaxCounterValue: 16777215
+      OcuNotification:
+        - Ocu_Notification_Channel2
+      OcuOuptutPinUsed: true
+      OcuOutputPinDefaultState:
+        - OCU_LOW
+      GtmTimerOutputModuleConfiguration:
+        - name: GtmTimerOutputModuleConfiguration_0
+          GtmTimerUsed: ASPath:/Mcu/Mcu/GtmConfiguration_0/GtmResourceAllocationConf_0/GtmAtom_1/GtmAtomChannel_2
+          GtmTimerClockSelect: GTM_TBU_TS0
+    - name: OcuChannel_3
+      OcuAssignedHardwareChannel: 0
+      OcuChannelId: 3
+      OcuChannelTickDuration: 1
+      OcuDefaultThreshold: 1000
+      OcuHardwareTriggeredAdc:
+        - 0
+      OcuMaxCounterValue: 16777215
+      OcuNotification:
+        - Ocu_Notification_Channel3
+      OcuOuptutPinUsed: false
+      OcuOutputPinDefaultState:
+        - OCU_LOW
+      GtmTimerOutputModuleConfiguration:
+        - name: GtmTimerOutputModuleConfiguration_0
+          GtmTimerUsed: ASPath:/Mcu/Mcu/GtmConfiguration_0/GtmResourceAllocationConf_0/GtmAtom_1/GtmAtomChannel_3
+          GtmTimerClockSelect: GTM_TBU_TS1
+
+OcuConfigurationOfOptionalApis:
+  OcuDeInitApi: true
+  OcuGetCounterApi: true
+  OcuNotificationSupported: true
+  OcuSetAbsoluteThresholdApi: true
+  OcuSetPinActionApi: true
+  OcuSetPinStateApi: true
+  OcuSetRelativeThresholdApi: true
+  OcuVersionInfoApi: true
+
+OcuGeneral:
+  OcuDevErrorDetect: true
+  OcuSafetyErrorDetect: true
+
+CommonPublishedInformation:
+  ArReleaseMajorVersion: 4
+  ArReleaseMinorVersion: 4
+  ArReleaseRevisionVersion: 0
+  ModuleId: 125
+  SwMajorVersion: 1
+  SwMinorVersion: 2
+  SwPatchVersion: 0
+  VendorId: 175

@@ -1,0 +1,257 @@
+IMPLEMENTATION_CONFIG_VARIANT: VariantPostBuild
+
+SpiDemEventParameterRefs: {}
+
+SpiGeneral:
+  SpiChannelBuffersAllowed: 2
+  SpiLevelDelivered: 2
+  SpiMainFunctionPeriod: 0.01
+  SpiTransmitTimeout: 1000
+  SpiDevErrorDetect: true
+  SpiSafetyErrorDetect: true
+  SpiCancelApi: true
+  SpiHwStatusApi: true
+  SpiVersionInfoApi: true
+  SpiInterruptibleSeqAllowed: true
+  SpiSupportConcurrentSyncTransmit: true
+
+SpiDriver:
+  SpiMaxChannel: 6
+  SpiMaxJob: 2
+  SpiMaxSequence: 2
+  SpiChannel:
+    - name: SpiChannel_0
+      SpiChannelId: 0
+      SpiChannelType: EB
+      SpiDataWidth: 8
+      SpiEbMaxLength: 5
+      SpiIbNBuffers: 5
+      SpiTransferStart: MSB
+    - name: SpiChannel_1
+      SpiChannelId: 1
+      SpiChannelType: EB
+      SpiDataWidth: 16
+      SpiEbMaxLength: 5
+      SpiIbNBuffers: 5
+      SpiTransferStart: MSB
+    - name: SpiChannel_2
+      SpiChannelId: 2
+      SpiChannelType: EB
+      SpiDataWidth: 32
+      SpiEbMaxLength: 5
+      SpiIbNBuffers: 5
+      SpiTransferStart: MSB
+    - name: SpiChannel_3
+      SpiChannelId: 3
+      SpiChannelType: IB
+      SpiDataWidth: 8
+      SpiEbMaxLength: 5
+      SpiIbNBuffers: 5
+      SpiTransferStart: MSB
+    - name: SpiChannel_4
+      SpiChannelId: 4
+      SpiChannelType: IB
+      SpiDataWidth: 16
+      SpiEbMaxLength: 5
+      SpiIbNBuffers: 5
+      SpiTransferStart: MSB
+    - name: SpiChannel_5
+      SpiChannelId: 5
+      SpiChannelType: IB
+      SpiDataWidth: 32
+      SpiEbMaxLength: 5
+      SpiIbNBuffers: 5
+      SpiTransferStart: MSB
+  SpiExternalDevice:
+    - name: SpiExternalDevice_0
+      SpiExternalDeviceId: 0
+      SpiHwUnitRef: ASPath:/Spi/Spi/SpiDriver/SPI0
+      SpiHwUnit: Spi_0
+      SpiCsIdentifier: SLSO_1
+      SpiBaudrate: 8000000.0
+      SpiAutoCalcBaudrateParams: false
+      SpiAutoCalcDelayParams: false
+      SpiTimeClk2Cs: 4.0e-08
+      SpiIdleTime: 4.0e-08
+      SpiTrailingTime: 4.0e-08
+      SpiEnableCs: false
+      SpiModuleClock: ASPath:/Mcu/Mcu/McuModuleConfiguration/McuClockSettingConfig_0/SPI_CLK
+      SpiCsPolarity: HIGH
+      SpiDataShiftEdge: TRAILING
+      SpiShiftClockIdleLevel: LOW
+      SpiParitySupport: Unused
+      SpiBaudrateParams:
+        - name: SpiBaudrateParams_0
+          SpiBaudParamA: 1
+          SpiBaudParamB: 1
+          SpiBaudParamC: 1
+          SpiBaudParamQ: 1
+      SpiDelayParams:
+        - name: SpiDelayParams_0
+          SpiParamTrail: 1
+          SpiParamTrailUnit: 1
+          SpiParamLead: 1
+          SpiParamLeadUnit: 1
+          SpiParamIdle: 1
+          SpiParamIdleUnit: 1
+    - name: SpiExternalDevice_1
+      SpiExternalDeviceId: 1
+      SpiHwUnitRef: ASPath:/Spi/Spi/SpiDriver/SPI2
+      SpiHwUnit: Spi_0
+      SpiCsIdentifier: SLSO_6
+      SpiBaudrate: 8000000.0
+      SpiAutoCalcBaudrateParams: false
+      SpiAutoCalcDelayParams: false
+      SpiTimeClk2Cs: 4.0e-08
+      SpiIdleTime: 4.0e-08
+      SpiTrailingTime: 4.0e-08
+      SpiEnableCs: true
+      SpiCsSelection: CS_VIA_GPIO
+      SpiCustomCsPinRef: ASPath:/Dio/Dio/DioConfig/DioPort_14/ESPI2_SLSO
+      SpiModuleClock: ASPath:/Mcu/Mcu/McuModuleConfiguration/McuClockSettingConfig_0/SPI_CLK
+      SpiCsPolarity: HIGH
+      SpiDataShiftEdge: LEADING
+      SpiShiftClockIdleLevel: HIGH
+      SpiParitySupport: Unused
+      SpiBaudrateParams:
+        - name: SpiBaudrateParams_0
+          SpiBaudParamA: 1
+          SpiBaudParamB: 1
+          SpiBaudParamC: 1
+          SpiBaudParamQ: 10
+      SpiDelayParams:
+        - name: SpiDelayParams_0
+          SpiParamTrail: 1
+          SpiParamTrailUnit: 1
+          SpiParamLead: 1
+          SpiParamLeadUnit: 1
+          SpiParamIdle: 1
+          SpiParamIdleUnit: 1
+    - name: SpiExternalDevice_2
+      SpiExternalDeviceId: 2
+      SpiHwUnitRef: ASPath:/Spi/Spi/SpiDriver/SPI4
+      SpiCsIdentifier: SLSO_3
+      SpiBaudrate: 8000000.0
+      SpiAutoCalcBaudrateParams: false
+      SpiAutoCalcDelayParams: false
+      SpiTimeClk2Cs: 4.0e-08
+      SpiIdleTime: 4.0e-08
+      SpiTrailingTime: 4.0e-08
+      SpiEnableCs: false
+      SpiModuleClock: ASPath:/Mcu/Mcu/McuModuleConfiguration/McuClockSettingConfig_0/SPI_CLK
+      SpiCsPolarity: LOW
+      SpiDataShiftEdge: TRAILING
+      SpiShiftClockIdleLevel: LOW
+      SpiParitySupport: Unused
+      SpiHwUnit: Spi_0
+      SpiBaudrateParams:
+        - name: SpiBaudrateParams_0
+          SpiBaudParamA: 1
+          SpiBaudParamB: 1
+          SpiBaudParamC: 1
+          SpiBaudParamQ: 1
+      SpiDelayParams:
+        - name: SpiDelayParams_0
+          SpiParamTrail: 1
+          SpiParamTrailUnit: 1
+          SpiParamLead: 1
+          SpiParamLeadUnit: 1
+          SpiParamIdle: 1
+          SpiParamIdleUnit: 1
+  SpiHwUnitConfig:
+    - name: SPI0
+      SpiHwUnitId: 0
+      SpiHWUnitMapping: Spi_0
+      SpiGlobalClkDivRatioParamTq: 4
+      SpiEnableDMA: true
+      SpiTxDmaChannelRef: ASPath:/Dma/Dma/DmaConfigSet/SPITx
+      SpiRxDmaChannelRef: ASPath:/Dma/Dma/DmaConfigSet/SPIRx
+    - name: SPI2
+      SpiHwUnitId: 1
+      SpiHWUnitMapping: Spi_2
+      SpiGlobalClkDivRatioParamTq: 4
+      SpiEnableDMA: false
+    - name: SPI4
+      SpiHwUnitId: 2
+      SpiHWUnitMapping: Spi_4
+      SpiGlobalClkDivRatioParamTq: 4
+      SpiEnableDMA: false
+  SpiJob:
+    - name: SpiJob_0
+      SpiJobId: 0
+      SpiJobEndNotification: Spi_JobNotificationTest0
+      SpiJobPriority: 0
+      SpiDeviceAssignment: ASPath:/Spi/Spi/SpiDriver/SpiExternalDevice_0
+      SpiReleaseCSEachData: false
+      SpiChannelList:
+        - name: SpiChannelList_0
+          SpiChannelIndex: 0
+          SpiChannelAssignment: ASPath:/Spi/Spi/SpiDriver/SpiChannel_0
+        - name: SpiChannelList_1
+          SpiChannelIndex: 1
+          SpiChannelAssignment: ASPath:/Spi/Spi/SpiDriver/SpiChannel_1
+        - name: SpiChannelList_2
+          SpiChannelIndex: 2
+          SpiChannelAssignment: ASPath:/Spi/Spi/SpiDriver/SpiChannel_2
+    - name: SpiJob_1
+      SpiJobId: 1
+      SpiJobEndNotification: Spi_JobNotificationTest1
+      SpiJobPriority: 0
+      SpiDeviceAssignment: ASPath:/Spi/Spi/SpiDriver/SpiExternalDevice_1
+      SpiReleaseCSEachData: false
+      SpiChannelList:
+        - name: SpiChannelList_0
+          SpiChannelIndex: 0
+          SpiChannelAssignment: ASPath:/Spi/Spi/SpiDriver/SpiChannel_3
+        - name: SpiChannelList_1
+          SpiChannelIndex: 1
+          SpiChannelAssignment: ASPath:/Spi/Spi/SpiDriver/SpiChannel_4
+        - name: SpiChannelList_2
+          SpiChannelIndex: 2
+          SpiChannelAssignment: ASPath:/Spi/Spi/SpiDriver/SpiChannel_5
+    - name: SpiJob_2
+      SpiJobId: 2
+      SpiJobPriority: 0
+      SpiDeviceAssignment: ASPath:/Spi/Spi/SpiDriver/SpiExternalDevice_2
+      SpiReleaseCSEachData: false
+      SpiChannelList:
+        - name: SpiChannelList_0
+          SpiChannelIndex: 0
+          SpiChannelAssignment: ASPath:/Spi/Spi/SpiDriver/SpiChannel_0
+        - name: SpiChannelList_1
+          SpiChannelIndex: 1
+          SpiChannelAssignment: ASPath:/Spi/Spi/SpiDriver/SpiChannel_1
+        - name: SpiChannelList_2
+          SpiChannelIndex: 2
+          SpiChannelAssignment: ASPath:/Spi/Spi/SpiDriver/SpiChannel_2
+  SpiSequence:
+    - name: SpiSequence_0
+      SpiSequenceId: 0
+      SpiInterruptibleSequence: false
+      SpiSeqEndNotification: Spi_SeqNotificationTest0
+      SpiJobAssignment:
+        - ASPath:/Spi/Spi/SpiDriver/SpiJob_0
+    - name: SpiSequence_1
+      SpiSequenceId: 1
+      SpiInterruptibleSequence: false
+      SpiSeqEndNotification: Spi_SeqNotificationTest1
+      SpiJobAssignment:
+        - ASPath:/Spi/Spi/SpiDriver/SpiJob_1
+    - name: SpiSequence_2
+      SpiSequenceId: 2
+      SpiInterruptibleSequence: false
+      SpiJobAssignment:
+        - ASPath:/Spi/Spi/SpiDriver/SpiJob_2
+
+SpiPublishedInformation:
+  SpiMaxHwUnit: 9
+
+CommonPublishedInformation:
+  ArReleaseMajorVersion: 4
+  ArReleaseMinorVersion: 4
+  ArReleaseRevisionVersion: 0
+  ModuleId: 83
+  SwMajorVersion: 1
+  SwMinorVersion: 2
+  SwPatchVersion: 0
+  VendorId: 175

@@ -1,0 +1,28 @@
+IMPLEMENTATION_CONFIG_VARIANT: VariantPostBuild
+
+I2cGeneral:
+  I2cDevErrorDetect: true
+  I2cDeInitApi: true
+  I2cTimeoutDuration: 100000
+  I2cVersionInfoApi: true
+  I2cIndex: 0
+
+I2cGlobalConfig:
+  I2cChannel:
+    - name: I2cChannel_0
+      I2cHwUnit: I2C0
+      I2cChannelId: 0
+      I2cBusSpeed: STANDARD_MODE
+      I2cDutyCycle: RATIO_16_9
+      I2cNotification: false
+      I2cPacketEndNotification: NULL_PTR
+
+CommonPublishedInformation:
+  ArReleaseMajorVersion: 4
+  ArReleaseMinorVersion: 4
+  ArReleaseRevisionVersion: 0
+  ModuleId: 255
+  SwMajorVersion: 1
+  SwMinorVersion: 2
+  SwPatchVersion: 0
+  VendorId: 175

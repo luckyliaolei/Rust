@@ -1,0 +1,33 @@
+IMPLEMENTATION_CONFIG_VARIANT: VariantPostBuild
+
+UartClockSet:
+  UartSysClockRef: ASPath:/Mcu/Mcu/McuModuleConfiguration/McuClockSettingConfig_0/UART_CLK
+
+UartGeneral:
+  UartDevErrorDetect: true
+  UartVersionInfoApi: true
+  UartTimeoutDuration: 50000
+
+UartGlobalConfig:
+  UartChannel:
+    - name: DebugChannel
+      UartChannelId: 0
+      UartHwUnit: ASI0
+      UartChannelBaudRate: 115200
+      UartDataBitWidth: UART_DATATBITS_8
+      UartStopBitWidth: UART_STOPBITS_1
+      UartDataParityMode: UART_PARITY_NONE
+      UartRxInterruptEnable: false
+      UartTxInterruptEnable: false
+      UartErrorInterruptEnable: false
+      UartBufferLockModeEnable: false
+
+CommonPublishedInformation:
+  ArReleaseMajorVersion: 4
+  ArReleaseMinorVersion: 4
+  ArReleaseRevisionVersion: 0
+  ModuleId: 255
+  SwMajorVersion: 1
+  SwMinorVersion: 2
+  SwPatchVersion: 0
+  VendorId: 175

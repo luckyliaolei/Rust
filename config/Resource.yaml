@@ -1,0 +1,140 @@
+IMPLEMENTATION_CONFIG_VARIANT: VariantPostBuild
+
+ResourceGeneral:
+  ResourceSubderivative: THA6206_LFBGA292
+
+ResourceCoreConfigSet:
+  ResourceMasterCore: CORE0
+  ResourceCoreConfig:
+    - name: ResourceCoreConfig_0
+      ResourceCoreId: CORE0
+      ResourceCoreEnable: true
+      ResourceAllocation:
+        - name: ResourceAllocation_0
+          ResourceModule: UART
+          ResourceModuleRef: ASPath:/Uart/Uart/UartGlobalConfig/DebugChannel
+        - name: ResourceAllocation_1
+          ResourceModule: LIN
+          ResourceModuleRef: ASPath:/Lin/Lin/LinGlobalConfig/Lin_TestChannel_0
+        - name: ResourceAllocation_3
+          ResourceModule: GPT
+          ResourceModuleRef: ASPath:/Gpt/Gpt/GptChannelConfigSet/GptChannelConfiguration_0
+        - name: ResourceAllocation_4
+          ResourceModule: GPT
+          ResourceModuleRef: ASPath:/Gpt/Gpt/GptChannelConfigSet/GptChannelConfiguration_1
+        - name: ResourceAllocation_5
+          ResourceModule: PWM
+          ResourceModuleRef: ASPath:/Pwm/Pwm/PwmChannelConfigSet/PwmChannel_0
+        - name: ResourceAllocation_6
+          ResourceModule: PWM
+          ResourceModuleRef: ASPath:/Pwm/Pwm/PwmChannelConfigSet/PwmChannel_1
+        - name: ResourceAllocation_7
+          ResourceModule: PWM
+          ResourceModuleRef: ASPath:/Pwm/Pwm/PwmChannelConfigSet/PwmChannel_2
+        - name: ResourceAllocation_8
+          ResourceModule: PWM
+          ResourceModuleRef: ASPath:/Pwm/Pwm/PwmChannelConfigSet/PwmChannel_3
+        - name: ResourceAllocation_9
+          ResourceModule: OCU
+          ResourceModuleRef: ASPath:/Ocu/Ocu/OcuConfigSet/OcuChannel_0
+        - name: ResourceAllocation_10
+          ResourceModule: OCU
+          ResourceModuleRef: ASPath:/Ocu/Ocu/OcuConfigSet/OcuChannel_1
+        - name: ResourceAllocation_11
+          ResourceModule: MSC
+          ResourceModuleRef: ASPath:/Msc/Msc/MscConfigSet/MscModuleConfiguration_0
+        - name: ResourceAllocation_2
+          ResourceModule: SPI
+          ResourceModuleRef: ASPath:/Spi/Spi/SpiDriver/SPI0
+        - name: ResourceAllocation_15
+          ResourceModule: IOM
+          ResourceModuleRef: ASPath:/Iom/Iom
+        - name: ResourceAllocation_16
+          ResourceModule: GPT
+          ResourceModuleRef: ASPath:/Gpt/Gpt/GptChannelConfigSet/GptChannelConfiguration_7
+        - name: ResourceAllocation_17
+          ResourceModule: GPT
+          ResourceModuleRef: ASPath:/Gpt/Gpt/GptChannelConfigSet/GptChannelConfiguration_9
+        - name: ResourceAllocation_12
+          ResourceModule: I2C
+          ResourceModuleRef: ASPath:/I2c/I2c/I2cGlobalConfig/I2cChannel_0
+    - name: ResourceCoreConfig_1
+      ResourceCoreId: CORE1
+      ResourceCoreEnable: true
+      ResourceAllocation:
+        - name: ResourceAllocation_2
+          ResourceModule: GPT
+          ResourceModuleRef: ASPath:/Gpt/Gpt/GptChannelConfigSet/GptChannelConfiguration_2
+        - name: ResourceAllocation_3
+          ResourceModule: GPT
+          ResourceModuleRef: ASPath:/Gpt/Gpt/GptChannelConfigSet/GptChannelConfiguration_3
+        - name: ResourceAllocation_4
+          ResourceModule: PWM
+          ResourceModuleRef: ASPath:/Pwm/Pwm/PwmChannelConfigSet/PwmChannel_4
+        - name: ResourceAllocation_5
+          ResourceModule: PWM
+          ResourceModuleRef: ASPath:/Pwm/Pwm/PwmChannelConfigSet/PwmChannel_5
+        - name: ResourceAllocation_6
+          ResourceModule: PWM
+          ResourceModuleRef: ASPath:/Pwm/Pwm/PwmChannelConfigSet/PwmChannel_6
+        - name: ResourceAllocation_7
+          ResourceModule: PWM
+          ResourceModuleRef: ASPath:/Pwm/Pwm/PwmChannelConfigSet/PwmChannel_7
+        - name: ResourceAllocation_8
+          ResourceModule: OCU
+          ResourceModuleRef: ASPath:/Ocu/Ocu/OcuConfigSet/OcuChannel_2
+        - name: ResourceAllocation_9
+          ResourceModule: OCU
+          ResourceModuleRef: ASPath:/Ocu/Ocu/OcuConfigSet/OcuChannel_3
+        - name: ResourceAllocation_0
+          ResourceModule: SENT
+          ResourceModuleRef: ASPath:/Sent/Sent/SentConfigSet_0/SentChannelConfigSet_3
+        - name: ResourceAllocation_1
+          ResourceModule: SENT
+          ResourceModuleRef: ASPath:/Sent/Sent/SentConfigSet_0/SentChannelConfigSet_4
+        - name: ResourceAllocation_10
+          ResourceModule: SENT
+          ResourceModuleRef: ASPath:/Sent/Sent/SentConfigSet_0/SentChannelConfigSet_5
+        - name: ResourceAllocation_11
+          ResourceModule: ICU
+          ResourceModuleRef: ASPath:/Icu/Icu/IcuConfigSet/IcuChannel_4
+        - name: ResourceAllocation_12
+          ResourceModule: ICU
+          ResourceModuleRef: ASPath:/Icu/Icu/IcuConfigSet/IcuChannel_5
+        - name: ResourceAllocation_13
+          ResourceModule: ICU
+          ResourceModuleRef: ASPath:/Icu/Icu/IcuConfigSet/IcuChannel_6
+        - name: ResourceAllocation_14
+          ResourceModule: ICU
+          ResourceModuleRef: ASPath:/Icu/Icu/IcuConfigSet/IcuChannel_7
+        - name: ResourceAllocation_17
+          ResourceModule: ADC
+          ResourceModuleRef: ASPath:/Adc/Adc/AdcConfigSet/SWTrigDemo
+        - name: ResourceAllocation_18
+          ResourceModule: DMA
+          ResourceModuleRef: ASPath:/Dma/Dma/DmaConfigSet/M2M_Continuous
+        - name: ResourceAllocation_19
+          ResourceModule: LIN
+          ResourceModuleRef: ASPath:/Lin/Lin/LinGlobalConfig/Lin_TestChannel_1
+        - name: ResourceAllocation_21
+          ResourceModule: CAN
+          ResourceModuleRef: ASPath:/Can/Can/CanConfigSet/CanController_4
+        - name: ResourceAllocation_20
+          ResourceModule: GPT
+          ResourceModuleRef: ASPath:/Gpt/Gpt/GptChannelConfigSet/GptChannelConfiguration_8
+        - name: ResourceAllocation_22
+          ResourceModule: GPT
+          ResourceModuleRef: ASPath:/Gpt/Gpt/GptChannelConfigSet/GptChannelConfiguration_10
+        - name: ResourceAllocation_15
+          ResourceModule: SPI
+          ResourceModuleRef: ASPath:/Spi/Spi/SpiDriver/SPI2
+
+CommonPublishedInformation:
+  ArReleaseMajorVersion: 4
+  ArReleaseMinorVersion: 4
+  ArReleaseRevisionVersion: 0
+  ModuleId: 255
+  SwMajorVersion: 1
+  SwMinorVersion: 2
+  SwPatchVersion: 0
+  VendorId: 175

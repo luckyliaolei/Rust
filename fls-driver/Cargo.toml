@@ -1,0 +1,43 @@
+[package]
+name = "fls-driver"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "fls-driver"
+path = "src/main.rs"
+
+# ─────────────────────────────────────────────────────────────────────
+# 条件编译标志不再使用静态 [features]，而是由 build.rs 读取 Fls.yaml
+# 动态生成 cargo:rustc-cfg=fls_xxx 标志。
+# 源码中使用 #[cfg(fls_xxx)] 而非 #[cfg(feature="fls_xxx")]。
+# ─────────────────────────────────────────────────────────────────────
+
+[dependencies]
+fls-macros = { path = "../fls-macros" }
+
+embassy-executor = { version = "0.10", features = ["platform-cortex-m", "executor-thread", "defmt"] }
+embassy-stm32    = { version = "0.6", features = ["stm32h743vi", "time-driver-any", "exti", "defmt"] }
+embassy-time     = { version = "0.5", features = ["defmt"] }
+embassy-sync     = { version = "0.6", features = ["defmt"] }
+embassy-futures  = { version = "0.1" }
+
+cortex-m     = { version = "0.7", features = ["inline-asm"] }
+cortex-m-rt  = { version = "0.7" }
+defmt        = "0.3"
+defmt-rtt    = "0.4"
+panic-probe  = { version = "0.3", features = ["print-defmt"] }
+
+[build-dependencies]
+serde_yaml = "0.9"
+serde      = { version = "1", features = ["derive"] }
+
+[profile.release]
+opt-level     = "s"
+lto           = true
+codegen-units = 1
+debug         = true
+
+[profile.dev]
+opt-level = 1
+debug     = true
